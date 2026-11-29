@@ -75,7 +75,30 @@ window.SITE_LINKS = {
             url: "apps/pitchmap/",
             status: "paid",
             label: "有料note限定"
+        },
+        // 一吟のじかん（漢詩の写真を見ながら前奏・伴奏と録音。2026-10公開）
+        ichiginNoJikan: {
+            url: "https://ichigin.shigin-portal.com/",
+            status: "live",
+            label: "無料"
+        },
+        // 吟の音帖（日々の吟を残して聴き比べる練習帳。ひろばの参加コードはサイトに書かない）
+        ginNoOtocho: {
+            url: "https://otocho.shigin-portal.com/",
+            status: "live",
+            label: "無料"
+        },
+        // 外郎売おぼえ帖（外郎売の暗記・暗唱の練習帳）
+        uirouOboecho: {
+            url: "https://uirou-oboecho.chyoro213.workers.dev/",
+            status: "live",
+            label: "無料"
         }
+    },
+
+    // 教室のホームページ制作（詩吟教室の先生向けのご案内ページ）
+    classWebsite: {
+        url: "https://shigin-class-info.pages.dev/"
     },
 
     // ------------------------------------------------------------

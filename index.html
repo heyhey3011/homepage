@@ -270,6 +270,18 @@ h2,
 .mailmag__text,
 .mailmag__title { word-break: auto-phrase; }
 </style>
+    <style id="free-tools-style">
+        /* 無料ツール欄（2026-11-29）：スマホでは2列の小さめカードにして縦の長さを抑える */
+        #free-tools h3 { font-size: 1.1rem; }
+        #free-tools .card__title { font-size: 1.05rem; margin-bottom: .3rem; }
+        @media (max-width: 640px) {
+            #free-tools .grid { grid-template-columns: 1fr 1fr; gap: .6rem; }
+            #free-tools .card__body { padding: .85rem .8rem; }
+            #free-tools .card__title { font-size: .95rem; }
+            #free-tools .card__text { font-size: .8rem; line-height: 1.55; }
+            #free-tools .card__arrow { font-size: .8rem; }
+        }
+    </style>
 </head>
 <body>
 
@@ -333,6 +345,99 @@ h2,
             </div>
         </section>
 
+        <!-- ============ 無料ツール（トップ上部・目的別に3つの箱） 2026-11-29 ============ -->
+        <section class="section section--alt" id="free-tools">
+            <div class="container">
+                <h2 class="section-title reveal">無料で使える、詩吟の道具</h2>
+                <p class="section__lead reveal">教室探しから毎日の練習まで、スマホでそのまま開けます。やりたいことに近いものからどうぞ。</p>
+
+                <h3 class="reveal mt-3">始めたい・探したい</h3>
+                <div class="grid grid--3 mt-2">
+                    <a href="apps/kyoshitsu-map/" data-link="tools.classroomMap" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">全国詩吟教室マップ</h4>
+                            <p class="card__text">全国5,000件の教室を、地域や流派で探せます。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                    <a href="events/" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">全国詩吟イベントナビ</h4>
+                            <p class="card__text">大会や発表会の日時・場所・観覧料・見学の案内。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                    <a href="beginner/" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">詩吟の始め方ガイド</h4>
+                            <p class="card__text">はじめての方へ。始め方を順を追ってご案内します。</p>
+                            <span class="card__arrow">読む →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <h3 class="reveal mt-3">練習したい</h3>
+                <div class="grid grid--3 mt-2">
+                    <a href="tools/index.html#tool-ginneko-conductor" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">吟猫コンダクター</h4>
+                            <p class="card__text">音階を選んで基準の音を鳴らし、音程をたしかめながら吟じられます。</p>
+                            <span class="card__arrow">くわしく →</span>
+                        </div>
+                    </a>
+                    <a href="https://ichigin.shigin-portal.com/" data-link="tools.ichiginNoJikan" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">一吟のじかん</h4>
+                            <p class="card__text">漢詩を見ながら、前奏・伴奏といっしょに録音できます。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                    <a href="https://otocho.shigin-portal.com/" data-link="tools.ginNoOtocho" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">吟の音帖</h4>
+                            <p class="card__text">日々の吟を残して、聴き比べられる練習帳です。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                    <a href="https://uirou-oboecho.chyoro213.workers.dev/" data-link="tools.uirouOboecho" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">外郎売おぼえ帖</h4>
+                            <p class="card__text">外郎売を、読みながら少しずつ覚えて暗唱まで。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <h3 class="reveal mt-3">聴きたい・調べたい</h3>
+                <div class="grid grid--3 mt-2">
+                    <a href="apps/ginshi-archives/" data-link="tools.ginshiArchives" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">吟士アーカイブス</h4>
+                            <p class="card__text">実力派の吟を、吟士別・漢詩別に聴き比べられます。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                    <a href="apps/kanshi-jiten/" data-link="tools.kanshiDictionary" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">漢詩の図書館</h4>
+                            <p class="card__text">作者や時代背景、地図や年表まで。詩吟でよく使う漢詩の辞典。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                    <a href="apps/shigin-jiten/" data-link="tools.shiginDictionary" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">詩吟大辞典</h4>
+                            <p class="card__text">用語・流派・技巧のことを調べられます。</p>
+                            <span class="card__arrow">開く →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <p class="text-center mt-3 reveal">道具は無料です。「自分の吟をもっと細かく見てほしい」と思ったら、<a href="dojo-details.html">吟猫道場</a>で heyhey が具体的にアドバイスします。</p>
+                <p class="text-center mt-2 reveal"><a href="tools/" class="btn btn-ghost">ツールの詳しい紹介を見る</a></p>
+            </div>
+        </section>
+
         <!-- ============ メルマガ導線（トップ最上部・目立つブロック） ============ -->
         <section class="section" id="mailmag-top" style="padding-block: 2.5rem;">
             <div class="container">
@@ -363,96 +468,6 @@ h2,
             </div>
         </section>
 
-        <!-- ============ セクション1: 入口選択 ============ -->
-        <section class="section" id="entrance">
-            <div class="container">
-                <h2 class="section-title reveal">あなたに合う入口を選んでください</h2>
-                <p class="section__lead reveal">目的に合わせて、ぴったりのページへご案内します。</p>
-                <div class="grid grid--3 entrance-grid mt-3">
-                    <a href="beginner/" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/entrance-start.webp" alt="詩吟を始めたい方向けの入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">詩吟を始めたい</h3>
-                            <p class="card__text">はじめての方へ。詩吟の魅力と始め方を、順を追ってご案内します。</p>
-                            <span class="card__arrow">始め方ガイドへ →</span>
-                        </div>
-                    </a>
-                    <a href="apps/kyoshitsu-map/" data-link="tools.classroomMap" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/entrance-classroom.webp" alt="近くの詩吟教室を探したい方向けの入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">近くの教室を探したい</h3>
-                            <p class="card__text">全国5,000件の教室マップから、地域や流派で探せます。</p>
-                            <span class="card__arrow">教室マップへ →</span>
-                        </div>
-                    </a>
-                    <a href="apps/ginshi-archives/" data-link="tools.ginshiArchives" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/entrance-listen.webp" alt="よい吟を聴きたい方向けの入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">よい吟を聴きたい</h3>
-                            <p class="card__text">実力派吟士の動画を、吟士別・漢詩別に整理した吟士アーカイブスへ。</p>
-                            <span class="card__arrow">吟士アーカイブスへ →</span>
-                        </div>
-                    </a>
-                    <a href="events/" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/entrance-listen.webp" alt="詩吟を会場で聴いて楽しむための入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">大会・コンサートを見に行きたい</h3>
-                            <p class="card__text">全国大会や各地の発表会の日時・場所・観覧料・見学の案内を確認できます。</p>
-                            <span class="card__arrow">全国詩吟イベントナビへ →</span>
-                        </div>
-                    </a>
-                    <a href="tools/index.html#tool-ginneko-conductor" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/tool-conductor.webp" alt="音程をたしかめながら練習したい方向けの入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">練習したい</h3>
-                            <p class="card__text">音程をたしかめながら練習できる「吟猫コンダクター」へ。無料のブラウザ版もあります。</p>
-                            <span class="card__arrow">吟猫コンダクターへ →</span>
-                        </div>
-                    </a>
-                    <a href="apps/kanshi-jiten/" data-link="tools.kanshiDictionary" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/entrance-kanshi.webp" alt="漢詩を学びたい方向けの入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">漢詩を学びたい</h3>
-                            <p class="card__text">作者や時代背景、豆知識まで。詩吟でよく使われる漢詩の辞典へ。</p>
-                            <span class="card__arrow">漢詩の図書館へ →</span>
-                        </div>
-                    </a>
-                    <a href="apps/pitchmap/" data-link="tools.ginnekoPitchmap" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/entrance-analyze.webp" alt="自分の吟を分析したい方向けの入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">自分の吟を分析したい</h3>
-                            <p class="card__text">録音した吟の音の動きを可視化して、練習に役立てられます。</p>
-                            <span class="card__arrow">吟猫ピッチマップへ →</span>
-                        </div>
-                    </a>
-                    <a href="community/" class="card reveal">
-                        <div class="card__media">
-                            <img src="assets/img/entrance-teach.webp" alt="指導に使いたい方向けの入口" width="800" height="500" loading="lazy">
-                        </div>
-                        <div class="card__body">
-                            <h3 class="card__title">指導に使いたい</h3>
-                            <p class="card__text">吟猫道場や指導向けツールのご案内。教室運営にもお役立てください。</p>
-                            <span class="card__arrow">コミュニティ・指導向け案内へ →</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
         <!-- ============ セクション2: 全国詩吟教室マップ ============ -->
         <section class="section section--alt" id="map-section">
             <div class="container">
@@ -472,27 +487,8 @@ h2,
             </div>
         </section>
 
-        <!-- ============ セクション3: 詩吟学習ツール一覧 ============ -->
-        <section class="section" id="tools-list">
-            <div class="container">
-                <h2 class="section-title reveal">詩吟学習ツールをつくっています</h2>
-                <div class="story mt-3 reveal">
-                    <div class="split__media">
-                        <img src="assets/img/tool-conductor.webp" alt="指揮棒を振る吟ねこのイラスト" width="1512" height="1008" loading="lazy">
-                    </div>
-                    <div class="story__body">
-                        <p>詩吟の練習でつまずきやすいのは、音の高さと節回しです。そこで、練習のそばに置いておける道具をいくつか作って、無料で公開しています。</p>
-                        <p>音程や伴奏をたしかめながら吟じたいときは<a href="tools/index.html#tool-ginneko-conductor">吟猫コンダクター</a>をどうぞ。iPhone用のアプリ（300円）のほかに、無料で使えるブラウザ版もあります。録音した自分の吟を聴き返すときは、音の動きが目で見える<a href="apps/pitchmap/" data-link="tools.ginnekoPitchmap">吟猫ピッチマップ</a>が役に立ちます。指導のときの説明にも使えます。</p>
-                        <p>近くの教室を探すなら<a href="apps/kyoshitsu-map/" data-link="tools.classroomMap">全国詩吟教室マップ</a>へ。お手本になる吟を聴きたい方は、実力派の吟を吟士別・漢詩別にまとめた<a href="apps/ginshi-archives/" data-link="tools.ginshiArchives">吟士アーカイブス</a>を覗いてみてください。こちらも少しずつ増やしています。</p>
-                        <p>言葉や流派、技巧のことを調べたいときは<a href="apps/shigin-jiten/" data-link="tools.shiginDictionary">詩吟大辞典</a>、漢詩の作者や時代の背景まで味わいたいときは<a href="apps/kanshi-jiten/" data-link="tools.kanshiDictionary">漢詩の図書館</a>をご利用ください。どちらも中身を少しずつ増やしているところです。</p>
-                    </div>
-                </div>
-                <p class="text-center mt-3 reveal"><a href="tools/" class="btn btn-ghost">学習ツールの詳しい紹介を見る</a></p>
-            </div>
-        </section>
-
         <!-- ============ セクション4: 動画で詩吟を学ぶ ============ -->
-        <section class="section section--alt" id="videos">
+        <section class="section" id="videos">
             <div class="container">
                 <h2 class="section-title reveal">動画で詩吟を学ぶ</h2>
                 <p class="section__lead reveal">heyheyのYouTubeでは、詩吟をわかりやすく学べる動画を発信しています。吟猫道場への入り方もこちらから確認できます。</p>
@@ -513,33 +509,6 @@ h2,
             </div>
         </section>
 
-        <!-- ============ セクション5: 7日間講座・更新通知 ============ -->
-        <section class="section" id="course">
-            <div class="container">
-                <div class="split split--reverse">
-                    <div class="split__media reveal">
-                        <img src="assets/img/course-7days.webp" alt="初心者向け7日間講座のイメージ" width="1200" height="750" loading="lazy">
-                    </div>
-                    <div class="reveal">
-                        <h2>無料で詩吟の始め方を7日間で学べます【詩吟メルマガ】</h2>
-                        <p>詩吟を始めたいけれど、何から学べばいいかわからない方へ。発声、練習方法、吟じ方、学び方の順番を、7日間のメールでわかりやすくお届けします。無料で読めますので、まずはここから始めてみてください。</p>
-                        <ol class="day-list mt-2">
-                            <li><span class="day-list__day">Day1</span><span class="day-list__text">詩吟とは何か</span></li>
-                            <li><span class="day-list__day">Day2</span><span class="day-list__text">良い吟の聴き方</span></li>
-                            <li><span class="day-list__day">Day3</span><span class="day-list__text">詩吟教室の探し方</span></li>
-                            <li><span class="day-list__day">Day4</span><span class="day-list__text">流派との付き合い方</span></li>
-                            <li><span class="day-list__day">Day5</span><span class="day-list__text">発声練習のやり方</span></li>
-                            <li><span class="day-list__day">Day6</span><span class="day-list__text">録音による練習方法</span></li>
-                            <li><span class="day-list__day">Day7</span><span class="day-list__text">継続するための次の一歩</span></li>
-                        </ol>
-                        <div class="mt-2 mb-2">
-                            <a data-link="newsletter.beginner" href="/newsletter/register/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn--large">無料メール講座を受け取る</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- ============ セクション6: もっと深く学びたい方へ ============ -->
         <section class="section section--alt" id="community-section">
             <div class="container">
@@ -554,6 +523,7 @@ h2,
                             <a data-link="community.openChat" href="https://line.me/ti/g2/dQ7kQC3l9VKQwCiWqvT3qB20hVzkjw0LmVQmhg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default" target="_blank" rel="noopener noreferrer" class="btn btn-primary">吟ねこコミュニティに参加する</a>
                             <a href="dojo-details.html" class="btn btn-secondary">吟猫道場ってなに？</a>
                         </div>
+                        <p class="mt-2 note-link">詩吟教室の先生へ：教室のホームページもお作りしています。生徒さんに送れる、先生の名刺になるページです。<a data-link="classWebsite" href="https://shigin-class-info.pages.dev/" target="_blank" rel="noopener noreferrer">教室のホームページ制作を見る</a></p>
                     </div>
                 </div>
             </div>
@@ -568,9 +538,7 @@ h2,
                 <p class="section__lead reveal">詩吟を体系的に学びたい方へ。今のご自身に近いものからどうぞ。</p>
                 <div class="grid grid--3 mt-2" data-books="main"></div>
 
-                <h3 class="reveal mt-3">詩吟で深める漢詩の世界シリーズ</h3>
-                <p class="section__lead reveal">詩吟でよく親しまれる漢詩を、その背景とともに味わえる読み物です。</p>
-                <div class="grid grid--3 mt-2" data-books="small"></div>
+                <p class="reveal mt-2">漢詩を背景とともに味わう「詩吟で深める漢詩の世界シリーズ」は、<a href="profile/">プロフィールのページ</a>でご紹介しています。</p>
 
                 <p class="books-affiliate-note reveal">このページにはアフィリエイトリンクが含まれます。</p>
 
@@ -695,6 +663,7 @@ h2,
                         <li><a href="index.html#videos">動画で学ぶ</a></li>
                         <li><a href="dojo-details.html">吟猫道場（オンライン教室）</a></li>
                         <li><a href="community/">コミュニティ</a></li>
+                        <li><a data-link="classWebsite" href="https://shigin-class-info.pages.dev/" target="_blank" rel="noopener noreferrer">教室のホームページ制作</a></li>
                         <li><a href="how-to-record.html">録音のしかた</a></li>
                     </ul>
                 </div>
