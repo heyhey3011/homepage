@@ -23,7 +23,8 @@
   --shadow: 0 12px 30px rgba(34, 29, 23, 0.07);
   --serif: "Shippori Mincho B1", "Yu Mincho", "Hiragino Mincho ProN", serif;
   --sans: "Zen Kaku Gothic New", "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
-  --max-w: 1080px;
+  --max-w: 1060px;
+  --gutter: clamp(24px, 5.5vw, 56px);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -35,6 +36,7 @@ body {
   font-family: var(--sans);
   font-size: 16.5px;
   line-height: 1.92;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
@@ -53,7 +55,7 @@ a:hover { text-decoration: underline; }
 .header-inner {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: 13px 20px;
+  padding: 13px var(--gutter);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -127,8 +129,8 @@ a:hover { text-decoration: underline; }
 .btn-line:hover { background: var(--paper-warm); }
 .btn-nav { padding: 8px 16px; font-size: 13.5px; }
 
-.wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
-.narrow { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+.wrap { max-width: var(--max-w); margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+.narrow { max-width: 860px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
 
 /* 共通セクション */
 .sec { padding: 54px 0; border-bottom: 1px solid var(--line); }
@@ -531,8 +533,8 @@ a:hover { text-decoration: underline; }
   font-weight: 700;
 }
 
-/* 記事本文 */
-.article-body { padding: 38px 0 64px; }
+/* 記事本文（.narrowの左右余白を上書きしないよう上下のみ指定） */
+.article-body { padding-top: 40px; padding-bottom: 68px; }
 .karte-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
