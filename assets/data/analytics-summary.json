@@ -1,18 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-01T09:21:15Z",
-  "rangeEnd": "2026-11-30",
+  "updatedAt": "2026-12-02T16:03:59Z",
+  "rangeEnd": "2026-12-02",
   "daily": [
-    {
-      "date": "2026-11-03",
-      "screenPageViews": 25,
-      "activeUsers": 13
-    },
-    {
-      "date": "2026-11-04",
-      "screenPageViews": 59,
-      "activeUsers": 14
-    },
     {
       "date": "2026-11-05",
       "screenPageViews": 31,
@@ -142,33 +132,43 @@
       "date": "2026-11-30",
       "screenPageViews": 29,
       "activeUsers": 16
+    },
+    {
+      "date": "2026-12-01",
+      "screenPageViews": 45,
+      "activeUsers": 17
+    },
+    {
+      "date": "2026-12-02",
+      "screenPageViews": 46,
+      "activeUsers": 18
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Organic Search",
-        "sessions": 87
+        "sessions": 80
       },
       {
         "channel": "Direct",
-        "sessions": 57
+        "sessions": 64
       },
       {
         "channel": "Organic Video",
-        "sessions": 5
+        "sessions": 7
       },
       {
         "channel": "Unassigned",
-        "sessions": 4
-      },
-      {
-        "channel": "AI Assistant",
-        "sessions": 2
+        "sessions": 6
       },
       {
         "channel": "Organic Social",
         "sessions": 2
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 1
       },
       {
         "channel": "Referral",
@@ -178,19 +178,23 @@
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 305
+        "sessions": 304
       },
       {
         "channel": "Direct",
-        "sessions": 241
+        "sessions": 253
       },
       {
         "channel": "Organic Video",
-        "sessions": 48
+        "sessions": 49
       },
       {
         "channel": "AI Assistant",
         "sessions": 9
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 8
       },
       {
         "channel": "Referral",
@@ -199,10 +203,6 @@
       {
         "channel": "Organic Social",
         "sessions": 6
-      },
-      {
-        "channel": "Unassigned",
-        "sessions": 6
       }
     ]
   },
@@ -210,51 +210,51 @@
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 130
+      "views": 115
     },
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 46
+      "views": 42
     },
     {
       "pagePath": "/apps/ginshi-archives/",
       "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 41
-    },
-    {
-      "pagePath": "/apps/kyoshitsu-map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 26
-    },
-    {
-      "pagePath": "/apps/kanshi-jiten/",
-      "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 18
+      "views": 30
     },
     {
       "pagePath": "/dojo-details",
       "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 11
+      "views": 25
+    },
+    {
+      "pagePath": "/apps/kyoshitsu-map/",
+      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
+      "views": 24
+    },
+    {
+      "pagePath": "/apps/kanshi-jiten/",
+      "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "views": 12
     },
     {
       "pagePath": "/map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 5
-    },
-    {
-      "pagePath": "/apps/shigin-jiten/",
-      "pageTitle": "詩吟大辞典 | 詩吟の入口",
-      "views": 3
+      "views": 6
     },
     {
       "pagePath": "/beginner/",
       "pageTitle": "始め方ガイド | 詩吟の入口",
-      "views": 3
+      "views": 5
     },
     {
       "pagePath": "/homepage/index.html",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
+      "views": 3
+    },
+    {
+      "pagePath": "/apps/shigin-jiten/",
+      "pageTitle": "詩吟大辞典 | 詩吟の入口",
       "views": 2
     },
     {
@@ -273,13 +273,13 @@
       "views": 1
     },
     {
-      "pagePath": "/how-to-record",
-      "pageTitle": "録音データの送り方 | 詩吟の入口",
+      "pagePath": "/homepage/beginner/",
+      "pageTitle": "始め方ガイド | 詩吟の入口",
       "views": 1
     },
     {
-      "pagePath": "/index.html",
-      "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
+      "pagePath": "/homepage/how-to-record.html",
+      "pageTitle": "録音データの送り方 | 詩吟の入口",
       "views": 1
     }
   ],
@@ -287,20 +287,20 @@
     "d7": {
       "mailmag_click": 1,
       "kindle_click": 0,
-      "dojo_click": 2,
+      "dojo_click": 7,
       "openchat_click": 0,
-      "tool_open": 14,
-      "form_click": 1,
-      "youtube_click": 11
+      "tool_open": 15,
+      "form_click": 0,
+      "youtube_click": 8
     },
     "d28": {
       "mailmag_click": 31,
-      "kindle_click": 4,
-      "dojo_click": 9,
+      "kindle_click": 3,
+      "dojo_click": 14,
       "openchat_click": 1,
-      "tool_open": 112,
+      "tool_open": 109,
       "form_click": 2,
-      "youtube_click": 24
+      "youtube_click": 22
     }
   }
 }
