@@ -1332,6 +1332,122 @@ details.deep-note .deep-body {
   line-height: 1.85;
 }
 
+/* 漢詩の図書館（100首一覧・詩人棚・個別ページ用） */
+.life-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #fdf6e9, var(--paper));
+  border: 2px solid var(--enji);
+  padding: 16px 20px;
+  margin: 0 0 24px;
+  box-shadow: var(--shadow);
+}
+.life-callout strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--enji);
+}
+.life-callout p { margin: 2px 0 0; font-size: 14px; color: var(--ink-sub); }
+
+.lib-hero-art {
+  margin: 0 0 24px;
+  background: var(--paper);
+  border: 1px solid var(--gold-line);
+  padding: 10px;
+  box-shadow: var(--shadow);
+}
+.lib-hero-art img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+}
+.lib-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 10px 0 18px;
+}
+.poet-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.poet-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--paper);
+  border: 1px solid var(--gold-line);
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.poet-chip:hover { border-color: var(--enji); color: var(--enji); text-decoration: none; }
+.poet-chip span { font-size: 12px; color: var(--enji); font-weight: 700; }
+
+.lib-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.lib-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+.lib-card:hover { transform: translateY(-2px); border-color: var(--gold-line); }
+.lib-card-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--paper-warm);
+  overflow: hidden;
+}
+.lib-card-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.lib-card-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 20px;
+  letter-spacing: 0.14em;
+  color: var(--enji);
+  background: linear-gradient(135deg, #f7f1e3, #ebe2cf);
+}
+.lib-card-body { padding: 15px 16px 17px; display: flex; flex-direction: column; flex: 1; }
+.lib-card-title { margin: 4px 0 6px; font-family: var(--serif); font-size: 18px; line-height: 1.4; }
+.lib-card-title a { color: var(--ink); }
+.lib-card-one { margin: 0 0 12px; font-size: 13.5px; color: var(--ink-sub); flex: 1; line-height: 1.7; }
+.lib-status-note {
+  background: var(--paper-warm);
+  border-left: 3px solid var(--gold);
+  padding: 12px 16px;
+  font-size: 13.5px;
+  color: var(--ink-sub);
+  margin: 18px 0 0;
+}
+.lib-count-bar {
+  font-size: 14px;
+  color: var(--ink-sub);
+  margin: 0 0 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 920px) { .lib-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .lib-grid { grid-template-columns: 1fr; } }
+
 /* 執筆・監修プロフィールカード（E-E-A-T強化） */
 .author-box {
   background: var(--paper);

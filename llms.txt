@@ -21,6 +21,23 @@
 - [楓橋夜泊（張継）](https://shigin-portal.com/kanshi-kyoyo/poem/s16-fukyo.html): 書き下し文・現代語訳・五感マトリクス・753年科挙合格の史実と落第伝承の検証
 - [坂本龍馬を思う（河野天籟）](https://shigin-portal.com/kanshi-kyoyo/poem/s28-ryoma.html): 書き下し文・現代語訳・28文字の視点移動（臥龍→幹→君）・作者と語句解説
 
+### 漢詩の図書館（厳選100首・1首1ページ図録）
+中国57首・日本43首の計100首を収録。各ページに白文・書き下し文・現代語訳・時代背景・鑑賞ポイント・作者解説・豆知識・Q&Aを掲載しています（完全図録がある5首は既存の `/poem/` ページへ統一し、95首を `/library/` に展開）。
+- [漢詩の図書館（厳選100首・検索＆絞り込み一覧）](https://shigin-portal.com/kanshi-kyoyo/library/): 時代・地域・詩形・キーワードで探せる名詩データベース
+
+### 主要詩人の作品一覧（詩人別の棚・11名）
+- [李白の漢詩一覧（全26首）](https://shigin-portal.com/kanshi-kyoyo/poet/li_bai.html)
+- [杜甫の漢詩一覧（全10首）](https://shigin-portal.com/kanshi-kyoyo/poet/du_fu.html)
+- [杜牧の漢詩一覧（全8首）](https://shigin-portal.com/kanshi-kyoyo/poet/du_mu.html)
+- [頼山陽の漢詩一覧（全5首）](https://shigin-portal.com/kanshi-kyoyo/poet/rai_sanyo.html)
+- [乃木希典の漢詩一覧（全4首）](https://shigin-portal.com/kanshi-kyoyo/poet/nogi_maresuke.html)
+- [西郷南洲（西郷隆盛）の漢詩一覧（全4首）](https://shigin-portal.com/kanshi-kyoyo/poet/saigo_takamori.html)
+- [勝海舟の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/katsu_kaishu.html)
+- [木戸孝允の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/kido_takayoshi.html)
+- [新島襄の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/niijima_jo.html)
+- [柴野栗山の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/shibano_ritsuzan.html)
+- [王維の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/wang_wei.html)
+
 ## 関連データベース・ポータル（詩吟の入口）
 - [詩吟の入口 トップページ](https://shigin-portal.com/): 全国5,000件の詩吟教室マップ・詩吟の始め方・学習ツール
 - [漢詩の図書館（450首データベース）](https://shigin-portal.com/apps/kanshi-jiten/): 中国・日本の漢詩450首の検索データベース

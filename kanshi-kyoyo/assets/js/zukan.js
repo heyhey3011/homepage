@@ -84,21 +84,26 @@
     });
   });
 
-  // 2. 「3分で学ぶ漢詩」絞り込み＆キーワード検索
+  // 2. 一覧の絞り込み＆キーワード検索（3分漢詩・漢詩の図書館 共通）
   const filterBtns = document.querySelectorAll("[data-filter]");
   const searchInput = document.querySelector("[data-search-shorts]");
   const shortCards = document.querySelectorAll("[data-short-card]");
+  const countLabel = document.getElementById("filter-count-num");
   let currentFilter = "all";
 
   function applyShortFilter() {
     const q = searchInput ? searchInput.value.trim().toLowerCase() : "";
+    let shown = 0;
     shortCards.forEach((card) => {
       const cat = card.getAttribute("data-cat") || "";
       const kw = (card.getAttribute("data-kw") || "").toLowerCase();
       const matchCat = currentFilter === "all" || cat.includes(currentFilter);
       const matchQ = !q || kw.includes(q);
-      card.style.display = matchCat && matchQ ? "" : "none";
+      const ok = matchCat && matchQ;
+      card.style.display = ok ? "" : "none";
+      if (ok) shown += 1;
     });
+    if (countLabel) countLabel.textContent = String(shown);
   }
 
   filterBtns.forEach((btn) => {
