@@ -1295,6 +1295,80 @@ details.deep-note .deep-body {
   color: var(--enji);
 }
 
+/* 公開日・更新日メタ帯 */
+.meta-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin: 0 0 18px;
+}
+.meta-dates span { display: inline-flex; align-items: center; gap: 5px; }
+
+/* AI検索・読者向け よくある疑問（Q&A） */
+.faq-list { display: grid; gap: 12px; }
+.faq-item {
+  background: var(--paper);
+  border: 1px solid var(--gold-line);
+  border-left: 4px solid var(--enji);
+  padding: 16px 20px;
+}
+.faq-q {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.faq-q .q-mark { color: var(--enji); font-weight: 800; }
+.faq-a {
+  margin: 0;
+  font-size: 15px;
+  color: var(--ink-sub);
+  line-height: 1.85;
+}
+
+/* 執筆・監修プロフィールカード（E-E-A-T強化） */
+.author-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  padding: 22px 24px;
+  margin-top: 36px;
+}
+.author-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.author-name {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.author-role {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--enji);
+  background: var(--enji-soft);
+  padding: 2px 10px;
+  border-radius: 3px;
+}
+.author-bio {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-sub);
+  line-height: 1.8;
+}
+
 /* ページ上部へ戻るボタン */
 .back-top-btn {
   position: fixed;
