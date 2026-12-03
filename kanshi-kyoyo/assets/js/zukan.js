@@ -209,4 +209,15 @@
       });
     });
   });
+  // 7. 「↑ 上へ」ボタンの表示切替
+  const backTop = document.getElementById("back-top-btn");
+  if (backTop) {
+    window.addEventListener("scroll", () => {
+      backTop.classList.toggle("show", window.scrollY > 420);
+    }, { passive: true });
+    backTop.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 })();
