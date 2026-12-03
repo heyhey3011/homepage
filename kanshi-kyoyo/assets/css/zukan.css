@@ -1054,6 +1054,467 @@ details.deep-note .deep-body {
 }
 .mail-feedback.show { display: block; }
 
+/* ============================================================
+   動画超え・完全図録用リッチ解説部品（濃密でも見やすく！）
+   ============================================================ */
+.beyond-box {
+  background: linear-gradient(135deg, var(--paper) 0%, #f8f1e2 100%);
+  border: 1.5px solid var(--gold-line);
+  border-left: 5px solid var(--enji);
+  padding: 20px 24px;
+  margin: 0 0 34px;
+  box-shadow: var(--shadow);
+}
+.beyond-box h3 {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--enji);
+}
+.beyond-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 5px;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+/* 章の冒頭：3行要点まとめ帯 */
+.point-box {
+  background: var(--paper-warm);
+  border-left: 4px solid var(--gold);
+  padding: 14px 18px;
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+.point-box strong {
+  display: block;
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.point-box ul { margin: 0; padding-left: 18px; line-height: 1.75; }
+
+/* 本文の読みやすい段落 */
+.rich-p { margin: 0 0 16px; color: var(--ink); }
+
+/* ひとこと用語辞典（複数語句をスッキリ並べる） */
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+.gloss-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--enji);
+  padding: 14px 16px;
+}
+.gloss-card dt {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--enji);
+  margin-bottom: 4px;
+}
+.gloss-card dd {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-sub);
+  line-height: 1.75;
+}
+
+/* 時代を象徴する代表詩カード（白文＋書き下し＋解説） */
+.sub-poem {
+  background: var(--paper);
+  border: 1px solid var(--gold-line);
+  padding: 20px 22px;
+  margin: 22px 0;
+  box-shadow: var(--shadow);
+}
+.sub-poem-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+.sub-poem-head strong {
+  font-family: var(--serif);
+  font-size: 18.5px;
+  color: var(--ink);
+}
+.sub-poem-head span { font-size: 12.5px; color: var(--enji); font-weight: 700; }
+.sub-poem-lines {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.sub-poem-line {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 14px;
+  align-items: baseline;
+  padding: 8px 12px;
+  background: var(--bg);
+}
+.sub-poem-line .hb {
+  font-family: var(--serif);
+  font-size: 18px;
+  letter-spacing: 0.14em;
+  color: var(--enji);
+}
+.sub-poem-line .ym {
+  font-family: var(--serif);
+  font-size: 17px;
+  color: var(--ink);
+}
+.sub-poem-note {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-sub);
+  line-height: 1.8;
+}
+
+/* 2説比較・論争カード（通説 vs 異説／両論併記） */
+.compare-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+.cmp-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  padding: 18px;
+}
+.cmp-card.alt { border-top-color: var(--enji); background: #fdf7f5; }
+.cmp-card .cmp-tag {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 3px;
+  background: var(--gold-soft);
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.cmp-card.alt .cmp-tag { background: var(--enji-soft); color: var(--enji); }
+.cmp-card h4 { margin: 0 0 8px; font-family: var(--serif); font-size: 17.5px; }
+.cmp-card p { margin: 0; font-size: 14.5px; color: var(--ink-sub); line-height: 1.8; }
+
+/* 対句1文字解体マトリクス */
+.couplet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+.couplet-col {
+  background: var(--bg);
+  border: 1px solid var(--gold-line);
+  padding: 14px 12px;
+  text-align: center;
+}
+.couplet-col .c-top { font-family: var(--serif); font-size: 20px; color: var(--enji); font-weight: 700; }
+.couplet-col .c-mid { font-size: 12px; color: var(--gold); margin: 4px 0; font-weight: 700; }
+.couplet-col .c-bot { font-family: var(--serif); font-size: 20px; color: var(--ink); font-weight: 700; }
+.couplet-col small { display: block; margin-top: 6px; font-size: 12.5px; color: var(--ink-sub); }
+
+/* 3列完全年表（年・年齢／出来事・時代／代表作） */
+.chrono-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.chrono-table th, .chrono-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.chrono-table th { background: var(--paper-warm); font-weight: 700; color: var(--ink); }
+.chrono-table tr.hi td { background: var(--enji-soft); }
+.chrono-year { font-family: var(--serif); font-weight: 700; color: var(--enji); white-space: nowrap; }
+
+@media (max-width: 720px) {
+  .glossary-grid, .compare-cards, .couplet-grid { grid-template-columns: 1fr; }
+  .sub-poem-line { grid-template-columns: 1fr; gap: 3px; }
+}
+
+/* ページ内クイック移動バー（横スクロール対応・スマホ片手で1タップ移動） */
+.quick-toc {
+  position: sticky;
+  top: 59px;
+  z-index: 70;
+  background: rgba(245, 240, 230, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.quick-toc-in {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 9px var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.quick-toc-in::-webkit-scrollbar { display: none; }
+.quick-pill {
+  flex: none;
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-sub);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 5px 13px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.quick-pill:hover {
+  border-color: var(--enji-line);
+  color: var(--enji);
+  text-decoration: none;
+}
+.quick-pill.hi {
+  background: var(--enji-soft);
+  border-color: var(--enji-line);
+  color: var(--enji);
+}
+
+/* 公開日・更新日メタ帯 */
+.meta-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin: 0 0 18px;
+}
+.meta-dates span { display: inline-flex; align-items: center; gap: 5px; }
+
+/* AI検索・読者向け よくある疑問（Q&A） */
+.faq-list { display: grid; gap: 12px; }
+.faq-item {
+  background: var(--paper);
+  border: 1px solid var(--gold-line);
+  border-left: 4px solid var(--enji);
+  padding: 16px 20px;
+}
+.faq-q {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.faq-q .q-mark { color: var(--enji); font-weight: 800; }
+.faq-a {
+  margin: 0;
+  font-size: 15px;
+  color: var(--ink-sub);
+  line-height: 1.85;
+}
+
+/* 漢詩の図書館（100首一覧・詩人棚・個別ページ用） */
+.life-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #fdf6e9, var(--paper));
+  border: 2px solid var(--enji);
+  padding: 16px 20px;
+  margin: 0 0 24px;
+  box-shadow: var(--shadow);
+}
+.life-callout strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--enji);
+}
+.life-callout p { margin: 2px 0 0; font-size: 14px; color: var(--ink-sub); }
+
+.lib-hero-art {
+  margin: 0 0 24px;
+  background: var(--paper);
+  border: 1px solid var(--gold-line);
+  padding: 10px;
+  box-shadow: var(--shadow);
+}
+.lib-hero-art img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+}
+.lib-meta-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 10px 0 18px;
+}
+.poet-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.poet-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--paper);
+  border: 1px solid var(--gold-line);
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.poet-chip:hover { border-color: var(--enji); color: var(--enji); text-decoration: none; }
+.poet-chip span { font-size: 12px; color: var(--enji); font-weight: 700; }
+
+.lib-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.lib-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+.lib-card:hover { transform: translateY(-2px); border-color: var(--gold-line); }
+.lib-card-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--paper-warm);
+  overflow: hidden;
+}
+.lib-card-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.lib-card-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 20px;
+  letter-spacing: 0.14em;
+  color: var(--enji);
+  background: linear-gradient(135deg, #f7f1e3, #ebe2cf);
+}
+.lib-card-body { padding: 15px 16px 17px; display: flex; flex-direction: column; flex: 1; }
+.lib-card-title { margin: 4px 0 6px; font-family: var(--serif); font-size: 18px; line-height: 1.4; }
+.lib-card-title a { color: var(--ink); }
+.lib-card-one { margin: 0 0 12px; font-size: 13.5px; color: var(--ink-sub); flex: 1; line-height: 1.7; }
+.lib-status-note {
+  background: var(--paper-warm);
+  border-left: 3px solid var(--gold);
+  padding: 12px 16px;
+  font-size: 13.5px;
+  color: var(--ink-sub);
+  margin: 18px 0 0;
+}
+.lib-count-bar {
+  font-size: 14px;
+  color: var(--ink-sub);
+  margin: 0 0 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 920px) { .lib-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .lib-grid { grid-template-columns: 1fr; } }
+
+/* 執筆・監修プロフィールカード（E-E-A-T強化） */
+.author-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  padding: 22px 24px;
+  margin-top: 36px;
+}
+.author-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.author-name {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.author-role {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--enji);
+  background: var(--enji-soft);
+  padding: 2px 10px;
+  border-radius: 3px;
+}
+.author-bio {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-sub);
+  line-height: 1.8;
+}
+
+/* ページ上部へ戻るボタン */
+.back-top-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 20px;
+  z-index: 90;
+  background: rgba(34, 29, 23, 0.88);
+  color: #fcfaf4;
+  border: 1px solid rgba(230, 194, 122, 0.55);
+  border-radius: 999px;
+  padding: 9px 15px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.back-top-btn.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+.back-top-btn:hover {
+  background: var(--enji);
+  color: #fff;
+  text-decoration: none;
+}
+
+.chapter-block { scroll-margin-top: 120px; }
+
 /* フッター */
 .site-footer {
   background: var(--paper);

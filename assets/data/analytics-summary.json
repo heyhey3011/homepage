@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-02T16:03:59Z",
-  "rangeEnd": "2026-12-02",
+  "updatedAt": "2026-12-03T20:30:56Z",
+  "rangeEnd": "2026-12-03",
   "daily": [
-    {
-      "date": "2026-11-05",
-      "screenPageViews": 31,
-      "activeUsers": 16
-    },
     {
       "date": "2026-11-06",
       "screenPageViews": 31,
@@ -140,8 +135,13 @@
     },
     {
       "date": "2026-12-02",
-      "screenPageViews": 46,
-      "activeUsers": 18
+      "screenPageViews": 48,
+      "activeUsers": 19
+    },
+    {
+      "date": "2026-12-03",
+      "screenPageViews": 54,
+      "activeUsers": 17
     }
   ],
   "channels": {
@@ -152,23 +152,23 @@
       },
       {
         "channel": "Direct",
-        "sessions": 64
-      },
-      {
-        "channel": "Organic Video",
-        "sessions": 7
+        "sessions": 63
       },
       {
         "channel": "Unassigned",
+        "sessions": 7
+      },
+      {
+        "channel": "Organic Video",
         "sessions": 6
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 3
       },
       {
         "channel": "Organic Social",
         "sessions": 2
-      },
-      {
-        "channel": "AI Assistant",
-        "sessions": 1
       },
       {
         "channel": "Referral",
@@ -178,23 +178,23 @@
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 304
+        "sessions": 302
       },
       {
         "channel": "Direct",
-        "sessions": 253
+        "sessions": 256
       },
       {
         "channel": "Organic Video",
-        "sessions": 49
+        "sessions": 47
       },
       {
         "channel": "AI Assistant",
-        "sessions": 9
+        "sessions": 11
       },
       {
         "channel": "Unassigned",
-        "sessions": 8
+        "sessions": 9
       },
       {
         "channel": "Referral",
@@ -210,7 +210,7 @@
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 115
+      "views": 132
     },
     {
       "pagePath": "/",
@@ -220,32 +220,37 @@
     {
       "pagePath": "/apps/ginshi-archives/",
       "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 30
+      "views": 32
     },
     {
       "pagePath": "/dojo-details",
       "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 25
+      "views": 28
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 24
+      "views": 23
     },
     {
       "pagePath": "/apps/kanshi-jiten/",
       "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 12
-    },
-    {
-      "pagePath": "/map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 6
+      "views": 13
     },
     {
       "pagePath": "/beginner/",
       "pageTitle": "始め方ガイド | 詩吟の入口",
+      "views": 8
+    },
+    {
+      "pagePath": "/map/",
+      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
       "views": 5
+    },
+    {
+      "pagePath": "/homepage/apps/ginshi-archives/",
+      "pageTitle": "吟士アーカイブス | 詩吟の入口",
+      "views": 3
     },
     {
       "pagePath": "/homepage/index.html",
@@ -268,11 +273,6 @@
       "views": 1
     },
     {
-      "pagePath": "/homepage/apps/ginshi-archives/",
-      "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 1
-    },
-    {
       "pagePath": "/homepage/beginner/",
       "pageTitle": "始め方ガイド | 詩吟の入口",
       "views": 1
@@ -285,20 +285,20 @@
   ],
   "events": {
     "d7": {
-      "mailmag_click": 1,
+      "mailmag_click": 0,
       "kindle_click": 0,
-      "dojo_click": 7,
+      "dojo_click": 11,
       "openchat_click": 0,
-      "tool_open": 15,
+      "tool_open": 14,
       "form_click": 0,
-      "youtube_click": 8
+      "youtube_click": 7
     },
     "d28": {
       "mailmag_click": 31,
       "kindle_click": 3,
-      "dojo_click": 14,
+      "dojo_click": 18,
       "openchat_click": 1,
-      "tool_open": 109,
+      "tool_open": 106,
       "form_click": 2,
       "youtube_click": 22
     }
