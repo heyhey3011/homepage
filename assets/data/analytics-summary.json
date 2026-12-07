@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-06T01:38:46Z",
-  "rangeEnd": "2026-12-05",
+  "updatedAt": "2026-12-07T01:50:40Z",
+  "rangeEnd": "2026-12-06",
   "daily": [
-    {
-      "date": "2026-11-08",
-      "screenPageViews": 59,
-      "activeUsers": 22
-    },
     {
       "date": "2026-11-09",
       "screenPageViews": 61,
@@ -142,17 +137,26 @@
       "date": "2026-12-05",
       "screenPageViews": 17,
       "activeUsers": 10
+    },
+    {
+      "date": "2026-12-06",
+      "screenPageViews": 45,
+      "activeUsers": 24
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Direct",
-        "sessions": 67
+        "sessions": 73
       },
       {
         "channel": "Organic Search",
-        "sessions": 67
+        "sessions": 65
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 8
       },
       {
         "channel": "Organic Video",
@@ -163,10 +167,6 @@
         "sessions": 3
       },
       {
-        "channel": "Unassigned",
-        "sessions": 3
-      },
-      {
         "channel": "Referral",
         "sessions": 1
       }
@@ -174,30 +174,30 @@
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 301
+        "sessions": 303
       },
       {
         "channel": "Direct",
-        "sessions": 251
+        "sessions": 247
       },
       {
         "channel": "Organic Video",
         "sessions": 44
       },
       {
-        "channel": "AI Assistant",
-        "sessions": 11
-      },
-      {
         "channel": "Unassigned",
-        "sessions": 8
+        "sessions": 14
       },
       {
-        "channel": "Organic Social",
-        "sessions": 5
+        "channel": "AI Assistant",
+        "sessions": 7
       },
       {
         "channel": "Referral",
+        "sessions": 6
+      },
+      {
+        "channel": "Organic Social",
         "sessions": 5
       }
     ]
@@ -206,37 +206,37 @@
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 101
-    },
-    {
-      "pagePath": "/",
-      "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 36
+      "views": 96
     },
     {
       "pagePath": "/dojo-details",
       "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 29
+      "views": 39
+    },
+    {
+      "pagePath": "/",
+      "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
+      "views": 30
     },
     {
       "pagePath": "/apps/ginshi-archives/",
       "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 24
+      "views": 29
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 23
-    },
-    {
-      "pagePath": "/apps/kanshi-jiten/",
-      "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 13
+      "views": 28
     },
     {
       "pagePath": "/beginner/",
       "pageTitle": "始め方ガイド | 詩吟の入口",
-      "views": 13
+      "views": 17
+    },
+    {
+      "pagePath": "/apps/kanshi-jiten/",
+      "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "views": 12
     },
     {
       "pagePath": "/map/",
@@ -246,12 +246,17 @@
     {
       "pagePath": "/homepage/index.html",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 4
+      "views": 3
     },
     {
       "pagePath": "/request/",
       "pageTitle": "掲載情報の修正・削除依頼 | 詩吟の入口",
       "views": 3
+    },
+    {
+      "pagePath": "/contact/",
+      "pageTitle": "お問い合わせ | 詩吟の入口",
+      "views": 2
     },
     {
       "pagePath": "/homepage/apps/ginshi-archives/",
@@ -272,31 +277,26 @@
       "pagePath": "/newsletter/",
       "pageTitle": "無料メール講座 | 詩吟の入口",
       "views": 2
-    },
-    {
-      "pagePath": "/tools/",
-      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 2
     }
   ],
   "events": {
     "d7": {
       "mailmag_click": 0,
-      "kindle_click": 2,
-      "dojo_click": 14,
+      "kindle_click": 3,
+      "dojo_click": 19,
       "openchat_click": 0,
-      "tool_open": 15,
+      "tool_open": 19,
       "form_click": 4,
-      "youtube_click": 3
+      "youtube_click": 2
     },
     "d28": {
-      "mailmag_click": 14,
-      "kindle_click": 5,
-      "dojo_click": 20,
+      "mailmag_click": 13,
+      "kindle_click": 6,
+      "dojo_click": 26,
       "openchat_click": 1,
-      "tool_open": 94,
+      "tool_open": 92,
       "form_click": 6,
-      "youtube_click": 22
+      "youtube_click": 18
     }
   }
 }
