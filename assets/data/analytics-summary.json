@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-07T01:50:40Z",
-  "rangeEnd": "2026-12-06",
+  "updatedAt": "2026-12-08T06:43:45Z",
+  "rangeEnd": "2026-12-07",
   "daily": [
-    {
-      "date": "2026-11-09",
-      "screenPageViews": 61,
-      "activeUsers": 24
-    },
     {
       "date": "2026-11-10",
       "screenPageViews": 55,
@@ -142,59 +137,68 @@
       "date": "2026-12-06",
       "screenPageViews": 45,
       "activeUsers": 24
+    },
+    {
+      "date": "2026-12-07",
+      "screenPageViews": 51,
+      "activeUsers": 17
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Direct",
-        "sessions": 73
+        "sessions": 71
       },
       {
         "channel": "Organic Search",
-        "sessions": 65
-      },
-      {
-        "channel": "Unassigned",
-        "sessions": 8
+        "sessions": 67
       },
       {
         "channel": "Organic Video",
-        "sessions": 4
-      },
-      {
-        "channel": "AI Assistant",
-        "sessions": 3
+        "sessions": 6
       },
       {
         "channel": "Referral",
+        "sessions": 3
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 3
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 2
+      },
+      {
+        "channel": "Organic Social",
         "sessions": 1
       }
     ],
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 303
+        "sessions": 305
       },
       {
         "channel": "Direct",
-        "sessions": 247
+        "sessions": 239
       },
       {
         "channel": "Organic Video",
-        "sessions": 44
+        "sessions": 43
       },
       {
         "channel": "Unassigned",
-        "sessions": 14
+        "sessions": 9
+      },
+      {
+        "channel": "Referral",
+        "sessions": 8
       },
       {
         "channel": "AI Assistant",
         "sessions": 7
-      },
-      {
-        "channel": "Referral",
-        "sessions": 6
       },
       {
         "channel": "Organic Social",
@@ -206,42 +210,47 @@
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 96
+      "views": 116
     },
     {
       "pagePath": "/dojo-details",
       "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 39
+      "views": 41
     },
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 30
-    },
-    {
-      "pagePath": "/apps/ginshi-archives/",
-      "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 29
+      "views": 32
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 28
+      "views": 27
+    },
+    {
+      "pagePath": "/apps/ginshi-archives/",
+      "pageTitle": "吟士アーカイブス | 詩吟の入口",
+      "views": 24
     },
     {
       "pagePath": "/beginner/",
       "pageTitle": "始め方ガイド | 詩吟の入口",
-      "views": 17
+      "views": 18
     },
     {
       "pagePath": "/apps/kanshi-jiten/",
       "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 12
+      "views": 13
     },
     {
       "pagePath": "/map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 8
+      "views": 9
+    },
+    {
+      "pagePath": "/tools/",
+      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
+      "views": 4
     },
     {
       "pagePath": "/homepage/index.html",
@@ -254,6 +263,11 @@
       "views": 3
     },
     {
+      "pagePath": "/apps/shigin-jiten/",
+      "pageTitle": "詩吟大辞典 | 詩吟の入口",
+      "views": 2
+    },
+    {
       "pagePath": "/contact/",
       "pageTitle": "お問い合わせ | 詩吟の入口",
       "views": 2
@@ -264,18 +278,8 @@
       "views": 2
     },
     {
-      "pagePath": "/how-to-record",
-      "pageTitle": "録音データの送り方 | 詩吟の入口",
-      "views": 2
-    },
-    {
       "pagePath": "/legal/hakkousha",
       "pageTitle": "発行者情報（詩吟メルマガ） | 詩吟の入口",
-      "views": 2
-    },
-    {
-      "pagePath": "/newsletter/",
-      "pageTitle": "無料メール講座 | 詩吟の入口",
       "views": 2
     }
   ],
@@ -285,18 +289,18 @@
       "kindle_click": 3,
       "dojo_click": 19,
       "openchat_click": 0,
-      "tool_open": 19,
+      "tool_open": 22,
       "form_click": 4,
       "youtube_click": 2
     },
     "d28": {
       "mailmag_click": 13,
       "kindle_click": 6,
-      "dojo_click": 26,
+      "dojo_click": 27,
       "openchat_click": 1,
       "tool_open": 92,
       "form_click": 6,
-      "youtube_click": 18
+      "youtube_click": 17
     }
   }
 }
