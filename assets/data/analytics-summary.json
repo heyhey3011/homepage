@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-09T04:44:16Z",
-  "rangeEnd": "2026-12-08",
+  "updatedAt": "2026-12-10T08:48:03Z",
+  "rangeEnd": "2026-12-09",
   "daily": [
-    {
-      "date": "2026-11-11",
-      "screenPageViews": 79,
-      "activeUsers": 19
-    },
     {
       "date": "2026-11-12",
       "screenPageViews": 22,
@@ -142,21 +137,30 @@
       "date": "2026-12-08",
       "screenPageViews": 51,
       "activeUsers": 17
+    },
+    {
+      "date": "2026-12-09",
+      "screenPageViews": 75,
+      "activeUsers": 29
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Direct",
-        "sessions": 68
+        "sessions": 73
       },
       {
         "channel": "Organic Search",
-        "sessions": 67
+        "sessions": 69
+      },
+      {
+        "channel": "Organic Social",
+        "sessions": 5
       },
       {
         "channel": "Organic Video",
-        "sessions": 6
+        "sessions": 5
       },
       {
         "channel": "Referral",
@@ -169,40 +173,36 @@
       {
         "channel": "Unassigned",
         "sessions": 2
-      },
-      {
-        "channel": "Organic Social",
-        "sessions": 1
       }
     ],
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 304
+        "sessions": 309
       },
       {
         "channel": "Direct",
-        "sessions": 241
+        "sessions": 249
       },
       {
         "channel": "Organic Video",
         "sessions": 42
       },
       {
-        "channel": "Unassigned",
-        "sessions": 8
+        "channel": "Organic Social",
+        "sessions": 9
       },
       {
-        "channel": "AI Assistant",
-        "sessions": 7
+        "channel": "Unassigned",
+        "sessions": 8
       },
       {
         "channel": "Referral",
         "sessions": 7
       },
       {
-        "channel": "Organic Social",
-        "sessions": 5
+        "channel": "AI Assistant",
+        "sessions": 6
       }
     ]
   },
@@ -210,27 +210,27 @@
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 110
-    },
-    {
-      "pagePath": "/dojo-details",
-      "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 35
+      "views": 102
     },
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 31
+      "views": 38
     },
     {
-      "pagePath": "/apps/ginshi-archives/",
-      "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 28
+      "pagePath": "/dojo-details",
+      "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
+      "views": 31
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 25
+      "views": 27
+    },
+    {
+      "pagePath": "/apps/ginshi-archives/",
+      "pageTitle": "吟士アーカイブス | 詩吟の入口",
+      "views": 23
     },
     {
       "pagePath": "/beginner/",
@@ -238,34 +238,39 @@
       "views": 17
     },
     {
+      "pagePath": "/homepage/index.html",
+      "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
+      "views": 16
+    },
+    {
       "pagePath": "/apps/kanshi-jiten/",
       "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 10
+      "views": 12
+    },
+    {
+      "pagePath": "/homepage/events/",
+      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
+      "views": 12
     },
     {
       "pagePath": "/tools/",
       "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 9
-    },
-    {
-      "pagePath": "/homepage/index.html",
-      "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 8
-    },
-    {
-      "pagePath": "/map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 8
-    },
-    {
-      "pagePath": "/apps/shigin-jiten/",
-      "pageTitle": "詩吟大辞典 | 詩吟の入口",
-      "views": 5
+      "views": 10
     },
     {
       "pagePath": "/homepage/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 5
+      "views": 9
+    },
+    {
+      "pagePath": "/map/",
+      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
+      "views": 9
+    },
+    {
+      "pagePath": "/apps/shigin-jiten/",
+      "pageTitle": "詩吟大辞典 | 詩吟の入口",
+      "views": 7
     },
     {
       "pagePath": "/homepage/apps/ginshi-archives/",
@@ -273,34 +278,29 @@
       "views": 3
     },
     {
-      "pagePath": "/request/",
-      "pageTitle": "掲載情報の修正・削除依頼 | 詩吟の入口",
+      "pagePath": "/homepage/apps/kanshi-jiten/",
+      "pageTitle": "漢詩の図書館 | 詩吟の入口",
       "views": 3
-    },
-    {
-      "pagePath": "/apps/pitchmap/",
-      "pageTitle": "吟猫ピッチマップ | 詩吟の入口",
-      "views": 2
     }
   ],
   "events": {
     "d7": {
       "mailmag_click": 0,
       "kindle_click": 3,
-      "dojo_click": 14,
+      "dojo_click": 15,
       "openchat_click": 0,
-      "tool_open": 38,
-      "form_click": 5,
-      "youtube_click": 5
+      "tool_open": 42,
+      "form_click": 6,
+      "youtube_click": 6
     },
     "d28": {
-      "mailmag_click": 12,
+      "mailmag_click": 11,
       "kindle_click": 6,
-      "dojo_click": 26,
+      "dojo_click": 27,
       "openchat_click": 1,
-      "tool_open": 103,
-      "form_click": 7,
-      "youtube_click": 18
+      "tool_open": 105,
+      "form_click": 8,
+      "youtube_click": 19
     }
   }
 }
