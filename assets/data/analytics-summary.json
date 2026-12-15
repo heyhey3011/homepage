@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-14T08:58:06Z",
-  "rangeEnd": "2026-12-13",
+  "updatedAt": "2026-12-15T14:57:25Z",
+  "rangeEnd": "2026-12-14",
   "daily": [
-    {
-      "date": "2026-11-16",
-      "screenPageViews": 33,
-      "activeUsers": 13
-    },
     {
       "date": "2026-11-17",
       "screenPageViews": 31,
@@ -142,47 +137,52 @@
       "date": "2026-12-13",
       "screenPageViews": 40,
       "activeUsers": 12
+    },
+    {
+      "date": "2026-12-14",
+      "screenPageViews": 36,
+      "activeUsers": 12
     }
   ],
   "channels": {
     "d7": [
       {
-        "channel": "Organic Search",
-        "sessions": 64
+        "channel": "Direct",
+        "sessions": 61
       },
       {
-        "channel": "Direct",
-        "sessions": 60
+        "channel": "Organic Search",
+        "sessions": 58
       },
       {
         "channel": "Organic Social",
-        "sessions": 10
+        "sessions": 9
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 6
       },
       {
         "channel": "Organic Video",
         "sessions": 6
       },
       {
-        "channel": "AI Assistant",
-        "sessions": 5
-      },
-      {
         "channel": "Referral",
-        "sessions": 4
+        "sessions": 2
       }
     ],
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 295
+        "sessions": 292
       },
       {
         "channel": "Direct",
-        "sessions": 256
+        "sessions": 257
       },
       {
         "channel": "Organic Video",
-        "sessions": 39
+        "sessions": 40
       },
       {
         "channel": "Organic Social",
@@ -190,7 +190,7 @@
       },
       {
         "channel": "AI Assistant",
-        "sessions": 10
+        "sessions": 11
       },
       {
         "channel": "Unassigned",
@@ -198,7 +198,7 @@
       },
       {
         "channel": "Referral",
-        "sessions": 7
+        "sessions": 6
       }
     ]
   },
@@ -206,32 +206,32 @@
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 109
+      "views": 79
     },
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 45
+      "views": 51
     },
     {
       "pagePath": "/homepage/index.html",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 38
-    },
-    {
-      "pagePath": "/tools/",
-      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 28
+      "views": 40
     },
     {
       "pagePath": "/apps/ginshi-archives/",
       "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 25
+      "views": 29
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 25
+      "views": 29
+    },
+    {
+      "pagePath": "/tools/",
+      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
+      "views": 29
     },
     {
       "pagePath": "/apps/kanshi-jiten/",
@@ -246,7 +246,7 @@
     {
       "pagePath": "/dojo-details",
       "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 16
+      "views": 14
     },
     {
       "pagePath": "/map/",
@@ -283,20 +283,20 @@
     "d7": {
       "mailmag_click": 2,
       "kindle_click": 0,
-      "dojo_click": 9,
+      "dojo_click": 8,
       "openchat_click": 0,
-      "tool_open": 54,
+      "tool_open": 60,
       "form_click": 3,
-      "youtube_click": 12
+      "youtube_click": 13
     },
     "d28": {
-      "mailmag_click": 8,
+      "mailmag_click": 7,
       "kindle_click": 5,
       "dojo_click": 30,
       "openchat_click": 1,
-      "tool_open": 114,
+      "tool_open": 121,
       "form_click": 8,
-      "youtube_click": 26
+      "youtube_click": 28
     }
   }
 }
