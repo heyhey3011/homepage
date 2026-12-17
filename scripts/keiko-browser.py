@@ -21,9 +21,19 @@ with sync_playwright() as pw:
   def check():
    p.locator('footer').wait_for()
    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth'),p.url
-   assert p.evaluate("document.querySelector('main').getBoundingClientRect().bottom<=document.documentElement.scrollHeight-document.querySelector('footer').offsetHeight"),p.url
+   assert p.evaluate('''()=>{
+    const area=document.querySelector('.page-content')
+    const menu=document.querySelector('footer').getBoundingClientRect()
+    return Math.abs(menu.bottom-innerHeight)<2 && area.getBoundingClientRect().bottom<=menu.top+1 && area.scrollWidth<=area.clientWidth
+   }'''),p.url
   def click(s):p.locator(s).first.click();p.wait_for_timeout(80);check()
   p.goto(base);check()
+  p.locator('input').focus()
+  for height in (400,700):
+   p.set_viewport_size({'width':width,'height':height})
+   if height==700:p.locator('input').blur()
+   p.locator('.shelf.poetry').scroll_into_view_if_needed()
+   check()
   click('.size')
   click('.daily a')
   exercise=p.url

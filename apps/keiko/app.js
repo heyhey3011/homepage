@@ -351,11 +351,13 @@ function render(top=true){
    '<div class="tile"><a href="#poems">吟題から　›<small>川中島・春望 など</small></a><a href="#course">稽古帳　›<small>順番に学ぶ３講座</small></a></div>'+row('q/','全'+videos.size+'本を見る')+seriesHome()
  }
 
+const previousScroll=top?0:app.querySelector('.page-content')?.scrollTop||0
 const draft=app.querySelector('input')?.value||''
-app.innerHTML='<section class="'+(st.big?'big':'')+'"><header><a href="#home">'+(banner?'<i>吟</i>':'<img src="ginneko.jpg" alt="">')+'吟猫の詩吟稽古帳</a><a class="portal" href="/">詩吟の入口 ↗</a></header>'+banner+'<main tabindex="-1"><div class="line">'+(banner?'<small>一般公開 '+videos.size+'本</small>':'<a href="#home">‹ ホーム</a>')+'<button class="size" onclick="st.big=!st.big;persist();render(false)">'+(st.big?'標準に戻す':'文字を大きく')+'</button></div>'+h+'<p class="mini">'+(ok?'保存と進み具合はこのブラウザ内に記録します。':'保存できないため、この画面を閉じるまで有効です。')+'</p></main><footer>'+['home','poems','course','saved'].map((x,n)=>'<a class="'+(tab===n?'on':'')+'" href="#'+x+'">'+(n<3?icons[n]:'<span style="display:block;font-size:19px;line-height:27px">☆</span>')+['ホーム','吟題','稽古帳','保存'][n]+'</a>').join('')+'</footer></section>'
+app.innerHTML='<section class="'+(st.big?'big':'')+'"><div class="page-content"><header><a href="#home">'+(banner?'<i>吟</i>':'<img src="ginneko.jpg" alt="">')+'吟猫の詩吟稽古帳</a><a class="portal" href="/">詩吟の入口 ↗</a></header>'+banner+'<main tabindex="-1"><div class="line">'+(banner?'<small>一般公開 '+videos.size+'本</small>':'<a href="#home">‹ ホーム</a>')+'<button class="size" onclick="st.big=!st.big;persist();render(false)">'+(st.big?'標準に戻す':'文字を大きく')+'</button></div>'+h+'<p class="mini">'+(ok?'保存と進み具合はこのブラウザ内に記録します。':'保存できないため、この画面を閉じるまで有効です。')+'</p></main></div><footer>'+['home','poems','course','saved'].map((x,n)=>'<a class="'+(tab===n?'on':'')+'" href="#'+x+'">'+(n<3?icons[n]:'<span style="display:block;font-size:19px;line-height:27px">☆</span>')+['ホーム','吟題','稽古帳','保存'][n]+'</a>').join('')+'</footer></section>'
 if(!top&&app.querySelector('input'))q=draft
 if(q&&app.querySelector('input'))app.querySelector('input').value=q
-if(top)scrollTo(0,0)}
+if(previousScroll)app.querySelector('.page-content').scrollTop=previousScroll
+}
 async function start(){
  const response=await fetch('./videos.json',{cache:'no-cache'})
  if(!response.ok)throw Error()

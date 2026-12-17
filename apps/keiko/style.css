@@ -1,7 +1,7 @@
 @page{size:390px 834px;margin:0}
 *{box-sizing:border-box}
 body{margin:0;color:#39271f;font:18px/1.52 'Noto Sans CJK JP',sans-serif;background:#fffbf3}
-section{position:relative;height:834px;break-after:page;background:#fffbf3}
+section{background:#fffbf3}
 header,footer,nav{display:flex;align-items:center;justify-content:space-between}
 header{padding:13px 18px;border-bottom:1px solid #eaddce}
 i{display:inline-block;font:700 25px 'Noto Serif CJK JP',serif;color:white;background:#ad3928;border-radius:7px;padding:3px 6px;margin-right:9px;transform:rotate(-5deg)}
@@ -9,7 +9,7 @@ header a{display:flex;align-items:center;font:700 21px 'Noto Serif CJK JP',serif
 small,em{font:700 14px/1.6 'Noto Sans CJK JP',sans-serif;letter-spacing:.6px;color:#91422d}
 header small{font-size:12px}
 a{text-decoration:none;color:inherit}
-footer{position:absolute;bottom:0;width:100%;border-top:1px solid #e0cfbb;background:white;padding:9px 10px 12px}
+footer{width:100%;border-top:1px solid #e0cfbb;background:white;padding:9px 10px 12px}
 footer a{width:33%;text-align:center;font-size:16px;font-weight:700;color:#645347}
 footer svg{display:block;margin:auto}
 footer .on{color:#ae3927}
@@ -114,11 +114,16 @@ header a{font-size:20px}
 
 
 body{margin:auto;max-width:560px;background:#e7ece1;font-size:1.125rem}
-section{height:auto;min-height:100vh;padding-bottom:110px}
+/* Keep the menu outside the scrolling area, including in iOS in-app browsers. */
+@media screen{
+ html,body{overflow:hidden}
+ section{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr)}
+ .page-content{overflow-y:auto;overscroll-behavior-y:contain;scroll-padding-block:12px;padding-bottom:16px}
+}
 header{padding:8px 14px}
 header a{font-size:clamp(15px,4.7vw,22px)}
 header img{width:32px;height:32px;margin-right:6px}
-footer{position:fixed;left:50%;transform:translateX(-50%);max-width:560px;padding-bottom:calc(9px + env(safe-area-inset-bottom));z-index:3}
+footer{padding-bottom:calc(9px + env(safe-area-inset-bottom));z-index:3}
 footer a{width:25%;font-size:15px}
 main{padding:0 16px}
 aside{padding:22px 16px}
@@ -158,8 +163,6 @@ aside{height:145px}
 main{padding:0 11px}
 }
 
-section{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
-html{scroll-padding-bottom:120px}
 button,summary,.line a,header a{min-height:46px}
 .line a,summary{line-height:46px}
 header{flex-wrap:wrap}
