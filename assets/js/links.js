@@ -52,6 +52,7 @@ window.SITE_LINKS = {
             status: "growing",
             label: "随時追加中"
         },
+        keiko: { url: "apps/keiko/", status: "live", label: "公開中" },
         // 吟猫コンダクター
         // iOS版App Store公開済み(2026-07)。以前のWeb版(Netlify)から差し替え。
         ginnekoConductor: {
