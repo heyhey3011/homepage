@@ -1,0 +1,25 @@
+{
+  "name": "詩吟の学び舎",
+  "short_name": "詩吟の学び舎",
+  "lang": "ja",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#103e32",
+  "background_color": "#faf9f2",
+  "icons": [
+    {
+      "src": "./manabi-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./manabi-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

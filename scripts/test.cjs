@@ -96,3 +96,19 @@ async function test(){
  console.log('OK')
 }
 test().catch(e=>{console.error(e);process.exitCode=1})
+
+const keikoDir=__dirname+'/../apps/keiko/'
+const manifest=JSON.parse(fs.readFileSync(keikoDir+'manifest.webmanifest','utf8'))
+const html=fs.readFileSync(keikoDir+'index.html','utf8')
+assert.equal(manifest.name,'詩吟の学び舎')
+assert.equal(manifest.short_name,manifest.name)
+assert.equal(manifest.scope,'./')
+assert.equal(manifest.start_url,'./')
+assert(html.includes('rel="apple-touch-icon" sizes="180x180" href="./manabi-180.png"'))
+assert(html.includes('name="apple-mobile-web-app-title" content="'+manifest.name+'"'))
+for(const size of [32,180,192,512]){
+ const png=fs.readFileSync(keikoDir+'manabi-'+size+'.png')
+ assert.equal(png.readUInt32BE(16),size)
+ assert.equal(png.readUInt32BE(20),size)
+ if(size>=192)assert(manifest.icons.some(icon=>icon.src==='./manabi-'+size+'.png'&&icon.sizes===size+'x'+size))
+}
