@@ -14,6 +14,8 @@ function boot(store=storage){
 assert.doesNotMatch(src,/一句|詩題/)
 assert.match(src,/今日もコツコツ吟じましょう。/)
 let run=boot()
+assert(run('Array.from(playlists.keys()).every(key=>!playlistRow(key).includes("<img")&&!playlistVideos(playlists.get(key)).includes("<img"))'))
+assert(run('playlistVideos({name:"<script>",ids:[legacy[6]]}).includes("&lt;script&gt;")'))
 assert.equal(run('greeting()'),'今日もコツコツ吟じましょう。')
 assert(run('keys.every(k=>worryRow(k).includes("<svg")&&!worryRow(k).includes("<img")&&!worryRow(k).includes("undefined"))'))
 assert(run('worryPage("pitch").includes("i.ytimg.com")'))

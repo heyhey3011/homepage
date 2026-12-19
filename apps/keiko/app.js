@@ -173,14 +173,13 @@ function row(k,t,n=''){
  let item
  if(page==='video'||page==='daily')item=key
  if(page==='lesson')item=id
- if(page==='playlist')item=playlists.get(key)?.ids[0]
 
  if(k==='calendar'||k==='quiz'){
   const shape=k==='calendar'?'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 10h18M8 15l3 3 5-5"/>':'<circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3c-1 .4-1 1-1 2m0 3v.3"/>'
   n='<svg class="symbol '+k+'Icon" viewBox="0 0 24 24" width="42" height="42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none" aria-hidden="true">'+shape+'</svg>'
  }
- const image=thumbnail(item,false,page==='video'||page==='playlist')
- const style=image?(page==='video'||page==='playlist'?' media':' compact'):''
+ const image=thumbnail(item,false,page==='video')
+ const style=image?(page==='video'?' media':' compact'):''
  return '<a class="row'+style+'" href="#'+esc(k)+'">'+(image||n)+'<span>'+t+'</span><b>›</b></a>'
 }
 const link=id=>'video/'+id
@@ -244,11 +243,23 @@ function course(k){
  (next?'<a class="btn green" href="#'+lessonLink(k,next)+'">'+(count?'続きから':'稽古を始める')+'　›</a>':'')+
  (count?'<button class="save" onclick="reset(\''+k+'\')">進み具合をリセット</button>':'')+'</figure>'
 }
+function playlistName(g){
+ return esc(g.name.split(/[|｜]/)[0].trim().replace('詩吟業界を盛り上げる方法・出来事など','詩吟業界の話題'))
+}
 function playlistRow(key){
  const g=playlists.get(key)
  if(!g)return ''
- const [name,subtitle]=g.name.split(/[|｜]/)
- return row('playlist/'+key,esc(name.trim())+'　'+g.ids.length+'本'+(subtitle?'<em>'+esc(subtitle.replace(/【全\d+本】/g,''))+'</em>':''))
+ return '<a class="row collection" href="#playlist/'+key+'"><span>'+playlistName(g)+'</span><strong>'+g.ids.length+'本</strong><b>›</b></a>'
+}
+function playlistVideos(g){
+ const entries=g.ids.map((id,i)=>{
+  const v=videos.get(id)
+  const title=v.label.split(/[＜<]後半[：:]/)[0].trim()||v.label
+  const poem=v.role==='後半'&&v.poem?'後半の吟　'+v.poem:''
+  const info=[poem,duration(id)].filter(Boolean).join('　')
+  return '<a class="row episode" href="#'+link(id)+'"><strong>'+(i+1)+'</strong><span>'+esc(title)+(info?'<small>'+esc(info)+'</small>':'')+'</span><b>›</b></a>'
+ }).join('')
+ return '<h1 class="collection-title">'+playlistName(g)+'</h1><div class="collection-note">全'+g.ids.length+'本・YouTubeの掲載順</div><div class="directory">'+entries+'</div>'
 }
 function worryPage(key){
  const g=worries[key],ids=recommendations.get(key)
@@ -322,10 +333,10 @@ function render(top=true){
  }else if(page==='series'&&Object.hasOwn(seriesNames,key)){
   h=seriesPage(key,id==='first')
  }else if(page==='playlists'){
-  h='<h1>再生リストから探す</h1><p>詩吟ちゃんねるの動画をテーマごとにまとめました。</p>'+[...playlists.keys()].map(playlistRow).join('')
+  h='<h1 class="collection-title">再生リスト</h1><div class="directory">'+[...playlists.keys()].map(playlistRow).join('')+'</div>'
  }else if(page==='playlist'){
   const g=playlists.get(key)
-  h=row('playlists','‹ 再生リスト一覧へ')+(g?'<h1>'+esc(g.name.split(/[|｜]/)[0])+'</h1><p>全'+g.ids.length+'本　YouTubeの掲載順</p>'+list(g.ids):'<p>現在この再生リストはありません。</p>')
+  h='<a class="directory-back" href="#playlists">‹ 再生リスト一覧へ</a>'+(g?playlistVideos(g):'<p>現在この再生リストはありません。</p>')
  }else if(page==='video'||/^v\d+$/.test(route)||route==='/poem/shunbou'){
   const video=page==='video'?key:route==='/poem/shunbou'?'VwpVhAEFhNg':legacy[Number(route.slice(1))]
   const v=videos.get(video)
