@@ -241,3 +241,17 @@ footer a{min-height:48px}
 .categories{display:grid;margin:12px 0;gap:6px}
 .categories a{padding:12px;background:#e7eed8;border-radius:9px;font-weight:700}
 .shelf .latest{margin:6px 0 0;font-weight:500}
+
+/* 再生リストは画像なしの目次。長い題名は折り返す。 */
+.collection-title{font-size:1.24em;line-height:1.35;margin:0 0 8px}
+.directory{border:1px solid #ccd6c7;border-radius:12px;overflow:hidden}
+.directory .row{margin:0;border:0;border-radius:0;padding:6px 11px;min-height:48px;line-height:1.32;font-size:1.06em}
+.directory .row+.row{border-top:1px solid #dce3d6}
+.directory .row:focus-visible{outline-offset:-3px}
+.collection strong,.episode strong{color:#325a42;font-size:.91em;font-variant-numeric:tabular-nums}
+.collection strong{margin:0 6px;white-space:nowrap}
+.directory .episode{padding-block:10px}
+.episode strong{min-width:2ch;text-align:right;margin-right:10px;align-self:flex-start}
+.episode small{display:block;font-size:.86em;font-weight:500;margin-top:4px}
+.directory-back{display:inline-flex;align-items:center;min-height:46px;text-decoration:underline;color:#254737}
+.collection-note{margin-bottom:8px;color:#42583f}
