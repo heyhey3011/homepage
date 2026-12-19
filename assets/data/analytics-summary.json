@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-18T23:37:52Z",
-  "rangeEnd": "2026-12-18",
+  "updatedAt": "2026-12-19T22:58:02Z",
+  "rangeEnd": "2026-12-19",
   "daily": [
-    {
-      "date": "2026-11-21",
-      "screenPageViews": 62,
-      "activeUsers": 21
-    },
     {
       "date": "2026-11-22",
       "screenPageViews": 81,
@@ -142,25 +137,34 @@
       "date": "2026-12-18",
       "screenPageViews": 45,
       "activeUsers": 14
+    },
+    {
+      "date": "2026-12-19",
+      "screenPageViews": 39,
+      "activeUsers": 15
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Direct",
-        "sessions": 59
+        "sessions": 68
       },
       {
         "channel": "Organic Search",
-        "sessions": 57
+        "sessions": 55
       },
       {
         "channel": "Organic Video",
-        "sessions": 11
+        "sessions": 10
       },
       {
         "channel": "AI Assistant",
-        "sessions": 9
+        "sessions": 4
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 4
       },
       {
         "channel": "Organic Social",
@@ -168,25 +172,21 @@
       },
       {
         "channel": "Referral",
-        "sessions": 1
-      },
-      {
-        "channel": "Unassigned",
-        "sessions": 1
+        "sessions": 3
       }
     ],
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 291
+        "sessions": 288
       },
       {
         "channel": "Direct",
-        "sessions": 281
+        "sessions": 279
       },
       {
         "channel": "Organic Video",
-        "sessions": 30
+        "sessions": 28
       },
       {
         "channel": "AI Assistant",
@@ -198,63 +198,63 @@
       },
       {
         "channel": "Unassigned",
-        "sessions": 9
+        "sessions": 12
       },
       {
         "channel": "Referral",
-        "sessions": 6
+        "sessions": 8
       }
     ]
   },
   "pages": [
     {
-      "pagePath": "/events/",
-      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 97
-    },
-    {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 61
+      "views": 69
     },
     {
-      "pagePath": "/tools/",
-      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 26
+      "pagePath": "/events/",
+      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
+      "views": 53
     },
     {
       "pagePath": "/apps/ginshi-archives/",
       "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 25
+      "views": 30
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 22
+      "views": 26
     },
     {
-      "pagePath": "/apps/kanshi-jiten/",
-      "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "pagePath": "/dojo-details",
+      "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
       "views": 21
     },
     {
       "pagePath": "/homepage/index.html",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 21
+      "views": 17
     },
     {
-      "pagePath": "/dojo-details",
-      "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 19
+      "pagePath": "/apps/kanshi-jiten/",
+      "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "views": 14
     },
     {
-      "pagePath": "/map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 8
+      "pagePath": "/tools/",
+      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
+      "views": 14
     },
     {
       "pagePath": "/homepage/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
+      "views": 7
+    },
+    {
+      "pagePath": "/map/",
+      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
       "views": 7
     },
     {
@@ -263,42 +263,42 @@
       "views": 6
     },
     {
-      "pagePath": "/beginner/",
-      "pageTitle": "始め方ガイド | 詩吟の入口",
-      "views": 6
-    },
-    {
       "pagePath": "/apps/pitchmap-app-ddf2GJlGkp8c/",
       "pageTitle": "吟猫ピッチマップ",
       "views": 5
     },
     {
-      "pagePath": "/apps/shigin-jiten/",
-      "pageTitle": "詩吟大辞典 | 詩吟の入口",
-      "views": 2
+      "pagePath": "/newsletter/register/",
+      "pageTitle": "詩吟の始め方・7日間講座（無料）登録 | 詩吟の入口",
+      "views": 4
     },
     {
-      "pagePath": "/homepage/apps/kanshi-jiten/",
-      "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 2
+      "pagePath": "/apps/shigin-jiten/",
+      "pageTitle": "詩吟大辞典 | 詩吟の入口",
+      "views": 3
+    },
+    {
+      "pagePath": "/beginner/",
+      "pageTitle": "始め方ガイド | 詩吟の入口",
+      "views": 3
     }
   ],
   "events": {
     "d7": {
-      "mailmag_click": 2,
+      "mailmag_click": 3,
       "kindle_click": 3,
-      "dojo_click": 9,
+      "dojo_click": 12,
       "openchat_click": 0,
-      "tool_open": 36,
+      "tool_open": 33,
       "form_click": 0,
-      "youtube_click": 7
+      "youtube_click": 6
     },
     "d28": {
-      "mailmag_click": 7,
+      "mailmag_click": 6,
       "kindle_click": 8,
-      "dojo_click": 36,
+      "dojo_click": 39,
       "openchat_click": 1,
-      "tool_open": 111,
+      "tool_open": 113,
       "form_click": 8,
       "youtube_click": 30
     }
