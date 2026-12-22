@@ -1255,7 +1255,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-watari",
     "taikai-shinsa-kijun-gainen",
     "taikai-zenkoku-ginei-concours",
-    "taikai-chouwa-shinsa"
+    "taikai-chouwa-shinsa",
+    "gihou-bidakuon"
   ],
   "sources": [
     {
@@ -1311,7 +1312,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-accent-shinsa",
     "taikai-shinsa-kijun-gainen",
     "gihou-waon",
-    "bansou-guide-kara-cd"
+    "bansou-guide-kara-cd",
+    "gihou-harmony"
   ],
   "sources": [
     {
@@ -1374,7 +1376,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-gougin",
     "taikai-zenkoku-ginei-gogin-concours",
     "dougu-goukin-soroi",
-    "gihou-ikitsugi"
+    "gihou-ikitsugi",
+    "taikai-gougin-honsu"
   ],
   "sources": [
     {
@@ -1392,6 +1395,370 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2020年9月（日本吟剣詩舞振興会）",
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2093/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+}
+);
+
+// ----- 2026-12-22 追加分（ノウハウ編） -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "taikai-kinchou",
+  "category": "taikai",
+  "title": "緊張との付き合い方",
+  "reading": "きんちょうとのつきあいかた",
+  "aliases": [
+    "あがり",
+    "声が震える",
+    "緊張"
+  ],
+  "tags": [
+    "本番",
+    "上達"
+  ],
+  "summary": "抑え込もうとせず、頑張っている証として受け入れる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "本番で声や足が震えるのは、珍しいことではない。無理に消そうとすると、かえって気になってしまう。"
+    },
+    {
+      "heading": "受け入れる",
+      "text": "詩吟ちゃんねるの解説は、緊張するのは、ふだんと違う舞台に立とうとしている証だと考え、「よく頑張っている」と自分に声をかけることをすすめている。"
+    },
+    {
+      "heading": "研究でも",
+      "text": "2014年に発表されたアメリカの研究では、本番前の不安を「落ち着こう」と抑えるより、「わくわくしている」ととらえ直した人のほうが、歌や話の出来がよかったと報告されている。詩吟で調べたものではないが、参考になる。"
+    },
+    {
+      "heading": "期待しすぎない",
+      "text": "本番で出せるのは実力の6割、8割出れば上出来。そう考えておくと気が楽になる。振興会の音楽講座も、前日までは諦めずに努力し、当日は「諦めが肝心」と説いている。"
+    },
+    {
+      "heading": "舞台の上では",
+      "text": "・足の裏で床を踏む\n・目線は一点に決める（客席後ろの非常灯など）\n・前のめりにならず、いつもよりゆっくり"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "胸に手を当て、緊張している自分を認める",
+      "「楽しみだ」と声に出して言ってみる",
+      "舞台では足の裏に意識を置く",
+      "目線を一点に決め、ひと呼吸ためてから吟じ出す"
+    ]
+  },
+  "related_ids": [
+    "taikai-toujitsu",
+    "taikai-butaisode",
+    "taikai-honban-ontei",
+    "gihou-tameru"
+  ],
+  "sources": [
+    {
+      "title": "【詩吟ch】大会本番で声が震える時の対策（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/sjzk9v8l",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "【詩吟ch】詩吟の大会本番で実力を発揮する方法（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/qytaxdz6",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2826/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "Brooks「Get excited: reappraising pre-performance anxiety as excitement」（2014年／英語論文の要旨）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24364682/",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-toujitsu",
+  "category": "taikai",
+  "title": "大会前日と当日の過ごし方",
+  "reading": "たいかいぜんじつととうじつのすごしかた",
+  "aliases": [
+    "本番前",
+    "声出し",
+    "ルーティン"
+  ],
+  "tags": [
+    "本番",
+    "練習法"
+  ],
+  "summary": "直すのは2日前まで。当日は決めた手順をこなすだけにする。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "本番の直前にあわてて練習を増やすと、声も心も疲れる。やることを先に決めておく。ここでは詩吟ちゃんねるの配信者の例を紹介する。"
+    },
+    {
+      "heading": "2日前まで",
+      "text": "直したい所は、ここまでに終える。"
+    },
+    {
+      "heading": "前日",
+      "text": "のどを休める日。吟じるとしても1、2回、軽く。"
+    },
+    {
+      "heading": "当日の声出しの例",
+      "text": "・体をほぐす\n・五十音などで口を動かす\n・素読を5回。気をつける点を思い出しながら\n・通して吟じるのは1回だけ。失敗してもやり直さない"
+    },
+    {
+      "heading": "出番の直前",
+      "text": "詩文と、気をつける点二つか三つを確かめるのは、三人ほど前まで。後は考えない。"
+    },
+    {
+      "heading": "人によって違う",
+      "text": "回数を重ねると声がよくなる人も、荒れる人もいる。上の回数はあくまで一例。自分に合う量を、ふだんの練習で見つけておく。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "本番の一週間前に、当日と同じ手順を試す",
+      "声出しの回数と、そのときの声の調子を書いておく",
+      "当日の手順を紙に書いて持っていく"
+    ]
+  },
+  "related_ids": [
+    "taikai-kinchou",
+    "taikai-butaisode",
+    "gihou-koe-kasure",
+    "gihou-sodoku",
+    "gihou-junbi-undo"
+  ],
+  "sources": [
+    {
+      "title": "【詩吟ch】詩吟の大会本番で実力を発揮する方法（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/qytaxdz6",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2826/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-butaisode",
+  "category": "taikai",
+  "title": "舞台袖から吟じ出しまで",
+  "reading": "ぶたいそでからぎんじだしまで",
+  "aliases": [
+    "出番前",
+    "舞台袖"
+  ],
+  "tags": [
+    "本番",
+    "音程"
+  ],
+  "summary": "歩きながら小さく声を出し、最初の一声の高さを合わせておく。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "舞台袖では5〜10分ほど声を出せない時間が続くことがある。発声練習で合わせた高さは、その間に薄れてしまう。"
+    },
+    {
+      "heading": "歩きながら声を出す",
+      "text": "振興会の音楽講座は、袖から中央へ歩く間に、流れ始めた伴奏を聴きながら小さく声を出す習慣をすすめている。前奏と同じ音でなくてもよい。自分の声を直前に自分の耳で聴くことが大切だという。"
+    },
+    {
+      "heading": "なぜ効くのか",
+      "text": "人は、出した声を耳で確かめて高さを直している。その時間はベテランで100分の1秒ほど、慣れない人では10分の1秒以上。後のほうは、聴き手にも迷いとして聞こえてしまう。先に合わせておけば、迷いがなくなる。"
+    },
+    {
+      "heading": "前の人の本数に引っ張られない",
+      "text": "直前の人が違う高さで吟じると、つられて出だしがずれることがある。順番と本数が分かるなら、心づもりをしておく。"
+    },
+    {
+      "heading": "先に確かめておくこと",
+      "text": "歩く間に声を出してよいかは、大会の決まりや雰囲気による。迷ったら先生に聞いておく。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "家で、数歩歩いて立ち止まるまでに伴奏を流す",
+      "歩きながら、伴奏の音を小さく口ずさむ",
+      "立ち止まり、ひと呼吸ためて吟じ出す"
+    ]
+  },
+  "related_ids": [
+    "gihou-ginjidashi",
+    "taikai-honban-ontei",
+    "taikai-kinchou",
+    "gihou-waon",
+    "taikai-toujitsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年10月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12959/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "【詩吟ch】音程の悩み編④ 大会で音程がズレやすい人へ（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/jvpnft2g",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-honban-ontei",
+  "category": "taikai",
+  "title": "本番で音程がずれる",
+  "reading": "ほんばんでおんていがずれる",
+  "aliases": [
+    "本番の音程"
+  ],
+  "tags": [
+    "本番",
+    "音程",
+    "上達"
+  ],
+  "summary": "練習では合うのに、舞台では高くなる。その原因と備え。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "本番では気持ちがはやり、高さが上がりやすい。速くなる、前のめりになる、言葉が雑になる。どれも音がずれる合図である。"
+    },
+    {
+      "heading": "ブレーキをかける",
+      "text": "いつもより少しゆっくり、主音に一つずつ着地するつもりで吟じる。姿勢も前に出さず、堂々と構える。"
+    },
+    {
+      "heading": "伴奏と合う所を決めておく",
+      "text": "吟と伴奏が同じ音になる所を、前もって二、三か所見つけておく。転句の直前などに多い。そこで合わなければ、次の言葉で直せる。"
+    },
+    {
+      "heading": "本番こそ録音する",
+      "text": "詩吟ちゃんねるの解説は、本番の録音に一番の学びがあると強調している。ふだん隠れている癖が出るからである。録音や録画が許されているかは、大会の決まりを確かめる。"
+    },
+    {
+      "heading": "終わったら",
+      "text": "どこからずれたかを半分ずつ分けて探し、次の練習の課題にする。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "伴奏と同じ音になる所を、譜に印をつける",
+      "人前で吟じる機会をつくり、録音する",
+      "練習の録音と並べて、速さと高さを比べる"
+    ]
+  },
+  "related_ids": [
+    "taikai-butaisode",
+    "taikai-kinchou",
+    "gihou-shuon",
+    "gihou-honsu-zure",
+    "bansou-taikai-bansou"
+  ],
+  "sources": [
+    {
+      "title": "【詩吟ch】音程の悩み編④ 大会で音程がズレやすい人へ（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/jvpnft2g",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "【詩吟ch】音程の悩み編⑤ 音程を安定させるポイント7つ（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/dns3emgu",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-gougin-honsu",
+  "category": "taikai",
+  "title": "声の高さが違う人どうしの合吟",
+  "reading": "こえのたかさがちがうひとどうしのごうぎん",
+  "aliases": [
+    "合吟の本数",
+    "本数違い"
+  ],
+  "tags": [
+    "合吟",
+    "音程"
+  ],
+  "summary": "出ない音は無理に出さない。得意な高さで役割を分ける。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "合吟では全員が同じ本数で吟じるが、実際には声の高さはまちまち。振興会の音楽講座は、水1本から4本までの人が2本で合吟する例で、役割の分け方を説明している。"
+    },
+    {
+      "heading": "低い声の人",
+      "text": "高い「シ」「ド」は、最初から声を出さないと決める。その代わり、低い「ラ」の所をしっかり受け持つ。"
+    },
+    {
+      "heading": "高い声の人",
+      "text": "低い音で張り上げると上ずるので、小さくてもよいから正確に。高い「シ」「ド」で、みなの分まで声を張る。"
+    },
+    {
+      "heading": "「だいたい同じ」は濁りになる",
+      "text": "低めの声が一人混ざるだけでも濁って聞こえ、数人になると全体が低く感じられるという。"
+    },
+    {
+      "heading": "本番の誘惑",
+      "text": "練習で守れていても、本番では「出そうだ」と思って高音を絞り出しやすい。苦しい声は、聴く人も苦しくさせる。"
+    },
+    {
+      "heading": "練習の量",
+      "text": "講座によると、多くのチームの合同練習が年に10〜20回ほどなのに対し、上位に入るチームは年に100回ほど重ねていると聞いたという。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "一人ずつ、楽に出る一番高い音と低い音を調べる",
+      "出さない音を、一人ひとりの譜に書き込む",
+      "高い所だけ、低い所だけを合わせる",
+      "録音し、濁る所の担当を見直す"
+    ]
+  },
+  "related_ids": [
+    "taikai-gougin-soroi",
+    "gihou-honsu",
+    "gihou-sanshu-honsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12627/",
       "accessed": "2026-12-22",
       "reliability": "official"
     }

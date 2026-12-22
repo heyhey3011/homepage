@@ -297,7 +297,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "bansou-conductor-bansou",
-    "taikai-shinsa-kijun-gainen"
+    "taikai-shinsa-kijun-gainen",
+    "bansou-kyoku-erabi",
+    "taikai-honban-ontei"
   ],
   "sources": [
     {
@@ -416,7 +418,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-waon",
     "yougo-hougaku-bansou",
     "jinbutsu-funakawa-toshio",
-    "yougo-joei-honei"
+    "yougo-joei-honei",
+    "gihou-harmony",
+    "bansou-kyoku-erabi"
   ],
   "sources": [
     {
@@ -603,6 +607,65 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2025年7月（日本吟剣詩舞振興会）",
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13340/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+}
+);
+
+// ----- 2026-12-22 追加分（ノウハウ編） -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "bansou-kyoku-erabi",
+  "category": "bansou",
+  "title": "伴奏曲の選び方",
+  "reading": "ばんそうきょくのえらびかた",
+  "aliases": [
+    "伴奏曲"
+  ],
+  "tags": [
+    "伴奏",
+    "上達"
+  ],
+  "summary": "曲名や人のすすめではなく、自分の耳と詩の読み方で選ぶ。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "同じ詩でも、勇ましさを聴かせたいのか、無念さを聴かせたいのかで、合う伴奏は変わる。"
+    },
+    {
+      "heading": "自分で聴いて決める",
+      "text": "振興会の音楽講座は、一番よくないのは、人に指定された曲を、中身を考えずに使うことだと説明している。同じ曲を「強い」と感じる人もいれば、「重い」「暗い」と感じる人もいる。"
+    },
+    {
+      "heading": "選ぶ手順",
+      "text": "・詩で何を一番伝えたいかを決める\n・自分の本数で伴奏を聴く\n・感じたことを言葉で書き出す\n・詩の中心と合うものを残す"
+    },
+    {
+      "heading": "本数で印象が変わる",
+      "text": "同じ曲でも、高さが変わると明るさや重さが違って聞こえる。必ず吟じる本数で確かめる。"
+    },
+    {
+      "heading": "確かめること",
+      "text": "大会によって、使える伴奏が決まっていることがある。要項を先に見ておく。"
+    }
+  ],
+  "fields": {},
+  "related_ids": [
+    "bansou-tsukekata",
+    "bansou-taikai-bansou",
+    "gihou-sanshu-honsu",
+    "gihou-shijou-hyougen"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2022年8月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-11735/",
       "accessed": "2026-12-22",
       "reliability": "official"
     }
