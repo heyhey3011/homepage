@@ -53,7 +53,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "dougu-sensu",
     "dougu-goukin-soroi",
-    "dougu-hatsu-soroeru"
+    "dougu-hatsu-soroeru",
+    "dougu-kenbu-ishou",
+    "dougu-shibu-ishou"
   ],
   "sources": [
     {
@@ -103,7 +105,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "guide_type": "道具"
   },
   "related_ids": [
-    "dougu-butai-ishou"
+    "dougu-butai-ishou",
+    "dougu-maiougi"
   ],
   "sources": [
     {
@@ -153,7 +156,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "guide_type": "服装・マナー"
   },
   "related_ids": [
-    "dougu-butai-ishou"
+    "dougu-butai-ishou",
+    "taikai-gougin-soroi"
   ],
   "sources": [
     {
@@ -197,7 +201,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "dougu-butai-ishou",
-    "bansou-conductor-bansou"
+    "bansou-conductor-bansou",
+    "gihou-mic"
   ],
   "sources": [
     {
@@ -245,7 +250,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "dougu-butai-ishou",
     "bansou-onsource-nyushu",
-    "gihou-conductor"
+    "gihou-conductor",
+    "yougo-kouseigin"
   ],
   "sources": [
     {
@@ -265,5 +271,162 @@ window.SHIGIN_DAIJITEN.entries.push(
   "video_ids": [],
   "performer_ids": [],
   "updated": "2026-07-12"
+}
+);
+
+// ----- 2026-12-22 追加分 -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "dougu-kenbu-ishou",
+  "category": "dougu",
+  "title": "剣舞の衣装",
+  "reading": "けんぶのいしょう",
+  "aliases": [
+    "紋付",
+    "袴",
+    "鉢巻",
+    "たすき"
+  ],
+  "tags": [
+    "装束",
+    "服装"
+  ],
+  "summary": "紋付や稽古着に袴。簡素に整え、刀の動きを引き立てる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本吟剣詩舞振興会のコンクールの決まりとして、紋付などの和服か稽古着に袴を着け、なるべく簡素にすること、足袋とたすきは自由とすることが紹介されている。流派ごとの発表会でも、これに近い装いが多い。"
+    },
+    {
+      "heading": "鉢巻とたすき",
+      "text": "戦いの場面を表すときに、鉢巻を締め、たすきをかけることがある。"
+    },
+    {
+      "heading": "選ぶときの目安",
+      "text": "体を大きく使うので、動きやすさが第一。詩の内容に合っているかも考える。決まりは年度によって変わることがあるので、大会に出る前に要項と先生に確かめる。"
+    }
+  ],
+  "fields": {},
+  "related_ids": [
+    "yougo-kenbu",
+    "dougu-shibu-ishou",
+    "dougu-butai-ishou",
+    "jinbutsu-hibino-raifu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟剣詩舞の衣装を考える 2020年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1671/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "剣詩舞とは - 日本吟剣詩舞振興会",
+      "url": "https://www.ginken.or.jp/index.php/about-kenshibu/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "dougu-shibu-ishou",
+  "category": "dougu",
+  "title": "詩舞の衣装",
+  "reading": "しぶのいしょう",
+  "aliases": [],
+  "tags": [
+    "装束",
+    "服装"
+  ],
+  "summary": "和服に袴が基本。着流しや派手な舞踊衣装は避ける。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本吟剣詩舞振興会のコンクールの決まりとして、和服に袴を着け、なるべく簡素にすることが紹介されている。柄はあってもよいが、袴のない着流しや、歌舞伎・日本舞踊のような派手な衣装は使えない。"
+    },
+    {
+      "heading": "なぜ控えめなのか",
+      "text": "詩舞は剣舞の格調を受け継いで生まれた舞とされる。衣装は色合いで詩の世界を表し、細かな絵柄は扇に任せるなど、控えめな工夫が好まれる。コンクール以外の演奏会では、より自由な工夫も見られる。"
+    },
+    {
+      "heading": "注意",
+      "text": "大会の服装規定は年度によって変わることがある。要項と先生に確かめるのが確実。"
+    }
+  ],
+  "fields": {},
+  "related_ids": [
+    "yougo-shibu",
+    "dougu-maiougi",
+    "dougu-kenbu-ishou",
+    "dougu-butai-ishou"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟剣詩舞の衣装を考える 2020年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1715/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "dougu-maiougi",
+  "category": "dougu",
+  "title": "舞扇",
+  "reading": "まいおうぎ",
+  "aliases": [
+    "扇",
+    "詩舞の扇"
+  ],
+  "tags": [
+    "道具",
+    "所作"
+  ],
+  "summary": "詩舞や剣舞で使う扇。山にも月にも盃にも見立てられる、舞の主役の小道具。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩舞では、骨が十本、長さ一尺（約30センチ）ほどの舞扇を使う。小さな子どもには八〜九寸のものが合う。日ごろ涼をとる扇子より大きく、しっかりしている。"
+    },
+    {
+      "heading": "扇の技",
+      "text": "・要返し：扇の要を軸に、くるりと返す\n・かざし：扇を頭上や額の前に掲げる\n・二枚扇：両手に一枚ずつ持って舞う"
+    },
+    {
+      "heading": "見立てる楽しさ",
+      "text": "開いた扇は、山や月、波、盃などに見立てられる。何を表しているのか考えながら見ると、詩舞がぐっと分かりやすくなる。"
+    },
+    {
+      "heading": "吟者の扇との違い",
+      "text": "吟じる人が手に持つ扇子は、姿を整えるためのもので、開いて舞うことはない。"
+    }
+  ],
+  "fields": {},
+  "related_ids": [
+    "yougo-shibu",
+    "dougu-sensu",
+    "dougu-shibu-ishou",
+    "yougo-gekiken-kougyou"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟剣詩舞の衣装を考える 2020年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1715/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
 }
 );

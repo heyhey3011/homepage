@@ -41,7 +41,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-tanden",
     "gihou-koe-wo-haru",
-    "gihou-shisei"
+    "gihou-shisei",
+    "gihou-ikitsugi"
   ],
   "sources": [
     {
@@ -93,7 +94,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "gihou-fukushiki-kokyu",
-    "gihou-koe-wo-haru"
+    "gihou-koe-wo-haru",
+    "gihou-kyoumei"
   ],
   "sources": [
     {
@@ -141,7 +143,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "gihou-fukushiki-kokyu",
-    "gihou-koe-wo-haru"
+    "gihou-koe-wo-haru",
+    "gihou-kyoumei"
   ],
   "sources": [
     {
@@ -193,7 +196,11 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-hiki",
     "gihou-yoin",
-    "gihou-kassetsu-renshu"
+    "gihou-kassetsu-renshu",
+    "jinbutsu-funakawa-toshio",
+    "gihou-nionsetsu-ippaku",
+    "gihou-museika",
+    "gihou-n-hatsuon"
   ],
   "sources": [
     {
@@ -283,7 +290,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "practice_steps": []
   },
   "related_ids": [
-    "gihou-koe-wo-haru"
+    "gihou-koe-wo-haru",
+    "gihou-kyoumei"
   ],
   "sources": [
     {
@@ -334,7 +342,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-fukushiki-kokyu",
     "gihou-tanden",
-    "gihou-shisei"
+    "gihou-shisei",
+    "gihou-kyoumei"
   ],
   "sources": [
     {
@@ -381,7 +390,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-umiji",
     "gihou-yoin",
     "gihou-fushimawashi",
-    "yougo-setchou"
+    "yougo-setchou",
+    "gihou-kobushi",
+    "gihou-vibrato"
   ],
   "sources": [
     {
@@ -474,7 +485,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-umiji",
     "gihou-yoin",
-    "gihou-mimikopi"
+    "gihou-mimikopi",
+    "gihou-watari",
+    "gihou-museika"
   ],
   "sources": [
     {
@@ -523,7 +536,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "practice_steps": []
   },
   "related_ids": [
-    "gihou-shoshinsha-saisho"
+    "gihou-shoshinsha-saisho",
+    "gihou-watari",
+    "gihou-nionsetsu-ippaku",
+    "taikai-accent-shinsa"
   ],
   "sources": [
     {
@@ -574,7 +590,11 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "gihou-mimikopi",
-    "gihou-fushimawashi"
+    "gihou-fushimawashi",
+    "gihou-nionsetsu-ippaku",
+    "gihou-ikitsugi",
+    "gihou-ginji-jikan",
+    "gihou-jiyuu-rhythm"
   ],
   "sources": [
     {
@@ -624,7 +644,10 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-hiki",
     "gihou-umiji",
-    "gihou-boin-shiin-hatsuon"
+    "gihou-boin-shiin-hatsuon",
+    "gihou-vibrato",
+    "gihou-museika",
+    "gihou-ginji-jikan"
   ],
   "sources": [
     {
@@ -669,7 +692,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-conductor",
     "gihou-ontei-renshu",
-    "yougo-honsu"
+    "yougo-honsu",
+    "gihou-honsu-piano"
   ],
   "sources": [
     {
@@ -735,7 +759,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ontei-renshu",
     "gihou-rokuon-jiko-bunseki",
     "yougo-conductor",
-    "kyoshitsu-dogu-kihon"
+    "kyoshitsu-dogu-kihon",
+    "gihou-kaimei"
   ],
   "sources": [
     {
@@ -837,7 +862,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-fushimawashi",
     "gihou-shoshinsha-saisho",
-    "yougo-sodoku"
+    "yougo-sodoku",
+    "gihou-nionsetsu-ippaku"
   ],
   "sources": [
     {
@@ -892,7 +918,10 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-honsu",
     "gihou-conductor",
-    "gihou-shoshinsha-saisho"
+    "gihou-shoshinsha-saisho",
+    "gihou-waon",
+    "gihou-you-onkai",
+    "gihou-kaimei"
   ],
   "sources": [
     {
@@ -945,7 +974,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "gihou-ma",
-    "gihou-rokuon-jiko-bunseki"
+    "gihou-rokuon-jiko-bunseki",
+    "yougo-nhk-housou"
   ],
   "sources": [
     {
@@ -991,7 +1021,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "gihou-conductor",
-    "gihou-ontei-renshu"
+    "gihou-ontei-renshu",
+    "gihou-vibrato",
+    "gihou-mic"
   ],
   "sources": [
     {
@@ -1198,7 +1230,11 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "gihou-fukushiki-kokyu",
-    "gihou-hiki"
+    "gihou-hiki",
+    "jinbutsu-ishihara-junko",
+    "gihou-kobushi",
+    "gihou-vibrato",
+    "gihou-jiyuu-rhythm"
   ],
   "sources": [
     {
@@ -1246,7 +1282,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "practice_steps": []
   },
   "related_ids": [
-    "gihou-shijou-hyougen"
+    "gihou-shijou-hyougen",
+    "yougo-gincho-no-shurui"
   ],
   "sources": [
     {
@@ -1337,7 +1374,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ma",
     "gihou-yoin",
     "gihou-fukushiki-kokyu",
-    "yougo-setchou"
+    "yougo-setchou",
+    "yougo-gincho-no-shurui"
   ],
   "sources": [
     {
@@ -1373,6 +1411,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "初心者の習得法",
       "text": "初心者はこの独特の音階を耳で覚えることが最初のステップとして紹介されており、「吟トレ」のようなアプリを使って音階を確認しながら練習する方法が勧められている。和歌は前半（序詠）と後半（本詠）で異なる音階感覚を持つとする解説もあり、序詠では低音がよく使われる傾向があるとされる。"
+    },
+    {
+      "heading": "陰音階と「四七抜き短音階」の関係",
+      "text": "二つは使う音が同じ「ミ・ファ・ラ・シ・ド」で、落ち着く音（主音）が違う。「ミ」に落ち着くのが陰音階、「ラ」に落ち着くのが四七抜き短音階である。漢詩の絶句は陰音階で動き、和歌の序詠では四七抜き短音階の色合いが強くなると、振興会の音楽講座は説明している。"
     }
   ],
   "fields": {
@@ -1384,7 +1426,13 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-honsu",
     "gihou-conductor",
     "gihou-shoshinsha-saisho",
-    "yougo-insenpou-yousenpou"
+    "yougo-insenpou-yousenpou",
+    "yougo-joei-honei",
+    "gihou-waon",
+    "gihou-you-onkai",
+    "gihou-waka-no-fushi",
+    "gihou-kaimei",
+    "gihou-honsu-piano"
   ],
   "sources": [
     {
@@ -1398,12 +1446,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://note.com/shigispel/n/nb43e48bc92d4",
       "accessed": "2026-07-11",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2020年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1663/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "gihou-shisei",
@@ -1434,7 +1488,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "gihou-koe-wo-haru",
-    "gihou-junbi-undo"
+    "gihou-junbi-undo",
+    "gihou-mic"
   ],
   "sources": [
     {
@@ -1536,7 +1591,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-hiki",
     "gihou-ginpou-gincho",
     "gihou-sodoku",
-    "yougo-setchou"
+    "yougo-setchou",
+    "gihou-kobushi",
+    "gihou-watari"
   ],
   "sources": [
     {
@@ -1592,7 +1649,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-tanden",
     "gihou-accent",
-    "gihou-shijou-hyougen"
+    "gihou-shijou-hyougen",
+    "yougo-biwa-to-shigin",
+    "gihou-waon"
   ],
   "sources": [
     {
@@ -1696,7 +1755,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-fukushiki-kenko",
     "gihou-fukushiki-kokyu",
-    "gihou-koe-wo-haru"
+    "gihou-koe-wo-haru",
+    "gihou-ikitsugi"
   ],
   "sources": [
     {
@@ -1716,5 +1776,1009 @@ window.SHIGIN_DAIJITEN.entries.push(
   "video_ids": [],
   "performer_ids": [],
   "updated": "2026-07-12"
+}
+);
+
+// ----- 2026-12-22 追加分 -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "gihou-kobushi",
+  "category": "gihou",
+  "title": "コブシ（小節）",
+  "reading": "こぶし",
+  "aliases": [
+    "小節",
+    "上回し",
+    "下回し"
+  ],
+  "tags": [
+    "節回し",
+    "技法"
+  ],
+  "summary": "音が動くところに入れる短い飾りの節。詩吟では「上回し」が欠かせないとされる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "ある音から次の音へ移るとき、間に短い音を回し入れる飾りの節。大きく「上回し」と「下回し」に分かれる。"
+    },
+    {
+      "heading": "上回し",
+      "text": "節が下がるところで、いったん上の音へ軽く回しかけてから下りる。たとえば六（シ）から五（ラ）へ下りるとき、「六・七・六・五」と、すぐ上の七（ド）に触れてから下りる。流れるような美しい印象になり、振興会の音楽講座では吟詠に不可欠な技とされている。"
+    },
+    {
+      "heading": "続けて使わない",
+      "text": "下がる音のすべてにコブシを入れると、短い同じ間のくり返しになり、一定のリズムが生まれて詩吟らしさが消えてしまう。解説では、一つおきに入れるか、間を少し長くとってから次を入れるようにとしている。"
+    },
+    {
+      "heading": "ビブラートとの違い",
+      "text": "コブシは「音から音へ移る途中の飾り」、ビブラートは「のばす音の揺れ」。似て聞こえても役割が違う。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": [
+      "下がる節を選び、まずコブシなしで二つの音を正確に歌う",
+      "すぐ上の音を短くはさんで、ゆっくり「六・七・六・五」と歌う",
+      "形を保ったまま、少しずつ速くする",
+      "高い音から低い音へ、順に同じ形をくり返す",
+      "詩の中で入れる場所を決め、続けて入れない"
+    ]
+  },
+  "related_ids": [
+    "gihou-yuri",
+    "gihou-fushimawashi",
+    "gihou-vibrato",
+    "gihou-karaoke-chigai",
+    "yougo-biwa-to-shigin",
+    "jinbutsu-nagata-kinshin",
+    "gihou-jiyuu-rhythm"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟剣音楽の基礎知識 2020年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1714/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2025年5月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13260/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-vibrato",
+  "category": "gihou",
+  "title": "ビブラート",
+  "reading": "びぶらーと",
+  "aliases": [],
+  "tags": [
+    "節回し",
+    "技法"
+  ],
+  "summary": "のばす声を細かく揺らす歌い方。詩吟では控えめが基本とする解説が多い。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "のばした声の高さや強さを、細かく揺らす歌い方。カラオケや洋楽の歌唱ではよく使われる。"
+    },
+    {
+      "heading": "詩吟で使ってよいか",
+      "text": "禁止の決まりはない。ただ、日本の古くからの歌では装飾の中心はコブシで、ビブラートはあまり使われてこなかった。振興会の音楽講座は、多すぎると騒がしく聞こえるとして、控えめをすすめている。"
+    },
+    {
+      "heading": "使うなら",
+      "text": "揺れの「深さ」「速さ」「占める時間」の三つが目安になる。浅く、短くとどめれば、余韻に自然に溶け込みやすい。"
+    },
+    {
+      "heading": "無意識の揺れに注意",
+      "text": "息の支えが足りずに声が震えているだけの場合もある。録音して、まっすぐのばした声と聴き比べてみるとよい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": [
+      "一つの音を8秒ほど、揺らさずまっすぐのばす",
+      "録音して、意図しない揺れがないか聴く",
+      "最後の1〜2秒だけ浅く揺らしてみて、違いを比べる"
+    ]
+  },
+  "related_ids": [
+    "gihou-kobushi",
+    "gihou-yuri",
+    "gihou-yoin",
+    "gihou-karaoke-chigai",
+    "gihou-rokuon-jiko-bunseki"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2025年5月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13260/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-watari",
+  "category": "gihou",
+  "title": "渡り",
+  "reading": "わたり",
+  "aliases": [],
+  "tags": [
+    "節回し",
+    "技法"
+  ],
+  "summary": "言葉の一音目と二音目を同じ高さで吟じ、その直後に高さを変える歌い方。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "言葉の出だしの二つの音を同じ高さで続け、そのあとで次の高さへ移る歌い方。言葉への思い入れを込めたり、旋律を滑らかにしたりするために使われてきた。"
+    },
+    {
+      "heading": "コンクールでは",
+      "text": "日本語の自然な高低（アクセント）を大切にする審査が取り入れられてから、渡りは言葉の高低と食い違うとして減点の対象になった。振興会の音楽講座は、その扱いがしだいに厳しくなった経緯を紹介し、見直してもよいのではという意見も添えている。"
+    },
+    {
+      "heading": "迷ったら",
+      "text": "コンクールに出るなら、大会の規定と先生の指示に従うのが確実。発表会などでは、流派の節として大切にされていることもある。"
+    }
+  ],
+  "fields": {
+    "difficulty": "上級",
+    "skill_type": "節回し",
+    "practice_steps": []
+  },
+  "related_ids": [
+    "gihou-accent",
+    "taikai-accent-shinsa",
+    "gihou-fushimawashi",
+    "gihou-hiki"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2025年2月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13180/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-nionsetsu-ippaku",
+  "category": "gihou",
+  "title": "二音節一拍",
+  "reading": "におんせついっぱく",
+  "aliases": [
+    "二音一拍"
+  ],
+  "tags": [
+    "発音",
+    "基礎"
+  ],
+  "summary": "日本語は二つの音をひとまとまりにして進む、という読みのリズム。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "「はる・かぜ・が」のように、日本語は二つの音で一つの拍をつくりながら進む。振興会の音楽講座は、これを吟の言葉運びの土台として紹介している。"
+    },
+    {
+      "heading": "くずれやすい例",
+      "text": "三つの音を固めて、残りの一音を離す読み方（「3と1」の読み）は、言葉が不自然に聞こえる原因になる。講座では、近年この読みが増えたと指摘している。"
+    },
+    {
+      "heading": "助詞の扱い",
+      "text": "「が」「の」「を」などの助詞は、直前でほんの少し区切り、弱めの声で添える。前の音をのばして遅らせるのとは違うので注意したい。"
+    },
+    {
+      "heading": "自分の声で確かめる",
+      "text": "節をつける前に、手で軽く拍を打ちながら素読してみると、くずれている箇所に気づきやすい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "書き下し文を、二音ごとに区切り線を入れて書く",
+      "手拍子を打ちながら、線のとおりに素読する",
+      "助詞の前で少し区切り、助詞を弱く読む",
+      "拍の感じを残したまま、節をつけて吟じる"
+    ]
+  },
+  "related_ids": [
+    "gihou-sodoku",
+    "gihou-accent",
+    "gihou-boin-shiin-hatsuon",
+    "gihou-ma",
+    "gihou-jiyuu-rhythm"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13104/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-museika",
+  "category": "gihou",
+  "title": "母音の無声化",
+  "reading": "ぼいんのむせいか",
+  "aliases": [
+    "無声母音"
+  ],
+  "tags": [
+    "発音"
+  ],
+  "summary": "「です」の「す」のように母音が消える発音。詩吟では声を残して節をつける。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "ふだんの話し言葉では、「〜です」の「す」や「きし（岸）」の「き」のように、母音がほとんど声にならないことがある。これを無声化という。"
+    },
+    {
+      "heading": "詩吟では",
+      "text": "声にならない音には節をつけられない。そのため、とくに句の終わりでは母音をはっきり響かせる必要がある。振興会の音楽講座も、語尾の無声化は吟には当てはめられないと説明している。"
+    },
+    {
+      "heading": "やりすぎにも注意",
+      "text": "母音を強く押し出しすぎると、今度は言葉が重く聞こえる。子音をはっきり、母音はやわらかく続けるのがこつ。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "句の最後の一音だけを取り出し、母音をのばしてみる",
+      "声が消えずに続いているか録音で確かめる",
+      "句全体を通して吟じる"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-yoin",
+    "gihou-n-hatsuon",
+    "gihou-hiki"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12638/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-n-hatsuon",
+  "category": "gihou",
+  "title": "「ン」の発音",
+  "reading": "んのはつおん",
+  "aliases": [
+    "撥音",
+    "はねる音"
+  ],
+  "tags": [
+    "発音"
+  ],
+  "summary": "次に来る音で口の形が決まる「ン」。響かせ方のこつ。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "「ン」は鼻に抜ける音。「必ず口を閉じる」と教わることも多いが、振興会の音楽講座では、口を閉じるか開くかは次に来る音で自然に決まると説明している。"
+    },
+    {
+      "heading": "口の形の例",
+      "text": "・煙霧（えんむ）：次が「む」なので、口を閉じる\n・堅固（けんご）：次が「ご」なので、口は開いたまま\n・間（かん）で終わるとき：口は開いたまま\n・古語の「行きけむ」：書き方は「む」でも「ン」と読み、語尾で口を閉じる"
+    },
+    {
+      "heading": "響かせる工夫",
+      "text": "「ン」を長くのばすと、音がこもって弱くなりやすい。講座では、鼻だけでなく口からも同時に声を出す裏技を紹介している。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "「えんむ」「けんご」「かん」をゆっくり読み、唇の形の違いを確かめる",
+      "鼻に軽く指を当て、響きを感じながら「ン」をのばす",
+      "詩の中の「ン」で終わる言葉を選び、弱くならないようにのばす"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-kyoumei",
+    "gihou-museika"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年11月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13166/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-kyoumei",
+  "category": "gihou",
+  "title": "共鳴",
+  "reading": "きょうめい",
+  "aliases": [
+    "響き"
+  ],
+  "tags": [
+    "発声"
+  ],
+  "summary": "声を体の中の空間に響かせること。力まなくても、よく通る声になる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "声帯で生まれた小さな音は、のどや口、鼻の空間に響いて大きく豊かになる。これを共鳴という。大きな声を出そうと力むより、響く場所をつくるほうが、楽に遠くまで届く。"
+    },
+    {
+      "heading": "見つけ方",
+      "text": "振興会の音楽講座は、「イ」の口から「ン」のほうへほんの少しだけ寄せる練習を紹介している。口の中や鼻のあたりに、びりびりとした響きを感じるところを探す。"
+    },
+    {
+      "heading": "無理をしない",
+      "text": "のどが痛くなるのは力が入っている合図。痛みや声がれが続くときは練習を休み、長引く場合は耳鼻咽喉科で相談を。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "口を軽く閉じ、小さな声でハミングする",
+      "「イ」とのばし、少しずつ「ン」に近づける",
+      "響きが強くなったところで止め、そのままのばす",
+      "響きを保ったまま「ア」「オ」へ移る"
+    ]
+  },
+  "related_ids": [
+    "gihou-n-hatsuon",
+    "gihou-koe-wo-haru",
+    "gihou-jigoe-uragoe",
+    "gihou-nodo-care",
+    "gihou-tanden"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年8月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12980/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "『吟詠の発声法と発音』の紹介（MAUVE）",
+      "url": "https://mauve-pbl.com/pg492.html",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-ikitsugi",
+  "category": "gihou",
+  "title": "息継ぎ（息を盗む）",
+  "reading": "いきつぎ",
+  "aliases": [
+    "ブレス",
+    "息を盗む"
+  ],
+  "tags": [
+    "呼吸",
+    "技法"
+  ],
+  "summary": "節の流れを切らずに一瞬で息を吸う技。どこで吸うかで詩の伝わり方が変わる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩吟は一息が長いので、息を吸う場所と吸い方が大切になる。節の切れ目ではゆっくり吸い、それ以外の場所では、聴き手に気づかれないよう一瞬で吸う。これを「息を盗む」という。"
+    },
+    {
+      "heading": "昔と今",
+      "text": "振興会の音楽講座によると、昔は絶句一題を6回ほどの息で、1分20〜30秒で吟じていた。今は節回しが増え、一つひとつもゆっくりになったため、およそ16回の息で吟じる人がほとんどだという。昔の吟者より息継ぎが多くても、気にしすぎなくてよい。"
+    },
+    {
+      "heading": "場所の決め方",
+      "text": "言葉の途中で切ると、意味が分かれて聞こえてしまう。書き下し文の意味の切れ目に印をつけ、足りないところだけ「盗む」場所を決めておく。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "呼吸",
+    "practice_steps": [
+      "詩文に、しっかり吸う場所と盗む場所の印を分けて書く",
+      "おなかをゆるめ、口と鼻から音を立てずに一瞬で吸う練習をする",
+      "印のとおりに素読する",
+      "節をつけて吟じ、録音で息の音が目立たないか確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-kokyu-jiritsu",
+    "gihou-fukushiki-kokyu",
+    "gihou-ma",
+    "gihou-ginji-jikan",
+    "yougo-gogon-shichigon",
+    "taikai-gougin-soroi"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年5月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13971/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-ginji-jikan",
+  "category": "gihou",
+  "title": "吟じる長さ（二分以内）",
+  "reading": "ぎんじるながさ",
+  "aliases": [
+    "二分以内",
+    "吟詠時間"
+  ],
+  "tags": [
+    "基礎",
+    "用語"
+  ],
+  "summary": "絶句一題は2分以内が今の目安。昔はもっと短く吟じていた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本吟剣詩舞振興会のコンクールには「二分以内」の規定がある。音楽講座によると、長い吟が増えて大会が時間どおりに終わらなくなったために設けられたという。ほかの大会でも、制限時間があることが多い。"
+    },
+    {
+      "heading": "昔はもっと速かった",
+      "text": "かつては絶句一題を1分20〜30秒ほどで吟じていた。余韻や節をたっぷり聴かせるようになり、しだいに長くなった。"
+    },
+    {
+      "heading": "練習では",
+      "text": "まず自分の吟を計ってみる。長すぎるときは、余韻を全部縮めるより、転句の前など聴かせどころ以外の間を見直すと、詩の流れが保ちやすい。"
+    },
+    {
+      "heading": "注意",
+      "text": "制限時間や、超えたときの扱いは大会や年度によって異なる。出場前に要項を確かめること。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "ふだんどおり吟じて時間を計る",
+      "起・承・転・結ごとの時間を書き出す",
+      "長い句の余韻と間を見直し、もう一度計る"
+    ]
+  },
+  "related_ids": [
+    "gihou-ikitsugi",
+    "gihou-ma",
+    "gihou-yoin",
+    "taikai-shinsa-kijun-gainen"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年5月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13971/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-jiyuu-rhythm",
+  "category": "gihou",
+  "title": "自由リズム（無拍）",
+  "reading": "じゆうりずむ",
+  "aliases": [
+    "無拍",
+    "拍子不合"
+  ],
+  "tags": [
+    "節回し",
+    "用語"
+  ],
+  "summary": "手拍子に合わない、伸び縮みする詩吟の時間の流れ。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩吟には「1、2、3、4」と数えられる一定の拍子がない。言葉の意味や息の長さに合わせて、のばしたり詰めたりしながら進む。こうした歌い方は「無拍」「拍子不合」などと呼ばれる。"
+    },
+    {
+      "heading": "仲間の音楽",
+      "text": "民謡の追分、琵琶歌、尺八の古曲なども、一定の拍子を持たない。手拍子のそろう民謡や歌謡曲とは、時間の流れ方が違う。"
+    },
+    {
+      "heading": "自由だが、でたらめではない",
+      "text": "言葉のまとまりは崩さず、のばす音と動く音の差をつける。同じ長さの音が続くと、拍子が生まれて詩吟らしさが薄れる。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": []
+  },
+  "related_ids": [
+    "gihou-ma",
+    "gihou-karaoke-chigai",
+    "gihou-kobushi",
+    "gihou-nionsetsu-ippaku"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年12月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-14258/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟剣音楽の基礎知識 2020年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1714/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-waon",
+  "category": "gihou",
+  "title": "吟と伴奏の和音",
+  "reading": "ぎんとばんそうのわおん",
+  "aliases": [
+    "ハーモニー",
+    "和音"
+  ],
+  "tags": [
+    "音程",
+    "用語"
+  ],
+  "summary": "吟の音と伴奏の音が重なって響き合うしくみ。前奏の終わりを聴くと出だしの音がつかめる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "伴奏つきで吟じるときは、自分の音と伴奏の音が重なる。よく合う組み合わせを知っておくと、音程のずれに気づきやすい。"
+    },
+    {
+      "heading": "おもな組み合わせ",
+      "text": "振興会の音楽講座では、「ラ・ド・ミ」「レ・ファ・ラ」「レ・ファ・シ」「ミ・シ」の四つを代表として挙げている。吟が高い音のとき伴奏は中ほどのミ、中ほどの音のときは低いラ、低い音のときは低いミ、と覚えると分かりやすい。"
+    },
+    {
+      "heading": "前奏から出だしをつかむ",
+      "text": "詩吟の節は「ミ・ファ・ラ・シ・ド」の五つの音が中心だが、前奏には「レ」の音が入ることが多い。講座によると、この「レ」は振興会のコンクールの前奏から広まったもので、当初は反発もあったという。前奏の流れごと覚えておくと、最初の一声が出しやすい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "上級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "伴奏の前奏だけを何度も聴き、最後の音を口ずさむ",
+      "吟じ出しの音を声に出し、伴奏と合わせる",
+      "のばす音のところで伴奏をよく聴き、濁って聞こえたら高さを直す"
+    ]
+  },
+  "related_ids": [
+    "gihou-ontei-renshu",
+    "bansou-tsukekata",
+    "gihou-in-onkai",
+    "taikai-chouwa-shinsa",
+    "gihou-ginjidashi"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年6月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12741/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2400/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2459/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年6月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13993/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-you-onkai",
+  "category": "gihou",
+  "title": "陽音階と俳句の音階",
+  "reading": "ようおんかい",
+  "aliases": [
+    "陽旋法",
+    "民謡音階",
+    "尺八音階"
+  ],
+  "tags": [
+    "音程",
+    "用語"
+  ],
+  "summary": "漢詩の陰音階とは違う、明るくおおらかな響きの音階。俳句の吟などで使われる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "漢詩の吟は「ミ・ファ・ラ・シ・ド」の陰音階が基本だが、ほかの音階を使う吟もある。"
+    },
+    {
+      "heading": "二つの明るい音階",
+      "text": "・陽音階：「ミ・ファ♯・ラ・シ・ド♯」。ファとドが半音高い\n・民謡（尺八）音階：「ミ・ソ・ラ・シ・レ」。民謡でもおなじみの響き"
+    },
+    {
+      "heading": "どこで使うか",
+      "text": "振興会の音楽講座によると、俳句の吟では民謡（尺八）音階を使う会が多い。漢詩でも、かつては陽音階の節が吟じられていたが、陰音階の伴奏音源が普及するにつれて聴く機会が減ったという。"
+    },
+    {
+      "heading": "聴き分けるこつ",
+      "text": "陰音階は「ミ」のすぐ上に半音の「ファ」があり、しっとりと聞こえる。その半音がないと、からっと明るく聞こえる。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": [
+      "鍵盤アプリなどで「ミ・ファ・ラ・シ・ド」と「ミ・ソ・ラ・シ・レ」を弾き比べる",
+      "それぞれを「ア」で歌う",
+      "俳句の吟を聴き、どちらの響きか当ててみる"
+    ]
+  },
+  "related_ids": [
+    "gihou-in-onkai",
+    "yougo-haikugin",
+    "yougo-insenpou-yousenpou",
+    "gihou-ontei-renshu",
+    "gihou-waka-no-fushi",
+    "bansou-guide-kara-cd"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2020年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1663/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年1月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12582/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年8月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-14000/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-waka-no-fushi",
+  "category": "gihou",
+  "title": "和歌の節",
+  "reading": "わかのふし",
+  "aliases": [
+    "短歌の節"
+  ],
+  "tags": [
+    "節回し",
+    "用語"
+  ],
+  "summary": "漢詩とは音の動きが違う和歌の吟。静かな序詠と、高まる本詠で組み立てる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "和歌は、五・七・五・七・七の言葉を二度くり返して吟じることが多い。一度目（序詠）と二度目（本詠）で節の性格が変わる。"
+    },
+    {
+      "heading": "序詠",
+      "text": "低い音を中心に、静かに始める。振興会の音楽講座では、「ラ」に落ち着く短い音階（四七抜き短音階）の色合いが強いと説明している。"
+    },
+    {
+      "heading": "本詠",
+      "text": "漢詩の絶句の後半に近い動きになり、「ミ」に落ち着く陰音階の響きが前に出る。"
+    },
+    {
+      "heading": "漢詩との違い",
+      "text": "「和歌はやわらかく、漢詩は力強く」と決めつけないことも大切。振興会の音楽講座は、力強く吟じるかやわらかく吟じるかは、和歌か漢詩かではなく、その作品の内容で決まると説明している。和歌の節は、漢詩の絶句よりも会派による違いが大きい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": [
+      "五・七・五・七・七の区切りで素読する",
+      "序詠だけを、低い音で静かに吟じる",
+      "本詠だけを吟じ、高い音の場所を確かめる",
+      "二つを続け、気持ちの変化をつける"
+    ]
+  },
+  "related_ids": [
+    "yougo-tankagin",
+    "yougo-joei-honei",
+    "gihou-in-onkai",
+    "gihou-you-onkai"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2023年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12108/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13928/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-kaimei",
+  "category": "gihou",
+  "title": "階名と吟の数字譜",
+  "reading": "かいめいとぎんのすうじふ",
+  "aliases": [
+    "数字譜",
+    "音階番号"
+  ],
+  "tags": [
+    "音程",
+    "用語"
+  ],
+  "summary": "「三・五・六・七・八」などの数字とドレミの対応。伴奏器や譜面を読むときの早見表。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩吟の譜や伴奏器（コンダクター）では、音の高さを数字で表すことがある。ドレミに置きかえると、ピアノや鍵盤アプリでも音を確かめられる。"
+    },
+    {
+      "heading": "早見表",
+      "text": "・水：低いミ\n・乙：ラ\n・一：シ\n・二：ド\n・三：ミ\n・三に「'」がついた音：ファ\n・五：ラ\n・六：シ\n・七：ド\n・八：高いミ"
+    },
+    {
+      "heading": "読み方のこつ",
+      "text": "まず「三＝ミ」と「五＝ラ」を覚えると、ほかの音の位置が見つけやすい。"
+    },
+    {
+      "heading": "流派による違い",
+      "text": "数字や記号の書き方は会や教本によって違う。上の表は振興会の音楽講座で使われている書き方である。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "三・五・六・七・八を、数字で言いながら歌う",
+      "同じ音をドレミで歌う",
+      "自分の譜の出だしを、数字とドレミの両方で書いてみる"
+    ]
+  },
+  "related_ids": [
+    "yougo-conductor",
+    "gihou-conductor",
+    "gihou-in-onkai",
+    "gihou-honsu-piano",
+    "gihou-ontei-renshu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年6月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12741/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟剣音楽の基礎知識 2020年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1714/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-honsu-piano",
+  "category": "gihou",
+  "title": "本数とピアノの対応",
+  "reading": "ほんすうとぴあののたいおう",
+  "aliases": [
+    "本数早見表",
+    "キー"
+  ],
+  "tags": [
+    "音程",
+    "用語"
+  ],
+  "summary": "「1本」「6本」は何の音か。本数とピアノの鍵盤・調を対応させた早見表。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "本数は、吟じる高さを表す番号。1本上がると、鍵盤で半音（すぐ隣の鍵）高くなる。基準になる「ラ（五）」の音をピアノの鍵盤に当てはめると、次のようになる。"
+    },
+    {
+      "heading": "早見表",
+      "text": "・1本：レ（ニ短調）\n・2本：ミ♭（変ホ短調）\n・3本：ミ（ホ短調）\n・4本：ファ（ヘ短調）\n・5本：ファ♯（嬰ヘ短調）\n・6本：ソ（ト短調）\n・7本：ソ♯（嬰ト短調）\n・8本：ラ（イ短調）\n・9本：シ♭（変ロ短調）\n・10本：シ（ロ短調）\n・11本：ド（ハ短調）\n・12本：ド♯（嬰ハ短調）"
+    },
+    {
+      "heading": "水のつく本数",
+      "text": "1本より低い高さは「水1本」「水2本」と数え、数字が大きいほど低くなる。"
+    },
+    {
+      "heading": "表の作り方",
+      "text": "振興会の音楽講座に載る対応（1本・6本・8本）をもとに、間を半音ずつ数えて作った。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "自分の本数の「ラ」を鍵盤アプリで鳴らす",
+      "その音に合わせて五の音を歌う",
+      "半音上と半音下も試し、楽に出る高さを確かめる"
+    ]
+  },
+  "related_ids": [
+    "yougo-honsu",
+    "gihou-honsu",
+    "gihou-kaimei",
+    "gihou-in-onkai",
+    "bansou-synth-yougakki"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2020年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1663/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2023年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12351/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2022年7月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-11696/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "gihou-mic",
+  "category": "gihou",
+  "title": "マイクの使い方",
+  "reading": "まいくのつかいかた",
+  "aliases": [
+    "マイク"
+  ],
+  "tags": [
+    "技法"
+  ],
+  "summary": "口から拳一つ離すのが基本。大会や発表会で声をきれいに届けるために。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "マイクに近づきすぎると、低い音ばかりが強まり、息の音も入って聞き苦しくなる。振興会の音楽講座は、口から拳一つ分ほど離すことをすすめている。"
+    },
+    {
+      "heading": "手で持つとき",
+      "text": "マイクの頭の網の部分を手で覆わない。音がこもったり、「キーン」と鳴るハウリングの原因になったりする。"
+    },
+    {
+      "heading": "気をつけたい音",
+      "text": "「パ」「バ」などの息が強く出る音は、マイクに直接当たると「ボン」と雑音になる。口の正面から少しずらすと防ぎやすい。"
+    },
+    {
+      "heading": "リハーサルで",
+      "text": "いつもの声の大きさで一節吟じ、音量は音響の担当者に任せる。本番だけ急に声を大きくしない。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "拳を口の前に置き、距離を体で覚える",
+      "その距離のまま、小さい声と張った声の両方で吟じる",
+      "録音して、息の音や「ボン」という音が入っていないか聴く"
+    ]
+  },
+  "related_ids": [
+    "dougu-butai-mic",
+    "gihou-rokuon-jiko-bunseki",
+    "gihou-shisei"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2023年12月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12551/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
 }
 );

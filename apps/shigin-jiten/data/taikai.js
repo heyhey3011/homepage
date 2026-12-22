@@ -24,6 +24,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "関連する大会",
       "text": "同財団は同時期に、剣舞・詩舞を競う「全国剣詩舞コンクール」、団体戦の「全国吟詠合吟コンクール」も主催している。これらのコンクールの優勝者は、同財団主催の全国吟剣詩舞道大会（例年秋・日本武道館など）でエキシビションに出演する機会が与えられる。"
+    },
+    {
+      "heading": "最近の結果（2026年）",
+      "text": "令和8年度の決勝大会は2026年9月13日に日本教育会館一ツ橋ホールで開かれた。一般一部は鈴華ゆう子が優勝し、高松宮妃記念杯を受けている。"
     }
   ],
   "fields": {
@@ -44,7 +48,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-zenkoku-kenshibu-concours",
     "taikai-zenkoku-ginkenshibudo-taikai",
     "taikai-takamatsunomiyahi-kinenhai",
-    "taikai-bumon-nenrei-kubun"
+    "taikai-bumon-nenrei-kubun",
+    "jinbutsu-suzuhana-yuko",
+    "taikai-accent-shinsa",
+    "taikai-chouwa-shinsa"
   ],
   "sources": [
     {
@@ -64,12 +71,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/news_category/event/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "令和8年度全国吟詠コンクール決勝大会の結果（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/news/news-14186/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-zenkoku-kenshibu-concours",
@@ -145,6 +158,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "公益財団法人日本吟剣詩舞振興会が主催する、吟詠・剣舞・詩舞の全国最大規模の発表大会。財団設立と同じ1968年から毎年、原則として東京・日本武道館で開催されてきた。2011年は東日本大震災、2020年は新型コロナウイルスの影響で中止となり、2019年は武道館改修工事のため両国国技館、2022年5月は北とぴあで開催された実績がある。最高賞は高松宮妃記念優勝旗・同記念杯。全国吟詠コンクール・全国剣詩舞コンクールの優勝者らによるエキシビション演技のほか、少壮吟士の認定式典もこの大会の中で行われる。近年は2日間開催となる回もある。開催日・会場・プログラム内容は年度により変更があるため、最新情報は公式サイトを参照のこと。"
+    },
+    {
+      "heading": "最近の大会（2026年）",
+      "text": "第56回大会は2026年11月10日に日本武道館で開かれた。この回は初めて夜の部「吟剣詩舞プラス」が設けられ、鈴華ゆう子のライブや、大学の詩吟部の出演などが行われた。"
     }
   ],
   "fields": {
@@ -158,7 +175,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-shosoginshi",
     "taikai-takamatsunomiyahi-kinenhai",
     "ryuha-ginken-shinkokai",
-    "yougo-nihon-ginken-shibu-shinkoukai"
+    "yougo-nihon-ginken-shibu-shinkoukai",
+    "jinbutsu-suzuhana-yuko",
+    "yougo-ginkenshibu"
   ],
   "sources": [
     {
@@ -172,12 +191,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/news/news-13250/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "第56回全国吟剣詩舞道大会のお知らせ（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000172563.html",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-zenkoku-ginei-gogin-concours",
@@ -198,6 +223,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "公益財団法人日本吟剣詩舞振興会が主催する団体戦形式のコンクール。個人で競う「全国吟詠コンクール」に対し、複数人による合吟（グループでの吟詠）を対象とする。出場団体は指定吟題の中から選択し、演目数・伴奏の有無、団体名・部門、責任者の氏名・住所・電話番号などを添えて応募する。募集は例年2月ごろから開始され4月末が締切となることが多い。出場団体・応募締切・部門構成・審査方法は年度により変更があるため、最新は公式サイトの募集要項を参照のこと。"
+    },
+    {
+      "heading": "大会のかたち",
+      "text": "1チーム35人の大合吟で競う。2026年は、11月10日の全国吟剣詩舞道大会（日本武道館）の中で行われ、34団体が出場した。1位は東京都総連盟Aチーム（男子）だった。"
     }
   ],
   "fields": {
@@ -206,7 +235,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "taikai-zenkoku-ginei-concours",
-    "taikai-zenkoku-ginkenshibudo-taikai"
+    "taikai-zenkoku-ginkenshibudo-taikai",
+    "taikai-gougin-soroi"
   ],
   "sources": [
     {
@@ -220,12 +250,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/news/news-13874/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "令和8年度全国吟詠合吟コンクールの結果（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/news/news-14271/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年2月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12603/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-nihon-columbia-zenkoku-ginei-concours",
@@ -421,6 +463,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "選考プロセスと処遇",
       "text": "書類審査で準候補を選定した後、個人面接と得意な絶句1題の吟詠による準候補選抜試験を実施する。合格者は年1回開催の研修・審査を計3回受験し、すべてに合格して初めて少壮吟士として認定される。認定者は全国吟剣詩舞道大会の式典で表彰され、特別研修会への参加やテレビ・ラジオ出演などの機会が与えられる。令和5年度からは、従来の一発勝負のコンクール形式に代えて、研修を含む審査会形式（定員17名を上限）へと制度が改められた。"
+    },
+    {
+      "heading": "準候補の定員",
+      "text": "2026年12月に確認した公式の案内では、準候補の定員は20名以内とされている。過去の審査会での入選歴などによって、一部の審査が免除される場合もある。定員や条件は年度により変わるため、応募の前に最新の要項を確かめること。"
     }
   ],
   "fields": {
@@ -429,7 +475,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "taikai-zenkoku-shoso-gineika-senko-shinsakai",
     "taikai-zenkoku-ginkenshibudo-taikai",
-    "taikai-zenkoku-ginei-concours"
+    "taikai-zenkoku-ginei-concours",
+    "yougo-nhk-housou"
   ],
   "sources": [
     {
@@ -448,7 +495,7 @@ window.SHIGIN_DAIJITEN.entries.push(
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-zenkoku-shoso-gineika-senko-shinsakai",
@@ -668,7 +715,10 @@ window.SHIGIN_DAIJITEN.entries.push(
   "fields": {},
   "related_ids": [
     "taikai-zenkoku-ginei-concours",
-    "taikai-bumon-nenrei-kubun"
+    "taikai-bumon-nenrei-kubun",
+    "gihou-ginji-jikan",
+    "taikai-accent-shinsa",
+    "taikai-chouwa-shinsa"
   ],
   "sources": [
     {
@@ -1159,5 +1209,196 @@ window.SHIGIN_DAIJITEN.entries.push(
   "video_ids": [],
   "performer_ids": [],
   "updated": "2026-07-12"
+}
+);
+
+// ----- 2026-12-22 追加分 -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "taikai-accent-shinsa",
+  "category": "taikai",
+  "title": "アクセント審査",
+  "reading": "あくせんとしんさ",
+  "aliases": [],
+  "tags": [
+    "審査基準",
+    "コンクール"
+  ],
+  "summary": "日本語の自然な高低に沿って吟じているかを見る審査。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "「橋」と「箸」のように、日本語は音の高低で意味が変わる。コンクールでは、詩の言葉が自然な高低で吟じられているかが審査の対象になる。"
+    },
+    {
+      "heading": "取り入れられた理由",
+      "text": "振興会の音楽講座は、言葉の意味を正しく伝えることと、極端に音を動かす吟じ方を避けることを、導入の理由に挙げている。"
+    },
+    {
+      "heading": "気をつけたい歌い方",
+      "text": "言葉の一音目と二音目を同じ高さで続ける「渡り」は減点の対象になる。導入された当初はゆるやかだったが、しだいに厳しくなったという。"
+    },
+    {
+      "heading": "議論もある",
+      "text": "和歌の吟にまで同じ基準を当てはめると、昔からの節が失われるのではないかという心配の声も、同じ講座で紹介されている。"
+    },
+    {
+      "heading": "準備のこつ",
+      "text": "吟題の言葉を一つずつ、アクセント辞典で調べて書き込む。審査の細かな基準は年度や大会で変わるので、要項を確かめること。"
+    }
+  ],
+  "fields": {
+    "organizer": "日本吟剣詩舞振興会のコンクールなど"
+  },
+  "related_ids": [
+    "gihou-accent",
+    "gihou-watari",
+    "taikai-shinsa-kijun-gainen",
+    "taikai-zenkoku-ginei-concours",
+    "taikai-chouwa-shinsa"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2025年2月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13180/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年8月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-14000/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-chouwa-shinsa",
+  "category": "taikai",
+  "title": "調和審査",
+  "reading": "ちょうわしんさ",
+  "aliases": [
+    "音程審査"
+  ],
+  "tags": [
+    "審査基準",
+    "コンクール"
+  ],
+  "summary": "伴奏と吟がきれいに響き合っているかを見る審査。以前は「音程審査」と呼ばれた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "全国吟詠コンクールの決勝などで行われる審査。伴奏との響き合いを通して、音程が安定しているかを見る。"
+    },
+    {
+      "heading": "名前が変わった理由",
+      "text": "以前は音程を示すガイド音に合わせて吟じ、「音程審査」と呼ばれていた。ガイド音が伴奏曲に変わったのに合わせて、「調和審査」に改められたという。"
+    },
+    {
+      "heading": "準備のこつ",
+      "text": "本番と同じ伴奏で練習し、のばす音のところで伴奏をよく聴く。録音して、音が濁って聞こえる箇所を探すと直す場所が分かる。"
+    }
+  ],
+  "fields": {
+    "organizer": "公益財団法人日本吟剣詩舞振興会"
+  },
+  "related_ids": [
+    "taikai-zenkoku-ginei-concours",
+    "taikai-accent-shinsa",
+    "taikai-shinsa-kijun-gainen",
+    "gihou-waon",
+    "bansou-guide-kara-cd"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年6月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2536/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2022年10月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-11896/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-gougin-soroi",
+  "category": "taikai",
+  "title": "合吟の「揃い」",
+  "reading": "ごうぎんのそろい",
+  "aliases": [
+    "合吟の審査"
+  ],
+  "tags": [
+    "合吟",
+    "審査基準"
+  ],
+  "summary": "大人数の声を一つにするための見どころ。出だし、止め、コブシ、そして足並みまで。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "全国吟詠合吟コンクールは、1チーム35人の大合吟で競う。大勢の声がどれだけ一つに聞こえるかが見どころになる。"
+    },
+    {
+      "heading": "揃えるところ",
+      "text": "・各節の出だしと止め\n・全員の音程\n・コブシを回すかどうか\n・整列、入退場の動き、服装"
+    },
+    {
+      "heading": "止めるところ、流すところ",
+      "text": "振興会の音楽講座は、絶句で声を止めずに流してよいのは、承句と結句の最後、結句の中ほどの揺り上げくらいで、ほかはきちんと止めたほうがよく合うと説明している。止める人と流す人が混ざると、次の出だしがずれる。"
+    },
+    {
+      "heading": "男女で吟じるとき",
+      "text": "男女で本数が違うときは、女声の高さに合わせて女声が先導し、男声は1オクターブ下で吟じると、力強く響きやすいという。女性の多い会では、とくにこの方法がすすめられている。"
+    },
+    {
+      "heading": "音程を揃える練習",
+      "text": "先導者を中央に置き、両脇の人が先導の声に、さらに外側の人が内側の人の声に合わせていく。隣の声を聴きながら吟じることが、何よりの練習になる。"
+    }
+  ],
+  "fields": {
+    "organizer": "公益財団法人日本吟剣詩舞振興会"
+  },
+  "related_ids": [
+    "yougo-gougin",
+    "taikai-zenkoku-ginei-gogin-concours",
+    "dougu-goukin-soroi",
+    "gihou-ikitsugi"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年2月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12603/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年5月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2510/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2020年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2093/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
 }
 );

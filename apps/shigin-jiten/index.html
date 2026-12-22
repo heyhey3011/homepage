@@ -15,6 +15,7 @@
     - data/ryuha.js     … 流派・団体
     - data/taikai.js    … 大会・審査
     - data/yougo.js     … 歴史・用語
+    - data/jinbutsu.js  … 人物
     - data/dougu.js     … 装束・道具
     - data/bansou.js    … 伴奏・楽器
     - data/dani.js      … 段位・資格
@@ -519,7 +520,7 @@
       <span class="portal-label-short" aria-hidden="true">🏠</span>
     </a>
     <h1 id="home-link">詩吟大辞典</h1>
-    <p class="lead">詩吟の技法・流派・大会・用語・教室の探し方を、やさしく調べられる辞典です</p>
+    <p class="lead">詩吟の技法・流派・大会・用語・人物・教室の探し方を、やさしく調べられる辞典です</p>
     <div class="count" id="count"></div>
     <div class="tabs" id="tabs"></div>
     <p class="report-edit-line"><a id="request-link" href="#" target="_blank" rel="noopener">掲載情報の追加・修正・削除依頼はこちら</a></p>
@@ -530,7 +531,7 @@
   <!-- ホームビュー -->
   <section id="view-home">
     <p class="home-lead">
-      「詩吟大辞典」は、詩吟にまつわる言葉やしくみを5つのジャンルにまとめた辞典です。<br>
+      「詩吟大辞典」は、詩吟にまつわる言葉やしくみ、人物をジャンルごとにまとめた辞典です。<br>
       下の検索ボックスにひらがな・カタカナ・漢字のどれかを入れると、すべてのジャンルをまとめて探せます。ジャンルのカードから一覧を見ることもできます。
     </p>
     <div class="home-search">
@@ -608,6 +609,7 @@
 <script src="data/ryuha.js"></script>
 <script src="data/taikai.js"></script>
 <script src="data/yougo.js"></script>
+<script src="data/jinbutsu.js"></script>
 <script src="data/dougu.js"></script>
 <script src="data/bansou.js"></script>
 <script src="data/dani.js"></script>
@@ -689,6 +691,7 @@
     school_variations:"流派による違い",
     era:             "時代",
     year:            "年",
+    library_links:   "漢詩の図書館で読む",
     // gihou
     difficulty:      "難易度",
     skill_type:      "種類",
@@ -703,7 +706,7 @@
     "founded_year","founded_label","founder","headquarters","official_url",
     "region","lineage","umbrella",
     "organizer","held_period","venue","eligibility","divisions","judging_criteria",
-    "era","year","school_variations","practice_steps","checklist"
+    "era","year","library_links","school_variations","practice_steps","checklist"
   ];
 
   // ---- 状態 ----
@@ -1121,6 +1124,12 @@
           return '<li><b>' + s + '</b>' + n + '</li>';
         }).join("");
         return '<ul>' + items + '</ul>';
+      }
+      // library_links は [{label, hash}]（漢詩の図書館の該当ページへ）
+      if(key === "library_links"){
+        return '<ul>' + val.map(function(v){
+          return '<li><a href="../kanshi-jiten/index.html' + esc(v.hash) + '">' + esc(v.label) + '</a></li>';
+        }).join("") + '</ul>';
       }
       if(key === "practice_steps"){
         return '<ol>' + val.map(function(v){ return '<li>' + escMultiline(v) + '</li>'; }).join("") + '</ol>';
