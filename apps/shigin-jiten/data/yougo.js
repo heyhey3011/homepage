@@ -28,7 +28,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-sodoku",
     "yougo-rouei",
-    "yougo-shoheizaka-gakumonjo"
+    "yougo-shoheizaka-gakumonjo",
+    "yougo-hankou-shijuku-ginpu",
+    "yougo-kangien"
   ],
   "sources": [
     {
@@ -81,7 +83,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-shigin-no-kigen",
-    "yougo-sodoku"
+    "yougo-sodoku",
+    "yougo-hankou-shijuku-ginpu"
   ],
   "sources": [
     {
@@ -93,110 +96,6 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "title": "昌平坂学問所 - Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/昌平坂学問所",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    }
-  ],
-  "poem_ids": [],
-  "video_ids": [],
-  "performer_ids": [],
-  "updated": "2026-07-11"
-},
-{
-  "id": "yougo-hirose-tanso",
-  "category": "yougo",
-  "title": "広瀬淡窓",
-  "reading": "ひろせたんそう",
-  "aliases": [],
-  "tags": [
-    "人物",
-    "歴史",
-    "私塾"
-  ],
-  "summary": "私塾「咸宜園」を開いた江戸後期の儒学者・教育者・漢詩人。",
-  "body": [
-    {
-      "heading": "概要",
-      "text": "広瀬淡窓（天明2年〈1782年〉〜安政3年〈1856年〉）は豊後国日田（現・大分県日田市）出身の儒学者・教育者・漢詩人。24歳で私塾「桂林荘」を開き、のちに「咸宜園」と改称した。咸宜園は身分・出身・年齢を問わず学べる「三奪の法」を掲げ、全国から集まった塾生は延べ4000人を超えたとされる。\n咸宜園では入学式などで塾歌を吟詠し、これを「学舎吟」「正風吟」と称して詩の正しい吟詠法として門人を通じ各地に伝えた。この「咸宜園流」の吟法は、詩吟が全国に広まる上で重要な役割を果たしたとされる。"
-    }
-  ],
-  "fields": {
-    "definition": "私塾「咸宜園」を開いた江戸後期の儒学者・教育者・漢詩人。",
-    "term_type": "人物",
-    "era": "江戸時代後期",
-    "year": 1782
-  },
-  "related_ids": [
-    "yougo-shigin-no-kigen"
-  ],
-  "sources": [
-    {
-      "title": "近世日本最大規模の私塾・咸宜園を開いた日田の広瀬淡窓",
-      "url": "https://yuagariart.com/uag/oita13/",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    },
-    {
-      "title": "咸宜園 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/咸宜園",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    },
-    {
-      "title": "広瀬淡窓 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/広瀬淡窓",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    }
-  ],
-  "poem_ids": [],
-  "video_ids": [],
-  "performer_ids": [],
-  "updated": "2026-07-11"
-},
-{
-  "id": "yougo-yoshida-shoin",
-  "category": "yougo",
-  "title": "吉田松陰",
-  "reading": "よしだしょういん",
-  "aliases": [],
-  "tags": [
-    "人物",
-    "歴史",
-    "幕末"
-  ],
-  "summary": "松下村塾で幕末の志士を育てた長州藩士・思想家・教育者。",
-  "body": [
-    {
-      "heading": "概要",
-      "text": "吉田松陰（文政13年〈1830年〉〜安政6年〈1859年〉）は長州藩士で思想家・教育者。安政4年（1857年）頃から萩の私塾「松下村塾」を主宰し、わずか2年9ヶ月ほどの間に高杉晋作・久坂玄瑞・伊藤博文・山県有朋など、明治維新で活躍する多くの人材を育てた。身分にとらわれず塾生を受け入れ、講義よりも討論を重視した教育で知られる。\n幕末の武士や志士の間では、漢詩を大声で吟じることが精神修養や士気高揚の手段として広く行われており、詩吟は志士たちの間で愛された文化のひとつとされる。松陰自身も多くの漢詩を残し、後世に「留魂録」などとともに吟じ継がれている。"
-    }
-  ],
-  "fields": {
-    "definition": "松下村塾で幕末の志士を育てた長州藩士・思想家・教育者。",
-    "term_type": "人物",
-    "era": "幕末",
-    "year": 1830
-  },
-  "related_ids": [
-    "yougo-matsushita-sonjuku"
-  ],
-  "sources": [
-    {
-      "title": "松下村塾 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/松下村塾",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    },
-    {
-      "title": "吉田松陰 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/吉田松陰",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    },
-    {
-      "title": "幕末の武士たちも愛した「詩吟」とは？奥深い歴史と世界を徹底解説 | 和樂web",
-      "url": "https://intojapanwaraku.com/rock/culture-rock/53449/",
       "accessed": "2026-07-11",
       "reliability": "community"
     }
@@ -269,6 +168,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "明治時代に入ると、明治天皇が詩吟を好んだことから政界や世間一般にも詩吟が流行したと伝えられる。これに伴い、詩吟に合わせて刀を用いて舞う剣舞も併せて演じられるようになり、のちの剣詩舞（剣舞・詩舞）の広がりにつながったとされる。\nこの時期の流行が、江戸期に武士階級の間で行われていた詩吟を、より広い層に浸透させる契機になったと考えられている。ただし当時の流行の詳しい経緯については、資料が限られ諸説ある。"
+    },
+    {
+      "heading": "撃剣興行と剣舞",
+      "text": "1873年（明治6年）、剣術家の榊原鍵吉が東京・浅草で撃剣興行を始め、その余興として剣舞が演じられた。これが剣舞の広まるきっかけとなり、のちに日比野雷風らが芸道として育てた。"
     }
   ],
   "fields": {
@@ -277,7 +180,10 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-kenbu",
-    "yougo-kenshibu"
+    "yougo-kenshibu",
+    "jinbutsu-sakakibara-kenkichi",
+    "yougo-gekiken-kougyou",
+    "yougo-biwa-to-shigin"
   ],
   "sources": [
     {
@@ -285,12 +191,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://ja.wikipedia.org/wiki/詩吟",
       "accessed": "2026-07-11",
       "reliability": "community"
+    },
+    {
+      "title": "剣詩舞とは - 日本吟剣詩舞振興会",
+      "url": "https://www.ginken.or.jp/index.php/about-kenshibu/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "撃剣興行 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/撃剣興行",
+      "accessed": "2026-12-22",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "yougo-ryuha-seiritsu",
@@ -317,7 +235,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-kimura-gakufu",
     "yougo-yamada-sekizen",
     "yougo-ryuha",
-    "yougo-kaiha"
+    "yougo-kaiha",
+    "jinbutsu-manako-seishu",
+    "yougo-zenkoku-shigin-taikai-1935",
+    "yougo-sengo-fukkou"
   ],
   "sources": [
     {
@@ -345,144 +266,6 @@ window.SHIGIN_DAIJITEN.entries.push(
   "updated": "2026-07-11"
 },
 {
-  "id": "yougo-kimura-gakufu",
-  "category": "yougo",
-  "title": "木村岳風",
-  "reading": "きむらがくふう",
-  "aliases": [
-    "松木利次"
-  ],
-  "tags": [
-    "人物",
-    "歴史",
-    "中興の祖"
-  ],
-  "summary": "日本詩吟学院を創立し「近代吟詠の祖」と称される吟道家。",
-  "body": [
-    {
-      "heading": "概要",
-      "text": "木村岳風（1899年〈明治32年〉9月20日〜1952年〈昭和27年〉7月1日、本名・松木利次）は長野県諏訪郡上諏訪町（現・諏訪市）出身の吟道家。昭和2年（1927年）に国楽振興会を設立し、その後昭和11年（1936年）3月15日に日本詩吟学院を創立した。\n全国各地にばらばらに伝わっていた詩吟を、単なる芸能としてだけでなく精神文化としての奥深さも含めて一つにまとめ上げ、継続性のある団体組織にまで発展させたことから「近代吟詠の祖」と呼ばれる。現在の詩吟諸流派の多くが、木村岳風やその同時代の吟詠家の系譜につながるとされる。"
-    }
-  ],
-  "fields": {
-    "definition": "日本詩吟学院を創立し「近代吟詠の祖」と称される吟道家。",
-    "term_type": "人物",
-    "era": "近代",
-    "year": 1899
-  },
-  "related_ids": [
-    "yougo-ryuha-seiritsu",
-    "ryuha-gakufukai",
-    "ryuha-kimura-gakufu-kei",
-    "taikai-gakufukai-zenkoku-gindo-taikai"
-  ],
-  "sources": [
-    {
-      "title": "近代吟詠の祖 木村岳風 - 公益社団法人 日本詩吟学院",
-      "url": "https://www.gakufukai.or.jp/know/founder/",
-      "accessed": "2026-07-11",
-      "reliability": "official"
-    },
-    {
-      "title": "木村岳風 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/木村岳風",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    }
-  ],
-  "poem_ids": [],
-  "video_ids": [],
-  "performer_ids": [],
-  "updated": "2026-07-11"
-},
-{
-  "id": "yougo-yamada-sekizen",
-  "category": "yougo",
-  "title": "山田積善",
-  "reading": "やまだせきぜん",
-  "aliases": [],
-  "tags": [
-    "人物",
-    "歴史"
-  ],
-  "summary": "「包容会」を創設し、詩吟を精神修養の「吟行」と位置づけた法律家・吟詠家。",
-  "body": [
-    {
-      "heading": "概要",
-      "text": "山田積善（1897年〈明治30年〉7月25日〜1976年〈昭和51年〉12月1日）は法律家であり吟詠家。弁護士として活動する傍ら詩吟団体「包容会」を創設し、多くの後進を指導した。\n山田積善は詩吟を単なる芸能としてではなく「祈りであり行（ぎょう）である」として、「吟行（ぎんぎょう）」という言葉を用いて指導したことで知られる。詩吟を、心ある日本人の祈りであり己を磨き強固な精神を養う修行として位置づけた考え方は、大正〜昭和初期に活躍した木村岳風らとともに、現在の詩吟諸流派の精神的な土台の一つになったとされる。"
-    }
-  ],
-  "fields": {
-    "definition": "「包容会」を創設した法律家・吟詠家。詩吟を「吟行」と位置づけた。",
-    "term_type": "人物",
-    "era": "近代",
-    "year": 1897
-  },
-  "related_ids": [
-    "yougo-ryuha-seiritsu",
-    "ryuha-yamada-sekizen-kei"
-  ],
-  "sources": [
-    {
-      "title": "山田積善 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/山田積善",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    }
-  ],
-  "poem_ids": [],
-  "video_ids": [],
-  "performer_ids": [],
-  "updated": "2026-07-11"
-},
-{
-  "id": "yougo-sasakawa-ryoichi",
-  "category": "yougo",
-  "title": "笹川良一",
-  "reading": "ささかわりょういち",
-  "aliases": [],
-  "tags": [
-    "人物",
-    "歴史",
-    "振興会"
-  ],
-  "summary": "日本吟剣詩舞振興会を設立し初代会長を務めた実業家。",
-  "body": [
-    {
-      "heading": "概要",
-      "text": "笹川良一（1899年〈明治32年〉5月4日〜1995年〈平成7年〉）は大阪出身の実業家。戦後、財団法人日本船舶振興会（現・日本財団）を設立して会長を務めるなど、多方面で財団設立に携わった。\n昭和43年（1968年）10月、文部大臣の許可を受け、日本船舶振興会の出捐により財団法人日本吟剣詩舞振興会が設立されると、笹川良一が初代会長に就任した。同振興会は吟詠・剣舞・詩舞の向上振興を目的とし、以後現在に至るまで全国吟剣詩舞道大会の主催など詩吟界の中心的な組織として活動している。"
-    }
-  ],
-  "fields": {
-    "definition": "日本吟剣詩舞振興会を設立し初代会長を務めた実業家。",
-    "term_type": "人物",
-    "era": "近代〜現代",
-    "year": 1899
-  },
-  "related_ids": [
-    "yougo-nihon-ginken-shibu-shinkoukai",
-    "ryuha-ginken-shinkokai"
-  ],
-  "sources": [
-    {
-      "title": "日本吟剣詩舞振興会 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/日本吟剣詩舞振興会",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    },
-    {
-      "title": "笹川良一 - Wikipedia",
-      "url": "https://ja.wikipedia.org/wiki/笹川良一",
-      "accessed": "2026-07-11",
-      "reliability": "community"
-    }
-  ],
-  "poem_ids": [],
-  "video_ids": [],
-  "performer_ids": [],
-  "updated": "2026-07-11"
-},
-{
   "id": "yougo-nihon-ginken-shibu-shinkoukai",
   "category": "yougo",
   "title": "日本吟剣詩舞振興会の設立",
@@ -500,6 +283,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "日本吟剣詩舞振興会は昭和43年（1968年）10月、文部大臣の許可を受け、日本船舶振興会（現・日本財団）の出捐により財団法人として設立された。初代会長は笹川良一。東京都港区虎ノ門に本部を置き、吟詠・剣舞・詩舞の向上振興と日本文化の高揚を目的とする、詩吟界を代表する全国組織である。\n設立の翌年以降、全国吟剣詩舞道大会を毎年主催するなど、戦後に各地で個別に活動していた詩吟諸流派・会派を横断的に束ねる役割を担ってきた。平成25年（2013年）4月には内閣府の認定を受け、公益財団法人へ移行している。"
+    },
+    {
+      "heading": "歴代の会長",
+      "text": "初代の笹川良一のあと、平成7年（1995年）に笹川鎮江、平成15年に河田和良、平成23年に福井玲子、平成25年に菅原道雄が会長に就き、2026年12月現在は第六代の沼崎富が務めている。公益財団法人になったのは平成25年（2013年）4月。"
     }
   ],
   "fields": {
@@ -511,7 +298,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-sasakawa-ryoichi",
     "taikai-zenkoku-ginkenshibudo-taikai",
     "yougo-kenshibu",
-    "ryuha-ginken-shinkokai"
+    "ryuha-ginken-shinkokai",
+    "yougo-sengo-fukkou",
+    "yougo-ginken-kenshou"
   ],
   "sources": [
     {
@@ -530,7 +319,7 @@ window.SHIGIN_DAIJITEN.entries.push(
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "yougo-zengaku-gakusei-renmei",
@@ -590,7 +379,11 @@ window.SHIGIN_DAIJITEN.entries.push(
     "term_type": "歴史事項",
     "era": "現代"
   },
-  "related_ids": [],
+  "related_ids": [
+    "yougo-sengo-fukkou",
+    "yougo-kaigai",
+    "yougo-nhk-housou"
+  ],
   "sources": [
     {
       "title": "コロナ禍で会員80人→40人となってしまった詩吟教室…衰退の一途をたどる伝統芸能は「エンタメ化」で再起なるか | 東洋経済オンライン",
@@ -628,7 +421,10 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-zekku",
     "yougo-tankagin",
-    "yougo-haikugin"
+    "yougo-haikugin",
+    "yougo-shintaishi",
+    "yougo-toushisen",
+    "yougo-nihon-gaishi"
   ],
   "sources": [
     {
@@ -672,7 +468,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-kishoutenketsu",
     "yougo-risshi",
     "yougo-ouin",
-    "yougo-hyousoku"
+    "yougo-hyousoku",
+    "yougo-kintaishi",
+    "yougo-gogon-shichigon",
+    "yougo-santaishi"
   ],
   "sources": [
     {
@@ -720,7 +519,11 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-zekku",
-    "yougo-tsuiku"
+    "yougo-tsuiku",
+    "yougo-kintaishi",
+    "yougo-hairitsu",
+    "yougo-gogon-shichigon",
+    "yougo-santaishi"
   ],
   "sources": [
     {
@@ -803,7 +606,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "term_type": "一般用語"
   },
   "related_ids": [
-    "yougo-kundokubun"
+    "yougo-kundokubun",
+    "yougo-gogon-shichigon"
   ],
   "sources": [
     {
@@ -884,7 +688,11 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-shigin-no-kigen",
     "yougo-rouei",
-    "gihou-sodoku"
+    "gihou-sodoku",
+    "yougo-hankou-shijuku-ginpu",
+    "yougo-toushisen",
+    "yougo-kobun-shinpou",
+    "yougo-nihon-gaishi"
   ],
   "sources": [
     {
@@ -914,6 +722,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "朗詠とは、漢詩や和歌の名句に節をつけて吟唱すること、またその文化を指す。平安時代初期から貴族の間で行われてきた古い伝統で、今日の詩吟とよく似た性格を持つものであったと考えられている。\n江戸時代後期に武士階級の教養として広まった素読に節がつき詩吟へと発展していく過程で、朗詠という貴族文化がその源流の一つになったという見方が一般的である。現在も「日本吟道学院」など一部の団体・教室名に「吟詠」の語として使われるなど、詩吟とほぼ同義に使われることもある。"
+    },
+    {
+      "heading": "和漢朗詠集",
+      "text": "朗詠でよく歌われた名句は、藤原公任が選んだ『和漢朗詠集』（1013年ごろ成立）に集められている。漢詩文の名句と和歌を題材ごとに並べた本で、後の時代まで長く親しまれた。"
     }
   ],
   "fields": {
@@ -923,7 +735,10 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-shigin-no-kigen",
-    "yougo-sodoku"
+    "yougo-sodoku",
+    "jinbutsu-fujiwara-kinto",
+    "yougo-wakan-roueishu",
+    "yougo-yobikata-no-chigai"
   ],
   "sources": [
     {
@@ -931,12 +746,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://sozan-ryu.jp/naritati/",
       "accessed": "2026-07-11",
       "reliability": "community"
+    },
+    {
+      "title": "和漢朗詠集 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/和漢朗詠集",
+      "accessed": "2026-12-22",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "yougo-kenshibu",
@@ -962,7 +783,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-kenbu",
     "yougo-shibu",
-    "yougo-nihon-ginken-shibu-shinkoukai"
+    "yougo-nihon-ginken-shibu-shinkoukai",
+    "yougo-ginkenshibu"
   ],
   "sources": [
     {
@@ -1038,7 +860,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-dokugin",
-    "yougo-rengin"
+    "yougo-rengin",
+    "yougo-kouseigin",
+    "taikai-gougin-soroi"
   ],
   "sources": [
     {
@@ -1076,7 +900,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-dokugin",
-    "yougo-gougin"
+    "yougo-gougin",
+    "yougo-kouseigin",
+    "yougo-koshi"
   ],
   "sources": [
     {
@@ -1108,6 +934,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "詩舞とは、吟詠（詩吟）を伴奏として舞う舞踊のうち、主に扇を持って舞うものを指す。刀を用いる剣舞と対をなす舞で、扇舞とも呼ばれる。舞の対象となる詩歌は漢詩に限らず、和歌や新体詩など幅広く用いられる。\n剣詩舞（剣舞・詩舞）の一角を担う芸道として、日本吟剣詩舞振興会をはじめ各地の団体で稽古・発表が行われている。吟者と舞者が一対一で組む場合もあれば、一人の吟者に対して複数人が舞う場合もある。"
+    },
+    {
+      "heading": "始まりについての説",
+      "text": "撃剣興行に出ていた女性の剣士が、刀の代わりに舞扇を持って舞ったのが始まりといわれ、当時は「扇舞」と呼ばれていた。"
     }
   ],
   "fields": {
@@ -1116,7 +946,13 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-kenshibu",
-    "yougo-kenbu"
+    "yougo-kenbu",
+    "yougo-gekiken-kougyou",
+    "yougo-ginkenshibu",
+    "yougo-kaigai",
+    "yougo-shintaishi",
+    "dougu-shibu-ishou",
+    "dougu-maiougi"
   ],
   "sources": [
     {
@@ -1124,12 +960,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/about-kenshibu/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟剣詩舞の衣装を考える 2020年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1715/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "yougo-kenbu",
@@ -1146,6 +988,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "剣舞とは、吟詠（詩吟）に合わせて刀や扇を持って舞う舞踊。刀の差し方・抜き方・構え方・斬り方など、剣術や居合術といった古武道の型や礼法を尊重した動きに特徴がある。\n明治期に詩吟の流行とともに剣舞も演じられるようになったとされ、その後、詩舞とあわせて「剣詩舞」として体系化された。日本吟剣詩舞振興会など各団体で、吟詠と一体の芸道として継承されている。"
+    },
+    {
+      "heading": "現代の剣舞の始まり",
+      "text": "日本吟剣詩舞振興会は、明治の初めに榊原鍵吉（健吉）が撃剣興行で見せた剣舞を始まりとするのが定説だと説明している。その後、鹿児島の日比野正吉（雷風）と高知の長宗我部親が、これを芸道として確立したという。"
     }
   ],
   "fields": {
@@ -1155,7 +1001,13 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-kenshibu",
     "yougo-shibu",
-    "yougo-meiji-ryuko"
+    "yougo-meiji-ryuko",
+    "jinbutsu-sakakibara-kenkichi",
+    "jinbutsu-hibino-raifu",
+    "yougo-gekiken-kougyou",
+    "yougo-ginkenshibu",
+    "yougo-kaigai",
+    "dougu-kenbu-ishou"
   ],
   "sources": [
     {
@@ -1163,12 +1015,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/about-kenshibu/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "田邊元「剣武術の誕生」体育学研究66巻（2021年）",
+      "url": "https://www.jstage.jst.go.jp/article/jjpehss/66/0/66_21041/_article/-char/ja/",
+      "accessed": "2026-12-22",
+      "reliability": "press"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "yougo-gindou",
@@ -1191,7 +1049,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "definition": "詩吟を武道・書道のような精神修養の道として捉えたときの呼び名。",
     "term_type": "一般用語"
   },
-  "related_ids": [],
+  "related_ids": [
+    "yougo-yobikata-no-chigai",
+    "yougo-ginken-kenshou"
+  ],
   "sources": [
     {
       "title": "詩吟／ホームメイト",
@@ -1362,7 +1223,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-souke",
     "yougo-shihan",
-    "yougo-ryuha"
+    "yougo-ryuha",
+    "jinbutsu-ishihara-junko"
   ],
   "sources": [
     {
@@ -1494,7 +1356,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-honsu",
     "yougo-hougaku-bansou",
     "gihou-conductor",
-    "kyoshitsu-dogu-kihon"
+    "kyoshitsu-dogu-kihon",
+    "gihou-kaimei"
   ],
   "sources": [
     {
@@ -1534,7 +1397,11 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-honsu",
-    "yougo-conductor"
+    "yougo-conductor",
+    "jinbutsu-funakawa-toshio",
+    "bansou-tsukekata",
+    "bansou-juushichigen",
+    "bansou-synth-yougakki"
   ],
   "sources": [
     {
@@ -1574,7 +1441,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-insenpou-yousenpou",
     "yougo-conductor",
     "yougo-hougaku-bansou",
-    "gihou-honsu"
+    "gihou-honsu",
+    "gihou-honsu-piano",
+    "bansou-koto-chougen"
   ],
   "sources": [
     {
@@ -1618,7 +1487,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-honsu",
-    "gihou-in-onkai"
+    "gihou-in-onkai",
+    "gihou-you-onkai"
   ],
   "sources": [
     {
@@ -1697,7 +1567,11 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-gindai",
-    "yougo-haikugin"
+    "yougo-haikugin",
+    "yougo-wakan-roueishu",
+    "yougo-yobikata-no-chigai",
+    "yougo-joei-honei",
+    "gihou-waka-no-fushi"
   ],
   "sources": [
     {
@@ -1742,7 +1616,9 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-gindai",
     "yougo-tankagin",
-    "yougo-insenpou-yousenpou"
+    "yougo-insenpou-yousenpou",
+    "yougo-yobikata-no-chigai",
+    "gihou-you-onkai"
   ],
   "sources": [
     {
@@ -1787,7 +1663,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "era": "平安時代中期〜鎌倉時代初期"
   },
   "related_ids": [
-    "yougo-rouei"
+    "yougo-rouei",
+    "yougo-shintaishi"
   ],
   "sources": [
     {
@@ -1835,7 +1712,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-zekku",
     "yougo-risshi",
-    "yougo-hyousoku"
+    "yougo-hyousoku",
+    "yougo-kintaishi"
   ],
   "sources": [
     {
@@ -1875,7 +1753,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "yougo-zekku",
     "yougo-risshi",
-    "yougo-ouin"
+    "yougo-ouin",
+    "yougo-kintaishi"
   ],
   "sources": [
     {
@@ -1913,7 +1792,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "term_type": "技法用語"
   },
   "related_ids": [
-    "yougo-risshi"
+    "yougo-risshi",
+    "yougo-kintaishi",
+    "yougo-hairitsu"
   ],
   "sources": [
     {
@@ -1951,7 +1832,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "era": "現代"
   },
   "related_ids": [
-    "yougo-gendai-jijou"
+    "yougo-gendai-jijou",
+    "jinbutsu-suzuhana-yuko",
+    "jinbutsu-ishihara-junko"
   ],
   "sources": [
     {
@@ -1965,5 +1848,1477 @@ window.SHIGIN_DAIJITEN.entries.push(
   "video_ids": [],
   "performer_ids": [],
   "updated": "2026-07-11"
+}
+);
+
+// ----- 2026-12-22 追加分 -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "yougo-hankou-shijuku-ginpu",
+  "category": "yougo",
+  "title": "藩校と私塾の吟風",
+  "reading": "はんこうとしじゅくのぎんぷう",
+  "aliases": [
+    "藩校流",
+    "私塾流"
+  ],
+  "tags": [
+    "歴史",
+    "江戸時代"
+  ],
+  "summary": "江戸後期、各地の藩校や私塾で育った詩の吟じ方。後の流派の土台になったとされる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "江戸時代の後期、漢詩の素読に節がつくようになると、学校ごとに少しずつ違う吟じ方が生まれた。吟詠関係者の著作では、これを藩校で育ったものと、私塾で育ったものに分けて紹介している。"
+    },
+    {
+      "heading": "藩校の例",
+      "text": "仙台の養賢堂、米沢の興譲館、会津の日新館、水戸の弘道館、熊本の時習館、筑前の修猷館など。"
+    },
+    {
+      "heading": "私塾の例",
+      "text": "広瀬淡窓の咸宜園流のほか、南溟流、山陽流、玄瑞流、弥生流、聖堂流などの名が挙がる。"
+    },
+    {
+      "heading": "注意したいこと",
+      "text": "当時の録音はなく、「○○流」が実際にどう響いたかは分からない部分が多い。百科事典が代表として挙げるのは、時習館流と聖堂流の二つである。"
+    }
+  ],
+  "fields": {
+    "definition": "江戸後期の藩校・私塾ごとに育った詩の吟じ方。",
+    "term_type": "歴史事項",
+    "era": "江戸時代後期"
+  },
+  "related_ids": [
+    "yougo-shigin-no-kigen",
+    "yougo-shoheizaka-gakumonjo",
+    "yougo-kangien",
+    "yougo-jishukan-ryu",
+    "yougo-gincho-no-shurui",
+    "yougo-sodoku",
+    "jinbutsu-rai-sanyo",
+    "jinbutsu-watanabe-ryokuson"
+  ],
+  "sources": [
+    {
+      "title": "詩吟の歴史（中村長八郎氏の著作の引用）- 詩吟ファン",
+      "url": "https://www.shigin-fan.net/history/",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "詩吟 - コトバンク（百科事典の解説）",
+      "url": "https://kotobank.jp/word/詩吟-73192",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-jishukan-ryu",
+  "category": "yougo",
+  "title": "時習館流（肥後流）",
+  "reading": "じしゅうかんりゅう",
+  "aliases": [
+    "肥後流"
+  ],
+  "tags": [
+    "歴史",
+    "江戸時代",
+    "九州"
+  ],
+  "summary": "熊本藩の藩校・時習館に始まるとされる吟風。近代の吟詠家にも受け継がれた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "時習館は熊本藩の藩校。ここで育った詩の吟じ方が「時習館流」または「肥後流」と呼ばれ、百科事典でも江戸時代からの代表的な吟風として、聖堂流と並べて紹介されている。"
+    },
+    {
+      "heading": "近代へのつながり",
+      "text": "熊本出身の渡辺緑村がこの流れを受け継ぎ、昭和の初めに全国で講習を行ったとされる。近代吟詠の祖・木村岳風に少年時代に詩吟を教えたのも、熊本での勤めから帰った姉だった。九州の吟が、人の行き来を通じて各地に伝わったことがうかがえる。"
+    }
+  ],
+  "fields": {
+    "definition": "熊本藩の藩校・時習館に始まるとされる吟風。",
+    "term_type": "歴史事項",
+    "era": "江戸時代後期〜"
+  },
+  "related_ids": [
+    "jinbutsu-watanabe-ryokuson",
+    "yougo-kimura-gakufu",
+    "yougo-hankou-shijuku-ginpu"
+  ],
+  "sources": [
+    {
+      "title": "詩吟 - コトバンク（百科事典の解説）",
+      "url": "https://kotobank.jp/word/詩吟-73192",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    },
+    {
+      "title": "詩吟の歴史（中村長八郎氏の著作の引用）- 詩吟ファン",
+      "url": "https://www.shigin-fan.net/history/",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "近代吟詠の祖 木村岳風（日本詩吟学院）",
+      "url": "http://www.gakufukai.or.jp/know/founder/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-kangien",
+  "category": "yougo",
+  "title": "咸宜園",
+  "reading": "かんぎえん",
+  "aliases": [],
+  "tags": [
+    "歴史",
+    "江戸時代",
+    "私塾"
+  ],
+  "summary": "広瀬淡窓が日田に開いた私塾。塾生が詩を吟じ、その吟法を各地へ伝えたとされる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "咸宜園は、広瀬淡窓が1805年（文化2年）に始めた塾をもとに、豊後国日田（大分県日田市）で育った私塾。入門時に身分・年齢・学歴を問わない「三奪の法」と、毎月の成績で席次を決める「月旦評」で知られる。塾生は4,600人を超えたとする資料がある。"
+    },
+    {
+      "heading": "詩吟とのつながり",
+      "text": "塾では詩を声に出して吟じ、その吟じ方が「学舎吟」「正風吟」などと呼ばれて、故郷へ帰る門人とともに各地へ伝わったとされる。"
+    }
+  ],
+  "fields": {
+    "definition": "広瀬淡窓が豊後日田に開いた私塾。",
+    "term_type": "歴史事項",
+    "era": "江戸時代後期〜明治時代",
+    "year": 1805,
+    "library_links": [
+      {
+        "label": "広瀬淡窓の作品一覧",
+        "hash": "#/authors/hirose_tanso"
+      }
+    ]
+  },
+  "related_ids": [
+    "yougo-hirose-tanso",
+    "yougo-hankou-shijuku-ginpu",
+    "yougo-shigin-no-kigen"
+  ],
+  "sources": [
+    {
+      "title": "咸宜園 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/咸宜園",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "詩吟の歴史（中村長八郎氏の著作の引用）- 詩吟ファン",
+      "url": "https://www.shigin-fan.net/history/",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-wakan-roueishu",
+  "category": "yougo",
+  "title": "和漢朗詠集",
+  "reading": "わかんろうえいしゅう",
+  "aliases": [
+    "倭漢朗詠集"
+  ],
+  "tags": [
+    "歴史",
+    "平安時代",
+    "和歌",
+    "漢詩"
+  ],
+  "summary": "漢詩文の名句と和歌を並べた平安中期の詞華集。朗詠の手本として広く読まれた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "藤原公任が選び、1013年ごろに成立したとされる詞華集。漢詩文の名句588句と和歌216首を、題材ごとに収める。"
+    },
+    {
+      "heading": "白居易の人気",
+      "text": "漢詩文では白居易（白楽天）の句が137句と飛びぬけて多い。平安貴族にどれほど愛されたかがよく分かる。"
+    },
+    {
+      "heading": "詩吟とのつながり",
+      "text": "今の詩吟が一首をまるごと吟じるのに対し、朗詠では名句を抜き出して歌った。漢詩文を和歌と並べて声に出して楽しむという点で、詩吟の遠い先祖といえる。"
+    }
+  ],
+  "fields": {
+    "definition": "漢詩文の名句と和歌を集めた、朗詠のための詞華集。",
+    "term_type": "歴史事項",
+    "era": "平安時代中期",
+    "year": 1013
+  },
+  "related_ids": [
+    "jinbutsu-fujiwara-kinto",
+    "yougo-rouei",
+    "yougo-tankagin"
+  ],
+  "sources": [
+    {
+      "title": "和漢朗詠集 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/和漢朗詠集",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "朗詠 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/朗詠",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-gekiken-kougyou",
+  "category": "yougo",
+  "title": "撃剣興行",
+  "reading": "げきけんこうぎょう",
+  "aliases": [
+    "撃剣会"
+  ],
+  "tags": [
+    "歴史",
+    "明治",
+    "舞"
+  ],
+  "summary": "明治初めに流行した剣術の見世物。剣舞と詩舞が世に広まる舞台になった。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "明治維新で職を失った剣術家を救おうと、榊原鍵吉が1873年（明治6年）4月に東京・浅草で始めた催し。剣術などの試合を有料で見せて評判を呼び、各地に広がった。"
+    },
+    {
+      "heading": "剣舞が広まった場",
+      "text": "余興として剣舞も演じられた。榊原の始めたこの剣舞が、現代の剣舞の始まりとされている。"
+    },
+    {
+      "heading": "詩舞の始まりという説",
+      "text": "振興会の読み物は、興行に出ていた女性の剣士が、刀の代わりに舞扇を持って舞ったことが詩舞の始まりとされ、当時は「扇舞」と呼ばれたと紹介している。"
+    }
+  ],
+  "fields": {
+    "definition": "剣術の試合を有料で見せた明治初めの興行。",
+    "term_type": "歴史事項",
+    "era": "明治時代",
+    "year": 1873
+  },
+  "related_ids": [
+    "jinbutsu-sakakibara-kenkichi",
+    "jinbutsu-hibino-raifu",
+    "yougo-kenbu",
+    "yougo-shibu",
+    "yougo-meiji-ryuko",
+    "dougu-maiougi"
+  ],
+  "sources": [
+    {
+      "title": "撃剣興行 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/撃剣興行",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "剣詩舞とは - 日本吟剣詩舞振興会",
+      "url": "https://www.ginken.or.jp/index.php/about-kenshibu/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟剣詩舞の衣装を考える 2020年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1715/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "田邊元「剣武術の誕生」体育学研究66巻（2021年）",
+      "url": "https://www.jstage.jst.go.jp/article/jjpehss/66/0/66_21041/_article/-char/ja/",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-biwa-to-shigin",
+  "category": "yougo",
+  "title": "琵琶と詩吟",
+  "reading": "びわとしぎん",
+  "aliases": [
+    "琵琶歌",
+    "薩摩琵琶"
+  ],
+  "tags": [
+    "歴史",
+    "明治",
+    "大正"
+  ],
+  "summary": "明治から昭和初期、琵琶歌の流行が詩吟の節に影響を与えた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "明治に入ると、詩吟は剣舞や琵琶と結びついて広まった。琵琶歌には漢詩や和歌を吟じる場面があり、琵琶と詩吟は近い間柄にある。"
+    },
+    {
+      "heading": "節回しへの影響",
+      "text": "大正以後は、永田錦心が開いた錦心流の琵琶の影響を受けて、艶麗な調子が詩吟にも広まったとされる。振興会の音楽講座も、吟じ出しの音の一つを琵琶に由来するものとして紹介している。"
+    },
+    {
+      "heading": "呼び名への影響",
+      "text": "琵琶歌から来た和歌や漢詩の歌い方を「吟詠」と呼び分ける考え方もある。"
+    }
+  ],
+  "fields": {
+    "definition": "琵琶歌の中の吟が、詩吟の節に与えた影響。",
+    "term_type": "歴史事項",
+    "era": "明治〜昭和初期"
+  },
+  "related_ids": [
+    "jinbutsu-nagata-kinshin",
+    "yougo-yobikata-no-chigai",
+    "yougo-meiji-ryuko",
+    "gihou-kobushi",
+    "gihou-ginjidashi",
+    "yougo-gincho-no-shurui"
+  ],
+  "sources": [
+    {
+      "title": "詩吟 - コトバンク（百科事典の解説）",
+      "url": "https://kotobank.jp/word/詩吟-73192",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    },
+    {
+      "title": "薩摩琵琶 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/薩摩琵琶",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2020年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1663/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-zenkoku-shigin-taikai-1935",
+  "category": "yougo",
+  "title": "昭和10年の全国詩吟大会",
+  "reading": "しょうわじゅうねんのぜんこくしぎんたいかい",
+  "aliases": [
+    "八聖殿の詩吟大会"
+  ],
+  "tags": [
+    "歴史",
+    "昭和"
+  ],
+  "summary": "1935年、横浜の八聖殿で開かれたと伝わる、全国規模の詩吟大会。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "昭和10年（1935年）5月25日、横浜の八聖殿で全国の吟詠家が集まる大会が開かれたと伝えられる。八聖殿は、政治家の安達謙蔵が建てた施設である。"
+    },
+    {
+      "heading": "時代の流れの中で",
+      "text": "前年の昭和9年には関西吟詩同好会が、翌年の昭和11年には日本詩吟学院が生まれている。地域や学校ごとに育ってきた詩吟が、全国的なつながりを持ちはじめた時期の出来事といえる。"
+    },
+    {
+      "heading": "資料の食い違い",
+      "text": "この大会を「第一回」とする資料と「第二回」とする資料がある。"
+    }
+  ],
+  "fields": {
+    "term_type": "歴史事項",
+    "era": "昭和時代",
+    "year": 1935
+  },
+  "related_ids": [
+    "jinbutsu-manako-seishu",
+    "yougo-kimura-gakufu",
+    "yougo-ryuha-seiritsu"
+  ],
+  "sources": [
+    {
+      "title": "詩吟の歴史（中村長八郎氏の著作の引用）- 詩吟ファン",
+      "url": "https://www.shigin-fan.net/history/",
+      "accessed": "2026-12-22",
+      "reliability": "uncertain"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-sengo-fukkou",
+  "category": "yougo",
+  "title": "戦後の禁止と復興",
+  "reading": "せんごのきんしとふっこう",
+  "aliases": [],
+  "tags": [
+    "歴史",
+    "戦後",
+    "昭和"
+  ],
+  "summary": "終戦直後に大会が開けなくなった詩吟が、放送や新しい教本を通じて立ち直るまで。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "終戦後の占領下では、詩吟や剣舞の大会が禁じられたと伝えられる。"
+    },
+    {
+      "heading": "立ち直りの歩み",
+      "text": "昭和21年（1946年）の元日には、木村岳風・山田積善らによる和歌朗詠が放送されたという。昭和24年には占領軍の検閲のもとで新しい教本が作られ、昭和30年代に入って各地に普及していった。昭和43年（1968年）には日本吟剣詩舞振興会が設立されている。"
+    },
+    {
+      "heading": "資料について",
+      "text": "戦後すぐの経緯は、吟詠関係者の著作による部分が大きい。禁止の範囲や時期など、細かな点は公の資料で確かめられていない。"
+    }
+  ],
+  "fields": {
+    "term_type": "歴史事項",
+    "era": "昭和20〜40年代",
+    "year": 1945
+  },
+  "related_ids": [
+    "yougo-nihon-ginken-shibu-shinkoukai",
+    "yougo-kimura-gakufu",
+    "yougo-yamada-sekizen",
+    "yougo-ryuha-seiritsu",
+    "yougo-gendai-jijou"
+  ],
+  "sources": [
+    {
+      "title": "詩吟の歴史（中村長八郎氏の著作の引用）- 詩吟ファン",
+      "url": "https://www.shigin-fan.net/history/",
+      "accessed": "2026-12-22",
+      "reliability": "uncertain"
+    },
+    {
+      "title": "日本吟剣詩舞振興会とは",
+      "url": "https://www.ginken.or.jp/index.php/about-nippon-ginkenshibu-foundation/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-yobikata-no-chigai",
+  "category": "yougo",
+  "title": "詩吟・吟詠・朗詠の違い",
+  "reading": "しぎん・ぎんえい・ろうえいのちがい",
+  "aliases": [
+    "吟詠とは",
+    "詩吟と吟詠の違い"
+  ],
+  "tags": [
+    "用語",
+    "基礎"
+  ],
+  "summary": "ほぼ同じ意味で使われる三つの言葉。使い分ける場合の目安を紹介。",
+  "body": [
+    {
+      "heading": "ひとことで言うと",
+      "text": "今はほぼ同じ意味で使われている。団体や流派によって好む呼び方が違うだけ、と考えて困ることは少ない。"
+    },
+    {
+      "heading": "使い分ける場合",
+      "text": "百科事典では、次のように分ける人もいると紹介している。\n・詩吟：漢詩を日本語の読みで吟じるもの\n・吟詠：琵琶歌などから来た、和歌や漢詩を歌うもの\n・朗詠：俳句・今様・新体詩などを歌うもの"
+    },
+    {
+      "heading": "団体での使われ方",
+      "text": "日本吟剣詩舞振興会は「吟詠」を使っている。技だけでなく心の修養まで含めて言うときには「吟道」という言葉も使われる。"
+    },
+    {
+      "heading": "歴史の中の「朗詠」",
+      "text": "平安貴族が漢詩文や和歌の名句を歌ったものも「朗詠」と呼ぶ。今の詩吟とは別のもの。"
+    }
+  ],
+  "fields": {
+    "definition": "いずれも詩歌に節をつけて歌うこと。使い分けは人や団体により異なる。",
+    "term_type": "一般用語"
+  },
+  "related_ids": [
+    "yougo-rouei",
+    "yougo-gindou",
+    "yougo-biwa-to-shigin",
+    "yougo-tankagin",
+    "yougo-haikugin",
+    "yougo-shintaishi"
+  ],
+  "sources": [
+    {
+      "title": "詩吟 - コトバンク（百科事典の解説）",
+      "url": "https://kotobank.jp/word/詩吟-73192",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    },
+    {
+      "title": "吟詠とは - 日本吟剣詩舞振興会",
+      "url": "https://www.ginken.or.jp/index.php/about-ginei/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "朗詠 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/朗詠",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-ginkenshibu",
+  "category": "yougo",
+  "title": "吟剣詩舞",
+  "reading": "ぎんけんしぶ",
+  "aliases": [
+    "吟剣詩舞道"
+  ],
+  "tags": [
+    "用語",
+    "基礎",
+    "舞"
+  ],
+  "summary": "吟詠・剣舞・詩舞の三つをまとめた呼び名。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩歌を吟じる「吟詠」、吟に合わせて刀などで舞う「剣舞」、扇などで舞う「詩舞」をまとめて吟剣詩舞と呼ぶ。道としての面を強めて「吟剣詩舞道」とも言う。"
+    },
+    {
+      "heading": "三つの関係",
+      "text": "吟詠だけでも演奏になるが、剣舞と詩舞は吟に合わせて舞うもの。声と舞が一体になって詩の心を伝える。"
+    },
+    {
+      "heading": "見られる場所",
+      "text": "日本武道館などで開かれる全国吟剣詩舞道大会や、国民文化祭、高校生の総合文化祭などで見ることができる。"
+    }
+  ],
+  "fields": {
+    "definition": "吟詠・剣舞・詩舞をまとめた呼び名。",
+    "term_type": "一般用語"
+  },
+  "related_ids": [
+    "yougo-kenbu",
+    "yougo-shibu",
+    "yougo-kenshibu",
+    "taikai-zenkoku-ginkenshibudo-taikai",
+    "yougo-kouseigin",
+    "yougo-kaigai",
+    "yougo-ginken-kenshou"
+  ],
+  "sources": [
+    {
+      "title": "吟詠とは - 日本吟剣詩舞振興会",
+      "url": "https://www.ginken.or.jp/index.php/about-ginei/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "剣詩舞とは - 日本吟剣詩舞振興会",
+      "url": "https://www.ginken.or.jp/index.php/about-kenshibu/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "日本吟剣詩舞振興会とは",
+      "url": "https://www.ginken.or.jp/index.php/about-nippon-ginkenshibu-foundation/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-kouseigin",
+  "category": "yougo",
+  "title": "構成吟",
+  "reading": "こうせいぎん",
+  "aliases": [
+    "構成吟詠"
+  ],
+  "tags": [
+    "用語",
+    "吟じ方"
+  ],
+  "summary": "一つのテーマに沿って、吟・語り・舞などを組み合わせて見せる舞台作品。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "歴史や物語などのテーマを決め、いくつもの詩歌の吟を、語りや剣舞・詩舞・書・映像などでつないで一つの流れに仕立てる演目。"
+    },
+    {
+      "heading": "魅力",
+      "text": "一首ずつ聴くだけでは分かりにくい詩の背景が、物語の流れの中で伝わる。詩吟になじみのない人にも楽しみやすい形である。"
+    },
+    {
+      "heading": "長さ",
+      "text": "決まりはないが、40〜50分ほどの大がかりなものもある。大勢で役割を分けて作り上げる。"
+    }
+  ],
+  "fields": {
+    "definition": "テーマに沿って吟・語り・舞などを構成した演目。",
+    "term_type": "一般用語"
+  },
+  "related_ids": [
+    "yougo-rengin",
+    "yougo-gougin",
+    "yougo-ginkenshibu",
+    "dougu-hatsu-soroeru"
+  ],
+  "sources": [
+    {
+      "title": "詩吟 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/詩吟",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "詩吟の説明（愛好者サイト）",
+      "url": "http://www12.oninet.ne.jp/kitani/02%20syokai/02-02%20sigin-setumei/index.html",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-gincho-no-shurui",
+  "category": "yougo",
+  "title": "吟調の種類",
+  "reading": "ぎんちょうのしゅるい",
+  "aliases": [
+    "吟風"
+  ],
+  "tags": [
+    "用語",
+    "節回し",
+    "歴史"
+  ],
+  "summary": "学者風・書生風・琵琶風など、吟の味わいを分ける昔からの呼び名。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "吟詠の歴史を扱う著作では、吟の調子を「学者風」「書生風」「剣舞風」「琵琶風」などの呼び名で分けることがある。"
+    },
+    {
+      "heading": "呼び名からの連想",
+      "text": "次は呼び名から特徴をかみくだいた目安で、厳密な決まりではない。\n・学者風：意味を大切に、静かに読むように\n・書生風：若者らしく、力強く\n・剣舞風：舞に合わせて勇ましく\n・琵琶風：細かな節で、艶のある歌いぶりに"
+    },
+    {
+      "heading": "練習に生かす",
+      "text": "「この詩は書生風に」と考えてみると、表現の幅を広げるヒントになる。"
+    }
+  ],
+  "fields": {
+    "definition": "吟の味わいや気風を分ける呼び名。",
+    "term_type": "技法用語"
+  },
+  "related_ids": [
+    "gihou-ginpou-gincho",
+    "gihou-jugin-gougin",
+    "yougo-biwa-to-shigin",
+    "yougo-hankou-shijuku-ginpu",
+    "jinbutsu-nagata-kinshin"
+  ],
+  "sources": [
+    {
+      "title": "詩吟の歴史（中村長八郎氏の著作の引用）- 詩吟ファン",
+      "url": "https://www.shigin-fan.net/history/",
+      "accessed": "2026-12-22",
+      "reliability": "uncertain"
+    },
+    {
+      "title": "詩吟 - コトバンク（百科事典の解説）",
+      "url": "https://kotobank.jp/word/詩吟-73192",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-kaigai",
+  "category": "yougo",
+  "title": "海外の吟剣詩舞",
+  "reading": "かいがいのぎんけんしぶ",
+  "aliases": [],
+  "tags": [
+    "用語",
+    "現代",
+    "海外"
+  ],
+  "summary": "海外で詩吟・剣舞・詩舞を学ぶ人たち。ヨーロッパなどに稽古の場がある。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "吟剣詩舞は海外でも学ばれている。日本吟剣詩舞振興会の読み物は、早淵鯉將がイギリス・フランス・ポーランドで約30年にわたり指導を続け、その門下の9名が日本武道館の大会に出演したことを伝えている。"
+    },
+    {
+      "heading": "国際交流",
+      "text": "振興会は、2009年（平成21年）に日本・エジプト友好の使節団を派遣するなど、海外での公演や交流も行ってきた。"
+    }
+  ],
+  "fields": {
+    "definition": "海外での吟剣詩舞の稽古と交流。",
+    "term_type": "一般用語",
+    "era": "現代"
+  },
+  "related_ids": [
+    "yougo-gendai-jijou",
+    "yougo-kenbu",
+    "yougo-shibu",
+    "yougo-ginkenshibu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」早淵鯉將宗家の海外普及活動奮闘記（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1945/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "日本吟剣詩舞振興会とは",
+      "url": "https://www.ginken.or.jp/index.php/about-nippon-ginkenshibu-foundation/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-nhk-housou",
+  "category": "yougo",
+  "title": "NHKの吟詠放送",
+  "reading": "えぬえいちけいのぎんえいほうそう",
+  "aliases": [
+    "初春に寄せて"
+  ],
+  "tags": [
+    "用語",
+    "現代"
+  ],
+  "summary": "お正月にNHKのテレビとラジオで放送される吟詠の番組。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "NHKでは、正月に吟詠の番組が放送される。吟詠家の演奏を自宅で聴ける貴重な機会である。"
+    },
+    {
+      "heading": "令和9年（2027年）の予定",
+      "text": "日本吟剣詩舞振興会のお知らせでは、1月1日にEテレで午前5時50分から「初春に寄せて」、1月2日と3日にNHK FMで番組が予定されている（2026年12月に確認。変更されることがあるので、直前に番組表で確かめるとよい）。"
+    }
+  ],
+  "fields": {
+    "definition": "NHKのテレビ・ラジオで放送される吟詠番組。",
+    "term_type": "一般用語",
+    "era": "現代"
+  },
+  "related_ids": [
+    "yougo-gendai-jijou",
+    "taikai-shosoginshi",
+    "gihou-mimikopi"
+  ],
+  "sources": [
+    {
+      "title": "NHK正月番組の放送予定（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/news/news-14285/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-ginken-kenshou",
+  "category": "yougo",
+  "title": "吟剣詩舞道憲章",
+  "reading": "ぎんけんしぶどうけんしょう",
+  "aliases": [],
+  "tags": [
+    "用語",
+    "組織"
+  ],
+  "summary": "礼と節を柱に、吟剣詩舞にたずさわる人の心構えをまとめた振興会の憲章。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "昭和50年（1975年）1月11日、日本吟剣詩舞振興会が、初代会長・笹川良一と役員の名で定めた憲章。「礼と節」を行動の手本とし、芸をみがき人柄を育てることを基本に置く。"
+    },
+    {
+      "heading": "おもな内容",
+      "text": "指導者にふさわしい人格と見識、師への礼、分家や独立のときに代表者の許しを得ること、他流の名誉を傷つけないこと、青少年への普及などを挙げている。詩吟の会で礼儀が重んじられる背景を知る手がかりになる。"
+    }
+  ],
+  "fields": {
+    "definition": "吟剣詩舞にたずさわる人の心構えを定めた、振興会の憲章。",
+    "term_type": "制度",
+    "era": "昭和時代",
+    "year": 1975
+  },
+  "related_ids": [
+    "yougo-nihon-ginken-shibu-shinkoukai",
+    "yougo-gindou",
+    "yougo-sasakawa-ryoichi",
+    "yougo-ginkenshibu"
+  ],
+  "sources": [
+    {
+      "title": "日本吟剣詩舞振興会とは",
+      "url": "https://www.ginken.or.jp/index.php/about-nippon-ginkenshibu-foundation/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-kintaishi",
+  "category": "yougo",
+  "title": "近体詩",
+  "reading": "きんたいし",
+  "aliases": [
+    "今体詩"
+  ],
+  "tags": [
+    "用語",
+    "漢詩",
+    "形式"
+  ],
+  "summary": "唐の時代に形が整った、句数や音の並びに決まりのある漢詩。絶句・律詩・排律がある。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "唐の時代に完成した、決まりのはっきりした漢詩の形。句の数、一句の字数、音の高低の並べ方（平仄）、韻の踏み方に約束がある。"
+    },
+    {
+      "heading": "三つの形",
+      "text": "・絶句：4句\n・律詩：8句。真ん中の二組を対句にする\n・排律：律詩より句数の多い長い詩。対句を重ねていく"
+    },
+    {
+      "heading": "詩吟では",
+      "text": "吟じられる漢詩の中心は絶句で、とくに七言絶句が多い。姉妹ページ「漢詩の図書館」に収めた450首でも、半分以上が七言絶句である（2026年12月時点）。"
+    }
+  ],
+  "fields": {
+    "definition": "句数・平仄・押韻などの決まりが整った、唐代以降の漢詩。",
+    "term_type": "一般用語"
+  },
+  "related_ids": [
+    "yougo-zekku",
+    "yougo-risshi",
+    "yougo-hairitsu",
+    "yougo-koshi",
+    "yougo-hyousoku",
+    "yougo-ouin",
+    "yougo-tsuiku",
+    "yougo-gafu",
+    "yougo-gogon-shichigon"
+  ],
+  "sources": [
+    {
+      "title": "近体詩 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/近体詩",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-koshi",
+  "category": "yougo",
+  "title": "古詩（古体詩）",
+  "reading": "こし",
+  "aliases": [
+    "古体詩",
+    "五言古詩",
+    "七言古詩"
+  ],
+  "tags": [
+    "用語",
+    "漢詩",
+    "形式"
+  ],
+  "summary": "唐より前からある、句数や平仄の決まりがゆるやかな漢詩。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "近体詩が整う前からの、自由な形の漢詩。句の数に決まりがなく、平仄の細かい約束もない。唐より後の時代に、昔の形にならって作られた詩も含めて呼ぶ。一句が五字の「五言古詩」と七字の「七言古詩」が代表的。"
+    },
+    {
+      "heading": "詩吟では",
+      "text": "長い作品が多いため、一部を抜き出したり、何人かで分けて吟じたりする。途中で韻が変わるところは場面の変わり目であることが多く、気分を切り替える目印になる。"
+    }
+  ],
+  "fields": {
+    "definition": "句数や平仄の決まりがゆるやかな漢詩の形。",
+    "term_type": "一般用語"
+  },
+  "related_ids": [
+    "yougo-kintaishi",
+    "yougo-gafu",
+    "yougo-rengin",
+    "yougo-gogon-shichigon",
+    "yougo-kobun-shinpou"
+  ],
+  "sources": [
+    {
+      "title": "古体詩 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/古体詩",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-gafu",
+  "category": "yougo",
+  "title": "楽府",
+  "reading": "がふ",
+  "aliases": [
+    "楽府題",
+    "楽府体"
+  ],
+  "tags": [
+    "用語",
+    "漢詩",
+    "形式"
+  ],
+  "summary": "もとは音楽に合わせて歌われた中国の歌謡。後に詩の題や形として受け継がれた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "もともとは漢の時代に音楽を扱った役所の名前。そこで集められた歌や、それにならって作られた詩も楽府と呼ぶようになった。「がふ」と読む。"
+    },
+    {
+      "heading": "楽府題",
+      "text": "昔の歌の題を借りて新しく作る詩も多い。題に「行」「歌」「曲」などがつくものがよく見られる。王翰「涼州詞」や王昌齢「出塞」も、もとが歌の題だった詩である。"
+    },
+    {
+      "heading": "日本の楽府",
+      "text": "頼山陽は、日本の歴史を題材にした『日本楽府』を作った。詩吟でおなじみの「本能寺」はその中の一編で、句の長さがそろわない自由な形が劇的な効果を生んでいる。"
+    }
+  ],
+  "fields": {
+    "definition": "音楽に合わせた歌謡に由来する漢詩の形。",
+    "term_type": "一般用語",
+    "library_links": [
+      {
+        "label": "本能寺（頼山陽）",
+        "hash": "#/poems/poem_42568"
+      }
+    ]
+  },
+  "related_ids": [
+    "yougo-koshi",
+    "jinbutsu-rai-sanyo",
+    "yougo-kintaishi"
+  ],
+  "sources": [
+    {
+      "title": "楽府 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/楽府",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-hairitsu",
+  "category": "yougo",
+  "title": "排律",
+  "reading": "はいりつ",
+  "aliases": [
+    "長律"
+  ],
+  "tags": [
+    "用語",
+    "漢詩",
+    "形式"
+  ],
+  "summary": "律詩を長くのばした、対句を重ねる近体詩。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "律詩と同じ決まりのまま、対句を重ねて長くした詩。句の数は偶数で、10句以上、または12句以上とされる。最初と最後の二句を除いて対句にするのが原則である。"
+    },
+    {
+      "heading": "詩吟では",
+      "text": "数は少ない。日本へ帰る阿倍仲麻呂に王維が贈った「秘書晁監の日本国に還るを送る」が、五言排律の例として知られる。"
+    }
+  ],
+  "fields": {
+    "definition": "律詩より句数が多く、対句を重ねる近体詩。",
+    "term_type": "一般用語",
+    "library_links": [
+      {
+        "label": "秘書晁監の日本国に還るを送る（王維）",
+        "hash": "#/poems/hishochokan_001"
+      }
+    ]
+  },
+  "related_ids": [
+    "yougo-risshi",
+    "yougo-kintaishi",
+    "yougo-tsuiku"
+  ],
+  "sources": [
+    {
+      "title": "近体詩 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/近体詩",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-gogon-shichigon",
+  "category": "yougo",
+  "title": "五言と七言",
+  "reading": "ごごんとしちごん",
+  "aliases": [
+    "五言絶句",
+    "七言絶句",
+    "五言律詩",
+    "七言律詩"
+  ],
+  "tags": [
+    "用語",
+    "漢詩",
+    "形式",
+    "基礎"
+  ],
+  "summary": "一句が五字か七字か。漢詩の名前の前半を読み解く鍵。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "漢詩の形は「一句の字数」と「句の数」で呼ぶ。五言は一句五字、七言は一句七字。だから「七言絶句」は七字の句が4つで合わせて28字、「五言律詩」は五字の句が8つで40字の詩になる。"
+    },
+    {
+      "heading": "切れ目",
+      "text": "五言はふつう「二字＋三字」、七言は「四字＋三字」（さらに分けると二・二・三）で意味が切れる。この切れ目を知っておくと、書き下し文のどこで息を継げばよいか考えやすい。"
+    }
+  ],
+  "fields": {
+    "definition": "漢詩の一句の字数による呼び分け。",
+    "term_type": "一般用語"
+  },
+  "related_ids": [
+    "yougo-zekku",
+    "yougo-risshi",
+    "yougo-kintaishi",
+    "yougo-kakikudashibun",
+    "gihou-ikitsugi",
+    "yougo-koshi"
+  ],
+  "sources": [
+    {
+      "title": "近体詩 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/近体詩",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-shintaishi",
+  "category": "yougo",
+  "title": "新体詩",
+  "reading": "しんたいし",
+  "aliases": [],
+  "tags": [
+    "用語",
+    "明治",
+    "形式"
+  ],
+  "summary": "明治に生まれた新しい形の日本語の詩。七五調の作品は詩吟でも吟じられる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "明治15年（1882年）の『新体詩抄』をきっかけに広まった、漢詩でも和歌でもない新しい詩。西洋の詩にならいながら、七五調など日本語のリズムを生かした作品が多い。"
+    },
+    {
+      "heading": "詩吟では",
+      "text": "漢詩の節の型にそのまま当てはめにくいため、作品ごとに節をつけて吟じる。詩舞の題材にもなる。言葉が今の日本語に近く、聴く人に意味が伝わりやすい。"
+    }
+  ],
+  "fields": {
+    "definition": "明治に生まれた、文語定型を中心とする新しい詩。",
+    "term_type": "一般用語",
+    "era": "明治時代",
+    "year": 1882
+  },
+  "related_ids": [
+    "yougo-imayou",
+    "yougo-gindai",
+    "yougo-shibu",
+    "yougo-yobikata-no-chigai"
+  ],
+  "sources": [
+    {
+      "title": "新体詩 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/新体詩",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "詩吟 - コトバンク（百科事典の解説）",
+      "url": "https://kotobank.jp/word/詩吟-73192",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-joei-honei",
+  "category": "yougo",
+  "title": "序詠と本詠",
+  "reading": "じょえいとほんえい",
+  "aliases": [
+    "序詠",
+    "本詠"
+  ],
+  "tags": [
+    "用語",
+    "和歌",
+    "吟じ方",
+    "節回し"
+  ],
+  "summary": "和歌を二度くり返して吟じるときの、一度目と二度目の呼び名。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "和歌は31文字と短いため、同じ歌を二度吟じることが多い。静かに歌い出す一度目を「序詠」、聴かせどころの二度目を「本詠」と呼ぶ。"
+    },
+    {
+      "heading": "節の違い",
+      "text": "振興会の音楽講座では、序詠は低い音を中心にした動き、本詠は漢詩の絶句の後半に近い動きになると説明している。同じ言葉が、節の違いで別の表情を見せるのが面白いところ。"
+    },
+    {
+      "heading": "伴奏",
+      "text": "序詠は尺八を入れずに静かに始め、本詠から尺八が加わる方法が紹介されている。"
+    },
+    {
+      "heading": "流派による違い",
+      "text": "呼び名や、二度目の吟じ方は流派によって異なる。"
+    }
+  ],
+  "fields": {
+    "definition": "和歌を二度吟じるときの一度目（序詠）と二度目（本詠）。",
+    "term_type": "技法用語"
+  },
+  "related_ids": [
+    "yougo-tankagin",
+    "gihou-waka-no-fushi",
+    "gihou-in-onkai",
+    "bansou-tsukekata"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2023年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12108/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年4月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13928/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-toushisen",
+  "category": "yougo",
+  "title": "唐詩選",
+  "reading": "とうしせん",
+  "aliases": [],
+  "tags": [
+    "用語",
+    "漢詩",
+    "書物"
+  ],
+  "summary": "江戸時代に大流行した唐の詩のアンソロジー。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "唐代の詩人の作品465首を集めた詩集。明の李攀竜の編とされてきたが、その名を借りて作られたものとする説が有力である。日本では江戸時代に服部南郭が校訂した版が出て、大変な人気になった。"
+    },
+    {
+      "heading": "詩吟とのつながり",
+      "text": "李白・杜甫・王維など、盛唐の詩が中心。今も詩吟で親しまれる唐詩には、この本に載るものが多い。中唐・晩唐の作品は少ないので、『三体詩』とあわせて見ると唐詩の幅が分かる。"
+    }
+  ],
+  "fields": {
+    "definition": "唐詩465首を集め、江戸時代の日本で広く読まれた詩集。",
+    "term_type": "一般用語",
+    "era": "中国・明代／日本では江戸時代に流行"
+  },
+  "related_ids": [
+    "yougo-santaishi",
+    "yougo-kobun-shinpou",
+    "yougo-sodoku",
+    "yougo-gindai"
+  ],
+  "sources": [
+    {
+      "title": "唐詩選 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/唐詩選",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-santaishi",
+  "category": "yougo",
+  "title": "三体詩",
+  "reading": "さんたいし",
+  "aliases": [
+    "三体唐詩"
+  ],
+  "tags": [
+    "用語",
+    "漢詩",
+    "書物"
+  ],
+  "summary": "七言絶句・七言律詩・五言律詩の三つの形で唐詩を集めた本。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "南宋の周弼が編んだ唐詩の選集。「三体」とは七言絶句・七言律詩・五言律詩の三つの形のこと。日本でも漢詩を学ぶ本として読まれた。"
+    },
+    {
+      "heading": "特徴",
+      "text": "盛唐を中心とする『唐詩選』に対し、こちらは中唐・晩唐の作品が中心。二つを読み比べると、好みの時代が見つけやすい。"
+    }
+  ],
+  "fields": {
+    "definition": "三つの詩形で唐詩を集めた南宋の選集。",
+    "term_type": "一般用語",
+    "era": "中国・南宋"
+  },
+  "related_ids": [
+    "yougo-toushisen",
+    "yougo-kobun-shinpou",
+    "yougo-zekku",
+    "yougo-risshi"
+  ],
+  "sources": [
+    {
+      "title": "三体詩 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/三体詩",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-kobun-shinpou",
+  "category": "yougo",
+  "title": "古文真宝",
+  "reading": "こぶんしんぽう",
+  "aliases": [],
+  "tags": [
+    "用語",
+    "漢詩",
+    "書物"
+  ],
+  "summary": "中国の名詩・名文を集めた本。室町時代に伝わり、江戸時代まで広く学ばれた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "漢から宋までの詩と文章の名作を集めた書物。前集に詩、後集に文章を収める。日本には室町時代の初めごろに伝わり、漢文を学ぶ人に広く読まれた。"
+    },
+    {
+      "heading": "詩吟とのつながり",
+      "text": "漢詩や名文を声に出して覚える素読の時代に、教科書の役目を果たした本の一つ。古い形の長い詩（古詩）に親しむ入口にもなる。"
+    }
+  ],
+  "fields": {
+    "definition": "漢代から宋代の名詩・名文を集めた書物。",
+    "term_type": "一般用語",
+    "era": "日本では室町時代から"
+  },
+  "related_ids": [
+    "yougo-toushisen",
+    "yougo-santaishi",
+    "yougo-sodoku",
+    "yougo-koshi"
+  ],
+  "sources": [
+    {
+      "title": "古文真宝 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/古文真宝",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "yougo-nihon-gaishi",
+  "category": "yougo",
+  "title": "日本外史",
+  "reading": "にほんがいし",
+  "aliases": [],
+  "tags": [
+    "用語",
+    "江戸時代",
+    "書物"
+  ],
+  "summary": "頼山陽が漢文で書いた武家の歴史。幕末から明治に広く読まれた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "頼山陽が書いた歴史書。全22巻。源平から徳川まで、武家13氏の興亡を漢文でつづる。1826年に完成し、翌年に松平定信へ献上された。幕末から明治にかけて多くの人に読まれ、尊王の気運にも影響を与えたとされる。"
+    },
+    {
+      "heading": "詩吟とのつながり",
+      "text": "詩吟の題材には、源平や戦国の武将を詠んだ詩が多い。同じ作者が詩と歴史書の両方で名場面を描いているので、「川中島」などの背景を知る読み物としても面白い。"
+    },
+    {
+      "heading": "読むときの注意",
+      "text": "歴史の読み物として書かれたため、事実の面では誤りも指摘されている。詩の背景を調べるときは、ほかの資料とあわせて読みたい。"
+    }
+  ],
+  "fields": {
+    "definition": "頼山陽が著した、武家の興亡を描く漢文の歴史書。",
+    "term_type": "一般用語",
+    "era": "江戸時代後期",
+    "year": 1826,
+    "library_links": [
+      {
+        "label": "川中島（頼山陽）",
+        "hash": "#/poems/kawanakajima_001"
+      }
+    ]
+  },
+  "related_ids": [
+    "jinbutsu-rai-sanyo",
+    "yougo-sodoku",
+    "yougo-gindai"
+  ],
+  "sources": [
+    {
+      "title": "日本外史 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/日本外史",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "頼山陽 - Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/頼山陽",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
 }
 );

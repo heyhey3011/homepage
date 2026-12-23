@@ -505,7 +505,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "kyoshitsu-gessha-sobane",
     "kyoshitsu-nyukai-mae-chishiki",
-    "gihou-shoshinsha-saisho"
+    "gihou-shoshinsha-saisho",
+    "gihou-tehon"
   ],
   "sources": [
     {

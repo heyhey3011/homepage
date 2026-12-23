@@ -24,6 +24,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "関連する大会",
       "text": "同財団は同時期に、剣舞・詩舞を競う「全国剣詩舞コンクール」、団体戦の「全国吟詠合吟コンクール」も主催している。これらのコンクールの優勝者は、同財団主催の全国吟剣詩舞道大会（例年秋・日本武道館など）でエキシビションに出演する機会が与えられる。"
+    },
+    {
+      "heading": "最近の結果（2026年）",
+      "text": "令和8年度の決勝大会は2026年9月13日に日本教育会館一ツ橋ホールで開かれた。一般一部は鈴華ゆう子が優勝し、高松宮妃記念杯を受けている。"
     }
   ],
   "fields": {
@@ -44,7 +48,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-zenkoku-kenshibu-concours",
     "taikai-zenkoku-ginkenshibudo-taikai",
     "taikai-takamatsunomiyahi-kinenhai",
-    "taikai-bumon-nenrei-kubun"
+    "taikai-bumon-nenrei-kubun",
+    "jinbutsu-suzuhana-yuko",
+    "taikai-accent-shinsa",
+    "taikai-chouwa-shinsa"
   ],
   "sources": [
     {
@@ -64,12 +71,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/news_category/event/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "令和8年度全国吟詠コンクール決勝大会の結果（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/news/news-14186/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-zenkoku-kenshibu-concours",
@@ -145,6 +158,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "公益財団法人日本吟剣詩舞振興会が主催する、吟詠・剣舞・詩舞の全国最大規模の発表大会。財団設立と同じ1968年から毎年、原則として東京・日本武道館で開催されてきた。2011年は東日本大震災、2020年は新型コロナウイルスの影響で中止となり、2019年は武道館改修工事のため両国国技館、2022年5月は北とぴあで開催された実績がある。最高賞は高松宮妃記念優勝旗・同記念杯。全国吟詠コンクール・全国剣詩舞コンクールの優勝者らによるエキシビション演技のほか、少壮吟士の認定式典もこの大会の中で行われる。近年は2日間開催となる回もある。開催日・会場・プログラム内容は年度により変更があるため、最新情報は公式サイトを参照のこと。"
+    },
+    {
+      "heading": "最近の大会（2026年）",
+      "text": "第56回大会は2026年11月10日に日本武道館で開かれた。この回は初めて夜の部「吟剣詩舞プラス」が設けられ、鈴華ゆう子のライブや、大学の詩吟部の出演などが行われた。"
     }
   ],
   "fields": {
@@ -158,7 +175,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-shosoginshi",
     "taikai-takamatsunomiyahi-kinenhai",
     "ryuha-ginken-shinkokai",
-    "yougo-nihon-ginken-shibu-shinkoukai"
+    "yougo-nihon-ginken-shibu-shinkoukai",
+    "jinbutsu-suzuhana-yuko",
+    "yougo-ginkenshibu"
   ],
   "sources": [
     {
@@ -172,12 +191,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/news/news-13250/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "第56回全国吟剣詩舞道大会のお知らせ（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000172563.html",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-zenkoku-ginei-gogin-concours",
@@ -198,6 +223,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "概要",
       "text": "公益財団法人日本吟剣詩舞振興会が主催する団体戦形式のコンクール。個人で競う「全国吟詠コンクール」に対し、複数人による合吟（グループでの吟詠）を対象とする。出場団体は指定吟題の中から選択し、演目数・伴奏の有無、団体名・部門、責任者の氏名・住所・電話番号などを添えて応募する。募集は例年2月ごろから開始され4月末が締切となることが多い。出場団体・応募締切・部門構成・審査方法は年度により変更があるため、最新は公式サイトの募集要項を参照のこと。"
+    },
+    {
+      "heading": "大会のかたち",
+      "text": "1チーム35人の大合吟で競う。2026年は、11月10日の全国吟剣詩舞道大会（日本武道館）の中で行われ、34団体が出場した。1位は東京都総連盟Aチーム（男子）だった。"
     }
   ],
   "fields": {
@@ -206,7 +235,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "taikai-zenkoku-ginei-concours",
-    "taikai-zenkoku-ginkenshibudo-taikai"
+    "taikai-zenkoku-ginkenshibudo-taikai",
+    "taikai-gougin-soroi"
   ],
   "sources": [
     {
@@ -220,12 +250,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/news/news-13874/",
       "accessed": "2026-07-11",
       "reliability": "official"
+    },
+    {
+      "title": "令和8年度全国吟詠合吟コンクールの結果（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/news/news-14271/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年2月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12603/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-nihon-columbia-zenkoku-ginei-concours",
@@ -421,6 +463,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "選考プロセスと処遇",
       "text": "書類審査で準候補を選定した後、個人面接と得意な絶句1題の吟詠による準候補選抜試験を実施する。合格者は年1回開催の研修・審査を計3回受験し、すべてに合格して初めて少壮吟士として認定される。認定者は全国吟剣詩舞道大会の式典で表彰され、特別研修会への参加やテレビ・ラジオ出演などの機会が与えられる。令和5年度からは、従来の一発勝負のコンクール形式に代えて、研修を含む審査会形式（定員17名を上限）へと制度が改められた。"
+    },
+    {
+      "heading": "準候補の定員",
+      "text": "2026年12月に確認した公式の案内では、準候補の定員は20名以内とされている。過去の審査会での入選歴などによって、一部の審査が免除される場合もある。定員や条件は年度により変わるため、応募の前に最新の要項を確かめること。"
     }
   ],
   "fields": {
@@ -429,7 +475,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "taikai-zenkoku-shoso-gineika-senko-shinsakai",
     "taikai-zenkoku-ginkenshibudo-taikai",
-    "taikai-zenkoku-ginei-concours"
+    "taikai-zenkoku-ginei-concours",
+    "yougo-nhk-housou"
   ],
   "sources": [
     {
@@ -448,7 +495,7 @@ window.SHIGIN_DAIJITEN.entries.push(
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-11"
+  "updated": "2026-12-22"
 },
 {
   "id": "taikai-zenkoku-shoso-gineika-senko-shinsakai",
@@ -668,7 +715,10 @@ window.SHIGIN_DAIJITEN.entries.push(
   "fields": {},
   "related_ids": [
     "taikai-zenkoku-ginei-concours",
-    "taikai-bumon-nenrei-kubun"
+    "taikai-bumon-nenrei-kubun",
+    "gihou-ginji-jikan",
+    "taikai-accent-shinsa",
+    "taikai-chouwa-shinsa"
   ],
   "sources": [
     {
@@ -1159,5 +1209,563 @@ window.SHIGIN_DAIJITEN.entries.push(
   "video_ids": [],
   "performer_ids": [],
   "updated": "2026-07-12"
+}
+);
+
+// ----- 2026-12-22 追加分 -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "taikai-accent-shinsa",
+  "category": "taikai",
+  "title": "アクセント審査",
+  "reading": "あくせんとしんさ",
+  "aliases": [],
+  "tags": [
+    "審査基準",
+    "コンクール"
+  ],
+  "summary": "日本語の自然な高低に沿って吟じているかを見る審査。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "「橋」と「箸」のように、日本語は音の高低で意味が変わる。コンクールでは、詩の言葉が自然な高低で吟じられているかが審査の対象になる。"
+    },
+    {
+      "heading": "取り入れられた理由",
+      "text": "振興会の音楽講座は、言葉の意味を正しく伝えることと、極端に音を動かす吟じ方を避けることを、導入の理由に挙げている。"
+    },
+    {
+      "heading": "気をつけたい歌い方",
+      "text": "言葉の一音目と二音目を同じ高さで続ける「渡り」は減点の対象になる。導入された当初はゆるやかだったが、しだいに厳しくなったという。"
+    },
+    {
+      "heading": "議論もある",
+      "text": "和歌の吟にまで同じ基準を当てはめると、昔からの節が失われるのではないかという心配の声も、同じ講座で紹介されている。"
+    },
+    {
+      "heading": "準備のこつ",
+      "text": "吟題の言葉を一つずつ、アクセント辞典で調べて書き込む。審査の細かな基準は年度や大会で変わるので、要項を確かめること。"
+    }
+  ],
+  "fields": {
+    "organizer": "日本吟剣詩舞振興会のコンクールなど"
+  },
+  "related_ids": [
+    "gihou-accent",
+    "gihou-watari",
+    "taikai-shinsa-kijun-gainen",
+    "taikai-zenkoku-ginei-concours",
+    "taikai-chouwa-shinsa",
+    "gihou-bidakuon"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2025年2月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13180/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2026年8月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-14000/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-chouwa-shinsa",
+  "category": "taikai",
+  "title": "調和審査",
+  "reading": "ちょうわしんさ",
+  "aliases": [
+    "音程審査"
+  ],
+  "tags": [
+    "審査基準",
+    "コンクール"
+  ],
+  "summary": "伴奏と吟がきれいに響き合っているかを見る審査。以前は「音程審査」と呼ばれた。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "全国吟詠コンクールの決勝などで行われる審査。伴奏との響き合いを通して、音程が安定しているかを見る。"
+    },
+    {
+      "heading": "名前が変わった理由",
+      "text": "以前は音程を示すガイド音に合わせて吟じ、「音程審査」と呼ばれていた。ガイド音が伴奏曲に変わったのに合わせて、「調和審査」に改められたという。"
+    },
+    {
+      "heading": "準備のこつ",
+      "text": "本番と同じ伴奏で練習し、のばす音のところで伴奏をよく聴く。録音して、音が濁って聞こえる箇所を探すと直す場所が分かる。"
+    }
+  ],
+  "fields": {
+    "organizer": "公益財団法人日本吟剣詩舞振興会"
+  },
+  "related_ids": [
+    "taikai-zenkoku-ginei-concours",
+    "taikai-accent-shinsa",
+    "taikai-shinsa-kijun-gainen",
+    "gihou-waon",
+    "bansou-guide-kara-cd",
+    "gihou-harmony"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年6月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2536/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2022年10月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-11896/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-gougin-soroi",
+  "category": "taikai",
+  "title": "合吟の「揃い」",
+  "reading": "ごうぎんのそろい",
+  "aliases": [
+    "合吟の審査"
+  ],
+  "tags": [
+    "合吟",
+    "審査基準"
+  ],
+  "summary": "大人数の声を一つにするための見どころ。出だし、止め、コブシ、そして足並みまで。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "全国吟詠合吟コンクールは、1チーム35人の大合吟で競う。大勢の声がどれだけ一つに聞こえるかが見どころになる。"
+    },
+    {
+      "heading": "揃えるところ",
+      "text": "・各節の出だしと止め\n・全員の音程\n・コブシを回すかどうか\n・整列、入退場の動き、服装"
+    },
+    {
+      "heading": "止めるところ、流すところ",
+      "text": "振興会の音楽講座は、絶句で声を止めずに流してよいのは、承句と結句の最後、結句の中ほどの揺り上げくらいで、ほかはきちんと止めたほうがよく合うと説明している。止める人と流す人が混ざると、次の出だしがずれる。"
+    },
+    {
+      "heading": "男女で吟じるとき",
+      "text": "男女で本数が違うときは、女声の高さに合わせて女声が先導し、男声は1オクターブ下で吟じると、力強く響きやすいという。女性の多い会では、とくにこの方法がすすめられている。"
+    },
+    {
+      "heading": "音程を揃える練習",
+      "text": "先導者を中央に置き、両脇の人が先導の声に、さらに外側の人が内側の人の声に合わせていく。隣の声を聴きながら吟じることが、何よりの練習になる。"
+    }
+  ],
+  "fields": {
+    "organizer": "公益財団法人日本吟剣詩舞振興会"
+  },
+  "related_ids": [
+    "yougo-gougin",
+    "taikai-zenkoku-ginei-gogin-concours",
+    "dougu-goukin-soroi",
+    "gihou-ikitsugi",
+    "taikai-gougin-honsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年2月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12603/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年5月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2510/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2020年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2093/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+}
+);
+
+// ----- 2026-12-22 追加分（ノウハウ編） -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "taikai-kinchou",
+  "category": "taikai",
+  "title": "緊張との付き合い方",
+  "reading": "きんちょうとのつきあいかた",
+  "aliases": [
+    "あがり",
+    "声が震える",
+    "緊張"
+  ],
+  "tags": [
+    "本番",
+    "上達"
+  ],
+  "summary": "抑え込もうとせず、頑張っている証として受け入れる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "本番で声や足が震えるのは、珍しいことではない。無理に消そうとすると、かえって気になってしまう。"
+    },
+    {
+      "heading": "受け入れる",
+      "text": "詩吟ちゃんねるの解説は、緊張するのは、ふだんと違う舞台に立とうとしている証だと考え、「よく頑張っている」と自分に声をかけることをすすめている。"
+    },
+    {
+      "heading": "研究でも",
+      "text": "2014年に発表されたアメリカの研究では、本番前の不安を「落ち着こう」と抑えるより、「わくわくしている」ととらえ直した人のほうが、歌や話の出来がよかったと報告されている。詩吟で調べたものではないが、参考になる。"
+    },
+    {
+      "heading": "期待しすぎない",
+      "text": "本番で出せるのは実力の6割、8割出れば上出来。そう考えておくと気が楽になる。振興会の音楽講座も、前日までは諦めずに努力し、当日は「諦めが肝心」と説いている。"
+    },
+    {
+      "heading": "舞台の上では",
+      "text": "・足の裏で床を踏む\n・目線は一点に決める（客席後ろの非常灯など）\n・前のめりにならず、いつもよりゆっくり"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "胸に手を当て、緊張している自分を認める",
+      "「楽しみだ」と声に出して言ってみる",
+      "舞台では足の裏に意識を置く",
+      "目線を一点に決め、ひと呼吸ためてから吟じ出す"
+    ]
+  },
+  "related_ids": [
+    "taikai-toujitsu",
+    "taikai-butaisode",
+    "taikai-honban-ontei",
+    "gihou-tameru"
+  ],
+  "sources": [
+    {
+      "title": "【詩吟ch】大会本番で声が震える時の対策（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/sjzk9v8l",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "【詩吟ch】詩吟の大会本番で実力を発揮する方法（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/qytaxdz6",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2826/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "Brooks「Get excited: reappraising pre-performance anxiety as excitement」（2014年／英語論文の要旨）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24364682/",
+      "accessed": "2026-12-22",
+      "reliability": "press"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-toujitsu",
+  "category": "taikai",
+  "title": "大会前日と当日の過ごし方",
+  "reading": "たいかいぜんじつととうじつのすごしかた",
+  "aliases": [
+    "本番前",
+    "声出し",
+    "ルーティン"
+  ],
+  "tags": [
+    "本番",
+    "練習法"
+  ],
+  "summary": "直すのは2日前まで。当日は決めた手順をこなすだけにする。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "本番の直前にあわてて練習を増やすと、声も心も疲れる。やることを先に決めておく。ここでは詩吟ちゃんねるの配信者の例を紹介する。"
+    },
+    {
+      "heading": "2日前まで",
+      "text": "直したい所は、ここまでに終える。"
+    },
+    {
+      "heading": "前日",
+      "text": "のどを休める日。吟じるとしても1、2回、軽く。"
+    },
+    {
+      "heading": "当日の声出しの例",
+      "text": "・体をほぐす\n・五十音などで口を動かす\n・素読を5回。気をつける点を思い出しながら\n・通して吟じるのは1回だけ。失敗してもやり直さない"
+    },
+    {
+      "heading": "出番の直前",
+      "text": "詩文と、気をつける点二つか三つを確かめるのは、三人ほど前まで。後は考えない。"
+    },
+    {
+      "heading": "人によって違う",
+      "text": "回数を重ねると声がよくなる人も、荒れる人もいる。上の回数はあくまで一例。自分に合う量を、ふだんの練習で見つけておく。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "本番の一週間前に、当日と同じ手順を試す",
+      "声出しの回数と、そのときの声の調子を書いておく",
+      "当日の手順を紙に書いて持っていく"
+    ]
+  },
+  "related_ids": [
+    "taikai-kinchou",
+    "taikai-butaisode",
+    "gihou-koe-kasure",
+    "gihou-sodoku",
+    "gihou-junbi-undo"
+  ],
+  "sources": [
+    {
+      "title": "【詩吟ch】詩吟の大会本番で実力を発揮する方法（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/qytaxdz6",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2021年9月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2826/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-butaisode",
+  "category": "taikai",
+  "title": "舞台袖から吟じ出しまで",
+  "reading": "ぶたいそでからぎんじだしまで",
+  "aliases": [
+    "出番前",
+    "舞台袖"
+  ],
+  "tags": [
+    "本番",
+    "音程"
+  ],
+  "summary": "歩きながら小さく声を出し、最初の一声の高さを合わせておく。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "舞台袖では5〜10分ほど声を出せない時間が続くことがある。発声練習で合わせた高さは、その間に薄れてしまう。"
+    },
+    {
+      "heading": "歩きながら声を出す",
+      "text": "振興会の音楽講座は、袖から中央へ歩く間に、流れ始めた伴奏を聴きながら小さく声を出す習慣をすすめている。前奏と同じ音でなくてもよい。自分の声を直前に自分の耳で聴くことが大切だという。"
+    },
+    {
+      "heading": "なぜ効くのか",
+      "text": "人は、出した声を耳で確かめて高さを直している。その時間はベテランで100分の1秒ほど、慣れない人では10分の1秒以上。後のほうは、聴き手にも迷いとして聞こえてしまう。先に合わせておけば、迷いがなくなる。"
+    },
+    {
+      "heading": "前の人の本数に引っ張られない",
+      "text": "直前の人が違う高さで吟じると、つられて出だしがずれることがある。順番と本数が分かるなら、心づもりをしておく。"
+    },
+    {
+      "heading": "先に確かめておくこと",
+      "text": "歩く間に声を出してよいかは、大会の決まりや雰囲気による。迷ったら先生に聞いておく。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "家で、数歩歩いて立ち止まるまでに伴奏を流す",
+      "歩きながら、伴奏の音を小さく口ずさむ",
+      "立ち止まり、ひと呼吸ためて吟じ出す"
+    ]
+  },
+  "related_ids": [
+    "gihou-ginjidashi",
+    "taikai-honban-ontei",
+    "taikai-kinchou",
+    "gihou-waon",
+    "taikai-toujitsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年10月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12959/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    },
+    {
+      "title": "【詩吟ch】音程の悩み編④ 大会で音程がズレやすい人へ（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/jvpnft2g",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-honban-ontei",
+  "category": "taikai",
+  "title": "本番で音程がずれる",
+  "reading": "ほんばんでおんていがずれる",
+  "aliases": [
+    "本番の音程"
+  ],
+  "tags": [
+    "本番",
+    "音程",
+    "上達"
+  ],
+  "summary": "練習では合うのに、舞台では高くなる。その原因と備え。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "本番では気持ちがはやり、高さが上がりやすい。速くなる、前のめりになる、言葉が雑になる。どれも音がずれる合図である。"
+    },
+    {
+      "heading": "ブレーキをかける",
+      "text": "いつもより少しゆっくり、主音に一つずつ着地するつもりで吟じる。姿勢も前に出さず、堂々と構える。"
+    },
+    {
+      "heading": "伴奏と合う所を決めておく",
+      "text": "吟と伴奏が同じ音になる所を、前もって二、三か所見つけておく。転句の直前などに多い。そこで合わなければ、次の言葉で直せる。"
+    },
+    {
+      "heading": "本番こそ録音する",
+      "text": "詩吟ちゃんねるの解説は、本番の録音に一番の学びがあると強調している。ふだん隠れている癖が出るからである。録音や録画が許されているかは、大会の決まりを確かめる。"
+    },
+    {
+      "heading": "終わったら",
+      "text": "どこからずれたかを半分ずつ分けて探し、次の練習の課題にする。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "伴奏と同じ音になる所を、譜に印をつける",
+      "人前で吟じる機会をつくり、録音する",
+      "練習の録音と並べて、速さと高さを比べる"
+    ]
+  },
+  "related_ids": [
+    "taikai-butaisode",
+    "taikai-kinchou",
+    "gihou-shuon",
+    "gihou-honsu-zure",
+    "bansou-taikai-bansou"
+  ],
+  "sources": [
+    {
+      "title": "【詩吟ch】音程の悩み編④ 大会で音程がズレやすい人へ（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/jvpnft2g",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    },
+    {
+      "title": "【詩吟ch】音程の悩み編⑤ 音程を安定させるポイント7つ（詩吟ちゃんねる・音声）",
+      "url": "https://listen.style/p/0bvrfuuk/dns3emgu",
+      "accessed": "2026-12-22",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
+},
+{
+  "id": "taikai-gougin-honsu",
+  "category": "taikai",
+  "title": "声の高さが違う人どうしの合吟",
+  "reading": "こえのたかさがちがうひとどうしのごうぎん",
+  "aliases": [
+    "合吟の本数",
+    "本数違い"
+  ],
+  "tags": [
+    "合吟",
+    "音程"
+  ],
+  "summary": "出ない音は無理に出さない。得意な高さで役割を分ける。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "合吟では全員が同じ本数で吟じるが、実際には声の高さはまちまち。振興会の音楽講座は、水1本から4本までの人が2本で合吟する例で、役割の分け方を説明している。"
+    },
+    {
+      "heading": "低い声の人",
+      "text": "高い「シ」「ド」は、最初から声を出さないと決める。その代わり、低い「ラ」の所をしっかり受け持つ。"
+    },
+    {
+      "heading": "高い声の人",
+      "text": "低い音で張り上げると上ずるので、小さくてもよいから正確に。高い「シ」「ド」で、みなの分まで声を張る。"
+    },
+    {
+      "heading": "「だいたい同じ」は濁りになる",
+      "text": "低めの声が一人混ざるだけでも濁って聞こえ、数人になると全体が低く感じられるという。"
+    },
+    {
+      "heading": "本番の誘惑",
+      "text": "練習で守れていても、本番では「出そうだ」と思って高音を絞り出しやすい。苦しい声は、聴く人も苦しくさせる。"
+    },
+    {
+      "heading": "練習の量",
+      "text": "講座によると、多くのチームの合同練習が年に10〜20回ほどなのに対し、上位に入るチームは年に100回ほど重ねていると聞いたという。"
+    }
+  ],
+  "fields": {
+    "practice_steps": [
+      "一人ずつ、楽に出る一番高い音と低い音を調べる",
+      "出さない音を、一人ひとりの譜に書き込む",
+      "高い所だけ、低い所だけを合わせる",
+      "録音し、濁る所の担当を見直す"
+    ]
+  },
+  "related_ids": [
+    "taikai-gougin-soroi",
+    "gihou-honsu",
+    "gihou-sanshu-honsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」吟詠音楽の基礎知識 2024年3月（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12627/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-22"
 }
 );

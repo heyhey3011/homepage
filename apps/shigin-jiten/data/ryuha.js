@@ -149,7 +149,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "ryuha-shishuryu",
     "taikai-kangin-shidosha-ginshiken-taikai",
-    "kyoshitsu-kangin-bunka-kyokai"
+    "kyoshitsu-kangin-bunka-kyokai",
+    "jinbutsu-manako-seishu"
   ],
   "sources": [
     {
@@ -1138,24 +1139,38 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "レッスン形態",
       "text": "オンラインクラスと対面クラスの両方があり、それぞれグループレッスン（いの型・ろの型、月2〜3回・60分）と、宗家直伝レッスン（月1回・90分、別料金・希望制）を用意している（2026年7月時点の公式サイト記載）。個人レッスンはコンクールや発表会前などに応じて開催。体験レッスン・見学は問い合わせにより随時受け付けている。"
+    },
+    {
+      "heading": "創流とこれまで",
+      "text": "令和7年（2025年）に創流した新しい流派。2026年11月の全国吟詠合吟コンクールでは、女子チームが10位に入った。"
     }
   ],
   "fields": {
     "founder": "鈴華慶晟（鈴華ゆう子）",
-    "official_url": "https://suzuhanaryu.jp/"
+    "official_url": "https://suzuhanaryu.jp/",
+    "founded_year": 2025,
+    "founded_label": "令和7年"
   },
-  "related_ids": [],
+  "related_ids": [
+    "jinbutsu-suzuhana-yuko"
+  ],
   "sources": [
     {
       "title": "吟道鈴華流 公式サイト",
       "url": "https://suzuhanaryu.jp/",
       "accessed": "2026-07-14",
       "reliability": "official"
+    },
+    {
+      "title": "令和8年度全国吟詠合吟コンクールの結果（日本吟剣詩舞振興会）",
+      "url": "https://www.ginken.or.jp/index.php/news/news-14271/",
+      "accessed": "2026-12-22",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-07-15"
+  "updated": "2026-12-22"
 }
 );
