@@ -29,7 +29,7 @@
 |---|---|---|---|---|
 | kyoshitsu-map(詩吟教室マップ) | `homepage\apps\kyoshitsu-map` | `homepage\apps\kyoshitsu-map` 自体(今後はここで直接編集) | Cloudflare Pages(自動) | 不要(直接編集)。`凍結フォルダ\07_詩吟教室マップ【凍結】` は凍結ラボ扱い |
 | ginshi-archives(詩吟の実演・動画アーカイブス) | `homepage\apps\ginshi-archives` | `homepage\apps\ginshi-archives` 自体(今後はここで直接編集) | Cloudflare Pages(自動) | 不要(直接編集)。`凍結フォルダ\02_詩吟の実演・動画アーカイブス【凍結】\v1` は凍結ラボ扱い |
-| shigin-jiten(詩吟大辞典) | `homepage\apps\shigin-jiten` | `homepage\apps\shigin-jiten` 自体(今後はここで直接編集) | Cloudflare Pages(自動) | 不要(直接編集)。`凍結フォルダ\03_詩吟大辞典【凍結】` は凍結ラボ扱い |
+| shigin-jiten(詩吟大辞典) | `homepage\apps\shigin-jiten` | `homepage\apps\shigin-jiten` 自体(今後はここで直接編集) | Cloudflare Pages(自動) | 必要。`data/` を直したら `node scripts/jiten/build.cjs`(手順は `scripts\jiten\README.md`)。`凍結フォルダ\03_詩吟大辞典【凍結】` は凍結ラボ扱い |
 | kanshi-jiten(漢詩の図書館) | `homepage\apps\kanshi-jiten` | **例外**: `00_ALL-SHIGIN\漢詩の図書館(データ工房)\v1\claudecode\prototype-v2`(アプリ本体・Viteプロジェクト) + `v1\codex\DATA-CARD`(データカード, 一次データ) | Cloudflare Pages(自動) | 下の「かんし辞典の更新手順」を参照。ビルドしてから `dist` を丸ごとコピー |
 | pitchmap(吟猫ピッチマップ) | `homepage\apps\pitchmap` | `homepage\apps\pitchmap` 自体(今後はここで直接編集) | Cloudflare Pages(自動) | 不要(直接編集)。`凍結フォルダ\16_吟猫ピッチマップ【凍結】` は凍結ラボ扱い |
 

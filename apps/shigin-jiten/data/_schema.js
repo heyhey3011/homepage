@@ -1,6 +1,6 @@
 // ===== 詩吟大辞典 スキーマ定義 =====
 // カテゴリの一覧・信頼度ラベルを定義します。
-// このファイルは index.html が最初に読み込みます（各カテゴリjsより前）。
+// 文章を直したら、必ず「node scripts/jiten/build.cjs」でページを作り直してください（直しただけでは画面に出ません）。
 // window.SHIGIN_DAIJITEN.entries には各カテゴリjsが項目を追記していきます。
 
 window.SHIGIN_DAIJITEN = window.SHIGIN_DAIJITEN || { entries: [] };
