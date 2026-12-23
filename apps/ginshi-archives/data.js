@@ -11469,6 +11469,8268 @@ window.ARCHIVE_DATA = {
       "mediaType": "video",
       "note": "吟遊会 詩吟チャンネルの公式チャンネル",
       "verified": true
+    },
+    {
+      "id": "v675",
+      "title": "勅題 田家の雪",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xp1SSripwUg",
+      "youtubeId": "Xp1SSripwUg",
+      "youtubeTitle": "37【木村岳風】『勅題』田家の雪／本宮三香　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v676",
+      "title": "除隊を祝す",
+      "poet": "木村湖山",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=OX0a1qwYbAQ",
+      "youtubeId": "OX0a1qwYbAQ",
+      "youtubeTitle": "37【木村岳風】除隊を祝す／木村湖山　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v677",
+      "title": "入営を祝す",
+      "poet": "木村湖山",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=hElifx29ooQ",
+      "youtubeId": "hElifx29ooQ",
+      "youtubeTitle": "37【木村岳風】入営を祝す／木村湖山　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v678",
+      "title": "明治神宮に謁す",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=qDB4ptLqK40",
+      "youtubeId": "qDB4ptLqK40",
+      "youtubeTitle": "37【木村岳風】明治神宮に謁す／本宮三香　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v679",
+      "title": "九月十日",
+      "poet": "菅原道真",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=9lqloVgluaI",
+      "youtubeId": "9lqloVgluaI",
+      "youtubeTitle": "38【木村岳風】九月十日／菅原道真　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v680",
+      "title": "児島高徳桜樹に書するの図に題す",
+      "poet": "斎藤監物",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jKe_3XnYWn8",
+      "youtubeId": "jKe_3XnYWn8",
+      "youtubeTitle": "38【木村岳風】児島高徳（児島高徳桜樹に書するの図に題す）／齋藤監物　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v681",
+      "title": "道灌蓑を借るの図に題す",
+      "poet": "作者不詳（伝 新井白石）",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=sjgHVho7NUE",
+      "youtubeId": "sjgHVho7NUE",
+      "youtubeTitle": "38【木村岳風】太田道灌（道灌蓑を借るの図に題す）／新井白石（作者不詳）　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v682",
+      "title": "漫述",
+      "poet": "佐久間象山",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=lggst66gRK0",
+      "youtubeId": "lggst66gRK0",
+      "youtubeTitle": "32【木村岳風】象山漫吟（漫述）／佐久間象山　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v683",
+      "title": "城山",
+      "poet": "西道仙",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZgRlYP2Kkw8",
+      "youtubeId": "ZgRlYP2Kkw8",
+      "youtubeTitle": "31【木村岳風】城山／西 道仙　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v684",
+      "title": "川中島（不識庵機山を撃つの図に題す）",
+      "poet": "頼山陽",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jPIRJCAmXqY",
+      "youtubeId": "jPIRJCAmXqY",
+      "youtubeTitle": "31【木村岳風】川中島（不識庵機山を撃つの図に題す）／頼 山陽　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v685",
+      "title": "文天祥の正気の歌に和す",
+      "poet": "藤田東湖",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2to4jDeDjWw",
+      "youtubeId": "2to4jDeDjWw",
+      "youtubeTitle": "35【木村岳風】正気の歌（文天祥の正気の歌に和す）／藤田東湖　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v686",
+      "title": "磯浜望洋楼に登る",
+      "poet": "三島中洲",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=tWN7sHowKFY",
+      "youtubeId": "tWN7sHowKFY",
+      "youtubeTitle": "36【木村岳風】磯浜望洋楼に登る／三島中洲　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v687",
+      "title": "偶成",
+      "poet": "朱熹",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=R4kQzBMMlKA",
+      "youtubeId": "R4kQzBMMlKA",
+      "youtubeTitle": "36【木村岳風】少年易老學難成（偶成）／朱 熹　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v688",
+      "title": "秋日偶成",
+      "poet": "程顥",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2HMrNqFMgWU",
+      "youtubeId": "2HMrNqFMgWU",
+      "youtubeTitle": "36【木村岳風】秋日偶成／程 明道　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v689",
+      "title": "岩崎谷の洞に題す",
+      "poet": "杉孫七郎",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=n_P6Nu5MrBo",
+      "youtubeId": "n_P6Nu5MrBo",
+      "youtubeTitle": "36【木村岳風】岩崎谷の洞に題す／杉 聴雨　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v690",
+      "title": "月照十七回忌",
+      "poet": "西郷隆盛（南洲）",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=p0ElKQ3jtRQ",
+      "youtubeId": "p0ElKQ3jtRQ",
+      "youtubeTitle": "36【木村岳風】月照十七回忌／西郷南洲　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v691",
+      "title": "獄中感有り",
+      "poet": "西郷隆盛（南洲）",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=YlpDqhvYRQ4",
+      "youtubeId": "YlpDqhvYRQ4",
+      "youtubeTitle": "35【木村岳風】謫流（獄中感有り）／西郷南洲　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v692",
+      "title": "九月十三夜",
+      "poet": "上杉謙信",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=9Rg_ljw1NQo",
+      "youtubeId": "9Rg_ljw1NQo",
+      "youtubeTitle": "35【木村岳風】九月十三夜／上杉謙信　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v693",
+      "title": "金州城下の作",
+      "poet": "乃木希典",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=zYsIbHLKoBc",
+      "youtubeId": "zYsIbHLKoBc",
+      "youtubeTitle": "35【木村岳風】金州城（金州城下の作）／乃木希典　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v694",
+      "title": "凱旋",
+      "poet": "乃木希典",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=9_1rmrR50Ok",
+      "youtubeId": "9_1rmrR50Ok",
+      "youtubeTitle": "33【木村岳風】凱旋／乃木希典　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v695",
+      "title": "某楼に飲す",
+      "poet": "伊藤博文",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwLov6VlBrs",
+      "youtubeId": "BwLov6VlBrs",
+      "youtubeTitle": "33【木村岳風】豪気堂々（某楼に飲す）／伊藤博文　コロムビア　７本・昭和8年",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v696",
+      "title": "天草洋に泊す",
+      "poet": "頼山陽",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Vrl2wLAZHVg",
+      "youtubeId": "Vrl2wLAZHVg",
+      "youtubeTitle": "33【木村岳風】天草の詩（天草洋に泊す）／頼 山陽　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v697",
+      "title": "白虎隊",
+      "poet": "佐原盛純",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=PjmU96uHHds",
+      "youtubeId": "PjmU96uHHds",
+      "youtubeTitle": "33【木村岳風】白虎隊／佐原盛純　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v698",
+      "title": "前兵児の謡",
+      "poet": "頼山陽",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-Irg_Xzx9dQ",
+      "youtubeId": "-Irg_Xzx9dQ",
+      "youtubeTitle": "33【木村岳風】薩摩健児の謡（前兵兒の謡）／頼 山陽　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v699",
+      "title": "逸題",
+      "poet": "橋本左内",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=yhwjtWbgC4E",
+      "youtubeId": "yhwjtWbgC4E",
+      "youtubeTitle": "33【木村岳風】飛雨蕭々（逸題）／橋本左内　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v700",
+      "title": "棄児行",
+      "poet": "雲井龍雄",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=K-GkyJj95dU",
+      "youtubeId": "K-GkyJj95dU",
+      "youtubeTitle": "33【木村岳風】棄児行／雲井龍雄　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v701",
+      "title": "戦友を弔う",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6OMSW832MhI",
+      "youtubeId": "6OMSW832MhI",
+      "youtubeTitle": "38【木村岳風】戦友を弔う／本宮三香 コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v702",
+      "title": "北満の義人",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZEACD4xFMaQ",
+      "youtubeId": "ZEACD4xFMaQ",
+      "youtubeTitle": "37【木村岳風】北満の義人／本宮三香　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v703",
+      "title": "蒙古来",
+      "poet": "頼山陽",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8aghWTf0Yn0",
+      "youtubeId": "8aghWTf0Yn0",
+      "youtubeTitle": "32【木村岳風】蒙古来／頼 山陽　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v704",
+      "title": "乃木将軍陣中の作",
+      "poet": "乃木希典",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ANy7x0EVPoQ",
+      "youtubeId": "ANy7x0EVPoQ",
+      "youtubeTitle": "32【木村岳風】乃木将軍j陣中の作（陣中の作）／乃木希典　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v705",
+      "title": "満州漫吟",
+      "poet": "木村岳風",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=H2MNrZFMAxY",
+      "youtubeId": "H2MNrZFMAxY",
+      "youtubeTitle": "32【木村岳風】満州漫吟／木村岳風　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v706",
+      "title": "匪賊討伐行",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZoLkTv-9yMg",
+      "youtubeId": "ZoLkTv-9yMg",
+      "youtubeTitle": "37【木村岳風】匪賊討伐行／本宮三香　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v707",
+      "title": "血染めの日章旗",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=TQNzZnkfz5k",
+      "youtubeId": "TQNzZnkfz5k",
+      "youtubeTitle": "38【木村岳風】血染めの日章旗／本宮三香　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v708",
+      "title": "大楠公",
+      "poet": "河野天籟",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=_YRgrc5TUdg",
+      "youtubeId": "_YRgrc5TUdg",
+      "youtubeTitle": "39【木村岳風】大楠公／河野天賴　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v709",
+      "title": "広瀬中佐",
+      "poet": "鈴木豹軒",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ws2JpVp-Ws4",
+      "youtubeId": "ws2JpVp-Ws4",
+      "youtubeTitle": "39【木村岳風】軍神広瀬中佐（広瀬中佐）／鈴木豹軒　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v710",
+      "title": "北進図南",
+      "poet": "安達漢城（安達謙蔵）",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=PE42zLvIXHQ",
+      "youtubeId": "PE42zLvIXHQ",
+      "youtubeTitle": "41【木村岳風】北進図南／安達謙蔵(漢城)　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v711",
+      "title": "和歌 子わかれの",
+      "poet": "明治天皇",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=gQ4v8AluGnI",
+      "youtubeId": "gQ4v8AluGnI",
+      "youtubeTitle": "41【木村岳風】明治天皇御製「子わかれの」／明治天皇御製　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v712",
+      "title": "勅題 漁村の曙",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=3_WoWIi4Ohw",
+      "youtubeId": "3_WoWIi4Ohw",
+      "youtubeTitle": "41【木村岳風】勅題 「漁村の曙」／本宮三香 謹作　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v713",
+      "title": "楠河州の墳に謁して作有り",
+      "poet": "頼山陽",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=kgxtl0cv_Ys",
+      "youtubeId": "kgxtl0cv_Ys",
+      "youtubeTitle": "41【木村岳風】楠河州の墳に謁して作有り／頼　山陽　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v714",
+      "title": "大東亜戦",
+      "poet": "国分青厓",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=QJEO6C-8F3I",
+      "youtubeId": "QJEO6C-8F3I",
+      "youtubeTitle": "42【木村岳風】大東亜戦／国分青厓　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v715",
+      "title": "全世界を驚かす",
+      "poet": "国分青厓",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SP7NjBeT0q0",
+      "youtubeId": "SP7NjBeT0q0",
+      "youtubeTitle": "42【木村岳風】全世界を驚かす／国分青厓　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v716",
+      "title": "南蛮を征せんと欲して作有り",
+      "poet": "伊達政宗",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=bH3UuAEiVLw",
+      "youtubeId": "bH3UuAEiVLw",
+      "youtubeTitle": "42【木村岳風】南蛮を征せんと欲して作有り／伊達政宗　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v717",
+      "title": "桶狭間を過ぐ",
+      "poet": "太田錦城",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=iogTGJmZJqQ",
+      "youtubeId": "iogTGJmZJqQ",
+      "youtubeTitle": "42【木村岳風】桶狭間を過ぐ／大田錦城　コロムビア",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（コロムビア）",
+      "verified": true
+    },
+    {
+      "id": "v718",
+      "title": "初めて建寧に到り詩を賦す（雪中松柏）",
+      "poet": "謝畳山",
+      "performer": "山田積善",
+      "performerId": "p104",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=gpdUjBQcZpU",
+      "youtubeId": "gpdUjBQcZpU",
+      "youtubeTitle": "【山田積善】初めて建寧に到り詩を賦す（雪中松柏）／謝 畳山　ビクター",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ビクター）",
+      "verified": true
+    },
+    {
+      "id": "v719",
+      "title": "将に東遊せんとして壁に題す",
+      "poet": "釈月性",
+      "performer": "山田積善",
+      "performerId": "p104",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=uSbcqmw-fM4",
+      "youtubeId": "uSbcqmw-fM4",
+      "youtubeTitle": "【山田積善】壁に題す（将に東遊せんとして壁に題す）／釈 月性　ビクター",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ビクター）",
+      "verified": true
+    },
+    {
+      "id": "v720",
+      "title": "偶成",
+      "poet": "朱熹",
+      "performer": "山田積善",
+      "performerId": "p104",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=7TXq3zqqvbY",
+      "youtubeId": "7TXq3zqqvbY",
+      "youtubeTitle": "【山田積善】偶成／朱 熹　ビクター",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ビクター）",
+      "verified": true
+    },
+    {
+      "id": "v721",
+      "title": "黒田節",
+      "poet": "",
+      "performer": "眞子西洲",
+      "performerId": "p235",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=kZLtq49kwMc",
+      "youtubeId": "kZLtq49kwMc",
+      "youtubeTitle": "【眞子西洲】黒田節／（頼 山陽）　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v722",
+      "title": "和歌 かへらじと",
+      "poet": "楠木正行",
+      "performer": "眞子西洲",
+      "performerId": "p235",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=P-p1P3bDTt8",
+      "youtubeId": "P-p1P3bDTt8",
+      "youtubeTitle": "【眞子西洲】辞世「かへらじと」／楠木正行　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v723",
+      "title": "吉野懐古",
+      "poet": "梁川星巌・藤井竹外",
+      "performer": "眞子西洲",
+      "performerId": "p235",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=sg6I6Yt1-yg",
+      "youtubeId": "sg6I6Yt1-yg",
+      "youtubeTitle": "【眞子西洲】吉野懐古／梁川星巌・藤井竹外　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v724",
+      "title": "左遷せられて藍関に至り姪孫湘に示す",
+      "poet": "韓愈",
+      "performer": "眞子西洲",
+      "performerId": "p235",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=20qU4DJ-Kws",
+      "youtubeId": "20qU4DJ-Kws",
+      "youtubeTitle": "【眞子西洲】左遷せられて藍関に至り姪孫湘に示す／韓 愈　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v725",
+      "title": "書懐",
+      "poet": "作者不詳（伝 西郷南洲）",
+      "performer": "眞子西洲",
+      "performerId": "p235",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=CNNLpdGYrkU",
+      "youtubeId": "CNNLpdGYrkU",
+      "youtubeTitle": "【眞子西洲】書懐／西郷南洲（作者不詳）　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v726",
+      "title": "詩吟物語 飯盛山の朝露",
+      "poet": "",
+      "performer": "藤井銀城",
+      "performerId": "p236",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=myH3GaErxdk",
+      "youtubeId": "myH3GaErxdk",
+      "youtubeTitle": "【藤井銀城】詩吟物語「飯盛山の朝露」／藤井銀城　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v727",
+      "title": "爾霊山",
+      "poet": "乃木希典",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=bU6JuI3FCYc",
+      "youtubeId": "bU6JuI3FCYc",
+      "youtubeTitle": "35【木村岳風】爾霊山／乃木希典　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v728",
+      "title": "書懐",
+      "poet": "作者不詳（伝 西郷南洲）",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=5AhxW9u8m9I",
+      "youtubeId": "5AhxW9u8m9I",
+      "youtubeTitle": "34【木村岳風】書懐／西郷南洲（作者不詳）　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v729",
+      "title": "元二の安西に使するを送る",
+      "poet": "王維",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=pDSaaJvIgsg",
+      "youtubeId": "pDSaaJvIgsg",
+      "youtubeTitle": "35【木村岳風】送別（元二の安西に使いするを送る）／王 維　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v730",
+      "title": "桜花の詞",
+      "poet": "作者不詳",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=P22gDRdoE7U",
+      "youtubeId": "P22gDRdoE7U",
+      "youtubeTitle": "37【木村岳風】桜花の詞／逸名　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v731",
+      "title": "将に東遊せんとして壁に題す",
+      "poet": "釈月性",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DJ3aID9tpHk",
+      "youtubeId": "DJ3aID9tpHk",
+      "youtubeTitle": "37【木村岳風】壁に題す（将に東遊せんとして壁に題す）／釈 月性　テイチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（テイチク）",
+      "verified": true
+    },
+    {
+      "id": "v732",
+      "title": "冑山の歌",
+      "poet": "頼山陽",
+      "performer": "山田積善",
+      "performerId": "p104",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=N9yJ3GoPl3A",
+      "youtubeId": "N9yJ3GoPl3A",
+      "youtubeTitle": "【山田積善】冑山の歌／頼 山陽　キング",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（キング）",
+      "verified": true
+    },
+    {
+      "id": "v733",
+      "title": "出郷の作",
+      "poet": "佐野竹之助",
+      "performer": "山田積善",
+      "performerId": "p104",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=_2fhUJxmm24",
+      "youtubeId": "_2fhUJxmm24",
+      "youtubeTitle": "【山田積善】出郷作／佐野竹之介　キング",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（キング）",
+      "verified": true
+    },
+    {
+      "id": "v734",
+      "title": "両英雄",
+      "poet": "徳富蘇峰",
+      "performer": "山田積善",
+      "performerId": "p104",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=dc7pkfj3pnU",
+      "youtubeId": "dc7pkfj3pnU",
+      "youtubeTitle": "【山田積善】両英雄／徳富蘇峰　キング",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（キング）",
+      "verified": true
+    },
+    {
+      "id": "v735",
+      "title": "大石良雄（手植えの桜に題す）",
+      "poet": "鷲津毅堂",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fveWHP8crrY",
+      "youtubeId": "fveWHP8crrY",
+      "youtubeTitle": "36【木村岳風】大石良雄（手植えの桜に題す）／鷲津毅堂　ニット―",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニットー）",
+      "verified": true
+    },
+    {
+      "id": "v736",
+      "title": "岩崎谷の洞に題す",
+      "poet": "杉孫七郎",
+      "performer": "藤井銀城",
+      "performerId": "p236",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=bfYRXEBnNS0",
+      "youtubeId": "bfYRXEBnNS0",
+      "youtubeTitle": "【藤井銀城】岩崎谷の洞に題す／西郷隆盛（杉 聴雨）　リーガル",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（リーガル）",
+      "verified": true
+    },
+    {
+      "id": "v737",
+      "title": "凱旋",
+      "poet": "乃木希典",
+      "performer": "藤井銀城",
+      "performerId": "p236",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1GAdldC8OGw",
+      "youtubeId": "1GAdldC8OGw",
+      "youtubeTitle": "【藤井銀城】凱旋／乃木希典　リーガル",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（リーガル）",
+      "verified": true
+    },
+    {
+      "id": "v738",
+      "title": "磯浜望洋楼に登る",
+      "poet": "三島中洲",
+      "performer": "藤井銀城",
+      "performerId": "p236",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=uR9ozu9MROY",
+      "youtubeId": "uR9ozu9MROY",
+      "youtubeTitle": "【藤井銀城】磯浜望洋楼に登る／三島中洲　リーガル",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（リーガル）",
+      "verified": true
+    },
+    {
+      "id": "v739",
+      "title": "九月十日",
+      "poet": "菅原道真",
+      "performer": "藤井銀城",
+      "performerId": "p236",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=0NNu-WpU9Sk",
+      "youtubeId": "0NNu-WpU9Sk",
+      "youtubeTitle": "【藤井銀城】九月十日／菅原道真　リーガル",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（リーガル）",
+      "verified": true
+    },
+    {
+      "id": "v740",
+      "title": "欧亜両断を誓う",
+      "poet": "福島安正",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=QVjEW8fwttQ",
+      "youtubeId": "QVjEW8fwttQ",
+      "youtubeTitle": "39【木村岳風】欧亜両断を誓う／福島安正　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v741",
+      "title": "笠置之夢",
+      "poet": "",
+      "performer": "山元錦城",
+      "performerId": "p111",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=zMt039Ee1XE",
+      "youtubeId": "zMt039Ee1XE",
+      "youtubeTitle": "【山元錦城】笠置之夢／大楠公　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v742",
+      "title": "本能寺",
+      "poet": "頼山陽",
+      "performer": "山元錦城",
+      "performerId": "p111",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=5XNHSfMpRbk",
+      "youtubeId": "5XNHSfMpRbk",
+      "youtubeTitle": "【山元錦城】本能寺／賴 山陽　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v743",
+      "title": "海南行",
+      "poet": "細川頼之",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=WWVZdeWRp9Q",
+      "youtubeId": "WWVZdeWRp9Q",
+      "youtubeTitle": "36【木村岳風】海南行／細川頼之　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v744",
+      "title": "城山",
+      "poet": "西道仙",
+      "performer": "山元錦城",
+      "performerId": "p111",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8lQA3-a64-c",
+      "youtubeId": "8lQA3-a64-c",
+      "youtubeTitle": "【山元錦城】城山／西 道仙　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v745",
+      "title": "筑前城下の作",
+      "poet": "広瀬淡窓",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=83gKBZY36QA",
+      "youtubeId": "83gKBZY36QA",
+      "youtubeTitle": "39【木村岳風】筑前城下の作／広瀬淡窓　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v746",
+      "title": "乃木将軍を挽す",
+      "poet": "杉浦重剛",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=7pe7cNnMx3I",
+      "youtubeId": "7pe7cNnMx3I",
+      "youtubeTitle": "33【木村岳風】乃木将軍（乃木将軍を挽す）／杉浦重剛　ニット―",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニットー）",
+      "verified": true
+    },
+    {
+      "id": "v747",
+      "title": "芳野",
+      "poet": "藤井竹外",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z-rKCxWEMh8",
+      "youtubeId": "Z-rKCxWEMh8",
+      "youtubeTitle": "33【木村岳風】芳野／藤井竹外　ニット―",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニットー）",
+      "verified": true
+    },
+    {
+      "id": "v748",
+      "title": "泉岳寺",
+      "poet": "阪井虎山",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xi0aTZP6aZs",
+      "youtubeId": "Xi0aTZP6aZs",
+      "youtubeTitle": "36【木村岳風】泉岳寺（泉岳寺の作）／阪井虎山　ニット―",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニットー）",
+      "verified": true
+    },
+    {
+      "id": "v749",
+      "title": "四十七士",
+      "poet": "大塩平八郎",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=CWh29HuacCA",
+      "youtubeId": "CWh29HuacCA",
+      "youtubeTitle": "36【木村岳風】四十七士／大塩平八郎　ニット―",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニットー）",
+      "verified": true
+    },
+    {
+      "id": "v750",
+      "title": "易水の送別",
+      "poet": "駱賓王",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=uer0iZWkcZw",
+      "youtubeId": "uer0iZWkcZw",
+      "youtubeTitle": "34【木村岳風】易水の送別／駱 賓王　ニット―",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニットー）",
+      "verified": true
+    },
+    {
+      "id": "v751",
+      "title": "左遷せられて藍関に至り姪孫湘に示す",
+      "poet": "韓愈",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=bNFuCStC7sU",
+      "youtubeId": "bNFuCStC7sU",
+      "youtubeTitle": "34【木村岳風】藍関の詩（左遷せられて藍関に至り姪孫湘に示す）　韓　愈／　ニット―",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニットー）",
+      "verified": true
+    },
+    {
+      "id": "v752",
+      "title": "国体篇",
+      "poet": "岩崎行親",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jo_4m4LS93o",
+      "youtubeId": "jo_4m4LS93o",
+      "youtubeTitle": "38【木村岳風】国体篇／岩崎行親　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v753",
+      "title": "啾々吟",
+      "poet": "王守仁（王陽明）",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Mje1HgQ3--I",
+      "youtubeId": "Mje1HgQ3--I",
+      "youtubeTitle": "36【木村岳風】啾々吟／王 陽明　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v754",
+      "title": "小楠公",
+      "poet": "元田東野（元田永孚）",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SU9ykF8u6QM",
+      "youtubeId": "SU9ykF8u6QM",
+      "youtubeTitle": "38【木村岳風】小楠公／元田永孚　タイヘイ",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（タイヘイ）",
+      "verified": true
+    },
+    {
+      "id": "v755",
+      "title": "国体の尊厳",
+      "poet": "藤田東湖",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=7BWCLjIm1ZI",
+      "youtubeId": "7BWCLjIm1ZI",
+      "youtubeTitle": "45【木村岳風】国体の尊厳／藤田東湖　ニッチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニッチク）",
+      "verified": true
+    },
+    {
+      "id": "v756",
+      "title": "山本元帥戦死の報に接し慨然として作有り",
+      "poet": "本宮三香",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=sO8y7wGu-dU",
+      "youtubeId": "sO8y7wGu-dU",
+      "youtubeTitle": "44【木村岳風】山本元帥戦死の報に接し慨然として作有り／本宮三香　ニッチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニッチク）",
+      "verified": true
+    },
+    {
+      "id": "v757",
+      "title": "和歌 今宵もや・ひとゝせを",
+      "poet": "山本五十六",
+      "performer": "木村岳風",
+      "performerId": "p103",
+      "categories": [
+        "歴史的音源"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=E815jf743bE",
+      "youtubeId": "E815jf743bE",
+      "youtubeTitle": "44【木村岳風】和歌朗詠　今宵もや・ひとゝせを／山本五十六　ニッチク",
+      "mediaType": "video",
+      "note": "詩吟奨励会のチャンネル。昔のレコード音源（ニッチク）",
+      "verified": true
+    },
+    {
+      "id": "v758",
+      "title": "琵琶行",
+      "poet": "白居易（白楽天）",
+      "performer": "岩淵神風",
+      "performerId": "p110",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=UBGaLtSi4ME",
+      "youtubeId": "UBGaLtSi4ME",
+      "youtubeTitle": "白楽天「琵琶行」より一部抜粋 / 吟  詩吟神風流二代目総元  岩淵神風",
+      "mediaType": "video",
+      "note": "詩吟神風流総本部【公式】の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v759",
+      "title": "春日山懐古",
+      "poet": "大槻磐渓",
+      "performer": "岩淵神風",
+      "performerId": "p110",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=HpStH1Rf1qE",
+      "youtubeId": "HpStH1Rf1qE",
+      "youtubeTitle": "「春日山懐古」大槻磐渓 / 吟 詩吟神風流 二代目総元 岩淵神風",
+      "mediaType": "video",
+      "note": "詩吟神風流総本部【公式】の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v760",
+      "title": "富士山図",
+      "poet": "広瀬青邨",
+      "performer": "岩淵神風",
+      "performerId": "p110",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=WmFNyp-zuLo",
+      "youtubeId": "WmFNyp-zuLo",
+      "youtubeTitle": "「富士山図」広瀬青邨 / 吟 詩吟神風流二代目総元 岩淵神風",
+      "mediaType": "video",
+      "note": "詩吟神風流総本部【公式】の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v761",
+      "title": "桑乾を渡る",
+      "poet": "賈島",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1W-e_c-DG-E",
+      "youtubeId": "1W-e_c-DG-E",
+      "youtubeTitle": "桑乾を度る　【賈島】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v762",
+      "title": "春望",
+      "poet": "杜甫",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ipn322o0JDE",
+      "youtubeId": "Ipn322o0JDE",
+      "youtubeTitle": "春望 【杜甫】 望月唖江　訳  (吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v763",
+      "title": "夏の夜",
+      "poet": "島崎藤村",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Gmfxwbpuqes",
+      "youtubeId": "Gmfxwbpuqes",
+      "youtubeTitle": "夏の夜　【島崎藤村】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v764",
+      "title": "名槍日本号",
+      "poet": "松口月城",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=b_jVa7TPQx8",
+      "youtubeId": "b_jVa7TPQx8",
+      "youtubeTitle": "名槍日本号【松口月城】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v765",
+      "title": "偶成",
+      "poet": "木戸孝允",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=90xFGG9mWuo",
+      "youtubeId": "90xFGG9mWuo",
+      "youtubeTitle": "偶　成【木戸孝允】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v766",
+      "title": "秋日偶成",
+      "poet": "程顥",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=D6Pe7hA0K1M",
+      "youtubeId": "D6Pe7hA0K1M",
+      "youtubeTitle": "秋日偶成【程　明道】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v767",
+      "title": "山中の月",
+      "poet": "真山民",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SHbWUG3pXJY",
+      "youtubeId": "SHbWUG3pXJY",
+      "youtubeTitle": "山中の月【真山民】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v768",
+      "title": "獄中感有り",
+      "poet": "西郷隆盛（南洲）",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wTrpv7fPHJs",
+      "youtubeId": "wTrpv7fPHJs",
+      "youtubeTitle": "獄中感有り【西郷南洲】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v769",
+      "title": "大楠公",
+      "poet": "河野天籟",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Bz9HnyU1ZvY",
+      "youtubeId": "Bz9HnyU1ZvY",
+      "youtubeTitle": "大楠公【河野天籟】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v770",
+      "title": "前兵児の謡",
+      "poet": "頼山陽",
+      "performer": "小林心風",
+      "performerId": "p237",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=QrnX0hYPQkk",
+      "youtubeId": "QrnX0hYPQkk",
+      "youtubeTitle": "前兵児の謡【頼山陽】(吟)　吟道館流二代館長　小林心風",
+      "mediaType": "video",
+      "note": "松村進風のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v771",
+      "title": "獄中の作",
+      "poet": "武市半平太",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DOB3UzmQbHw",
+      "youtubeId": "DOB3UzmQbHw",
+      "youtubeTitle": "詩吟　吟詠　獄中作　武市半平太　奉観流　矢橋奉城　AIナレーション付",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v772",
+      "title": "海南行",
+      "poet": "細川頼之",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=cEHIjPfxo1o",
+      "youtubeId": "cEHIjPfxo1o",
+      "youtubeTitle": "詩吟　吟詠　海南行　　細川頼之　奉観流　矢橋奉城　AIナレーション付",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v773",
+      "title": "稲叢懐古",
+      "poet": "太宰春台",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eOFZ2r88tLs",
+      "youtubeId": "eOFZ2r88tLs",
+      "youtubeTitle": "詩吟　吟詠　奉観流　矢橋奉城　稲叢懐古　太宰春台　AIナレーション付",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v774",
+      "title": "問梅閣",
+      "poet": "高啓",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8v0UdgjhIiY",
+      "youtubeId": "8v0UdgjhIiY",
+      "youtubeTitle": "問梅閣　矢橋奉城　AIナレーション入り 吟詠　詩吟　奉観流",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v775",
+      "title": "中秋の月",
+      "poet": "蘇軾",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z6IsqUlPZ5Q",
+      "youtubeId": "Z6IsqUlPZ5Q",
+      "youtubeTitle": "中秋の月　蘇軾　奉観流　矢橋奉城　詩吟　吟詠",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v776",
+      "title": "川中島（不識庵機山を撃つの図に題す）",
+      "poet": "頼山陽",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ylC0JWuct24",
+      "youtubeId": "ylC0JWuct24",
+      "youtubeTitle": "川中島　題不識庵撃機山図　詩吟　吟詠　奉観流　矢橋奉城",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v777",
+      "title": "涼州詞",
+      "poet": "王翰",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=NUY5Rr7FaaQ",
+      "youtubeId": "NUY5Rr7FaaQ",
+      "youtubeTitle": "涼州詞　王翰　吟詠　詩吟　奉観流　矢橋奉城",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v778",
+      "title": "初夢",
+      "poet": "本宮三香",
+      "performer": "矢橋奉城",
+      "performerId": "p190",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=vco2GyayW7E",
+      "youtubeId": "vco2GyayW7E",
+      "youtubeTitle": "初夢　本宮三香　吟詠　詩吟　奉観流　矢橋奉城",
+      "mediaType": "video",
+      "note": "矢橋奉源のチャンネル",
+      "verified": true
+    },
+    {
+      "id": "v779",
+      "title": "九段の桜",
+      "poet": "本宮三香",
+      "performer": "前山紫峰",
+      "performerId": "p238",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=RIfJfVYku-M",
+      "youtubeId": "RIfJfVYku-M",
+      "youtubeTitle": "【少壮吟士愛吟集】「九段の桜」（吟詠）前山紫峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v780",
+      "title": "桂林荘雑詠諸生に示す",
+      "poet": "広瀬淡窓",
+      "performer": "今村契鉅",
+      "performerId": "p239",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=chPPh1eAPH0",
+      "youtubeId": "chPPh1eAPH0",
+      "youtubeTitle": "【少壮吟士愛吟集】「桂林荘雑詠諸生に示す」（吟詠）今村契鉅",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v781",
+      "title": "壇の浦を過ぐ",
+      "poet": "村上仏山",
+      "performer": "和田瑞鵬",
+      "performerId": "p234",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DG89PMFU490",
+      "youtubeId": "DG89PMFU490",
+      "youtubeTitle": "【少壮吟士愛吟集】「壇の浦を過ぐ」（吟詠）和田瑞鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v782",
+      "title": "太田道灌蓑を借るの図に題す",
+      "poet": "",
+      "performer": "小林雅鵬",
+      "performerId": "p240",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jBZjQgu5OcE",
+      "youtubeId": "jBZjQgu5OcE",
+      "youtubeTitle": "【少壮吟士愛吟集】「太田道灌蓑を借るの図に題す」（吟詠）小林雅鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v783",
+      "title": "春夜洛城に笛を聞く",
+      "poet": "李白",
+      "performer": "伊藤契麗",
+      "performerId": "p241",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ojw4wwRLz2A",
+      "youtubeId": "Ojw4wwRLz2A",
+      "youtubeTitle": "【少壮吟士愛吟集】「春夜洛城に笛を聞く」（吟詠）伊藤契麗",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v784",
+      "title": "折楊柳",
+      "poet": "楊巨源",
+      "performer": "米本耿泉",
+      "performerId": "p242",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DfQ8nbPuqPk",
+      "youtubeId": "DfQ8nbPuqPk",
+      "youtubeTitle": "【少壮吟士愛吟集】「折楊柳」（吟詠）米本耿泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第３１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v785",
+      "title": "芙蓉楼にて辛漸を送る",
+      "poet": "王昌齢",
+      "performer": "植田飭菖",
+      "performerId": "p243",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jz5nu8DgY08",
+      "youtubeId": "jz5nu8DgY08",
+      "youtubeTitle": "【少壮吟士愛吟集】「芙蓉楼にて辛漸を送る」（吟詠）植田飭菖",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第３０回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v786",
+      "title": "山行同志に示す",
+      "poet": "草場佩川",
+      "performer": "青木光茜子",
+      "performerId": "p244",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Y50-N9Bdc1U",
+      "youtubeId": "Y50-N9Bdc1U",
+      "youtubeTitle": "【少壮吟士愛吟集】「山行同志に示す」（吟詠）青木光茜子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第３１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v787",
+      "title": "九月十日",
+      "poet": "菅原道真",
+      "performer": "菊野桜山",
+      "performerId": "p245",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=VRLZn0YiF_A",
+      "youtubeId": "VRLZn0YiF_A",
+      "youtubeTitle": "【少壮吟士愛吟集】「九月十日」（吟詠）菊野桜山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第３１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v788",
+      "title": "母を奉じて嵐山に遊ぶ",
+      "poet": "頼山陽",
+      "performer": "山中鈴鶯",
+      "performerId": "p246",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=x9nbjwfwTtA",
+      "youtubeId": "x9nbjwfwTtA",
+      "youtubeTitle": "【少壮吟士愛吟集】「母を奉じて嵐山に遊ぶ」（吟詠）山中鈴鶯",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第３１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v789",
+      "title": "夜受降城に上って笛を聞く",
+      "poet": "李益",
+      "performer": "中武玲星",
+      "performerId": "p247",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Qd1zHK1PMJA",
+      "youtubeId": "Qd1zHK1PMJA",
+      "youtubeTitle": "【少壮吟士愛吟集】「夜受降城に上って笛を聞く」（吟詠）中武玲星",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第３１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v790",
+      "title": "芳野懐古",
+      "poet": "",
+      "performer": "米山岳麗",
+      "performerId": "p248",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=v-wpenvSAQE",
+      "youtubeId": "v-wpenvSAQE",
+      "youtubeTitle": "【少壮吟士愛吟集】「芳野懐古」（吟詠）米山岳麗",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v791",
+      "title": "偶成",
+      "poet": "",
+      "performer": "久保草風",
+      "performerId": "p249",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2l-lK4SGfOg",
+      "youtubeId": "2l-lK4SGfOg",
+      "youtubeTitle": "【少壮吟士愛吟集】「偶成」（吟詠）久保草風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v792",
+      "title": "弘道館に梅花を賞す",
+      "poet": "徳川斉昭",
+      "performer": "米本耿泉",
+      "performerId": "p242",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ib24yLGxwFo",
+      "youtubeId": "Ib24yLGxwFo",
+      "youtubeTitle": "【少壮吟士愛吟集】「弘道館に梅花を賞す」（吟詠）米本耿泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v793",
+      "title": "雁を聞く",
+      "poet": "韋応物",
+      "performer": "中武玲星",
+      "performerId": "p247",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=acXc7qV8dG0",
+      "youtubeId": "acXc7qV8dG0",
+      "youtubeTitle": "【少壮吟士愛吟集】「雁を聞く」（吟詠）中武玲星",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v794",
+      "title": "涼州詞",
+      "poet": "",
+      "performer": "塚本光陽",
+      "performerId": "p250",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ymjBMOl36qQ",
+      "youtubeId": "ymjBMOl36qQ",
+      "youtubeTitle": "【少壮吟士愛吟集】「涼州詞」（吟詠）塚本光陽",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v795",
+      "title": "桂林荘雑詠諸生に示す",
+      "poet": "広瀬淡窓",
+      "performer": "山中鈴鶯",
+      "performerId": "p246",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=F_XTX3rGVJI",
+      "youtubeId": "F_XTX3rGVJI",
+      "youtubeTitle": "【少壮吟士愛吟集】「桂林荘雑詠諸生に示す」（吟詠）山中鈴鶯",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v796",
+      "title": "夜墨水を下る",
+      "poet": "服部南郭",
+      "performer": "菊野桜山",
+      "performerId": "p245",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-7h4Vz_gQmk",
+      "youtubeId": "-7h4Vz_gQmk",
+      "youtubeTitle": "【少壮吟士愛吟集】「夜墨水を下る」（吟詠）菊野桜山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v797",
+      "title": "早に白帝城を発す",
+      "poet": "李白",
+      "performer": "青木光茜子",
+      "performerId": "p244",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=OfuS48DtnqE",
+      "youtubeId": "OfuS48DtnqE",
+      "youtubeTitle": "【少壮吟士愛吟集】「早に白帝城を発す」（吟詠）青木光茜子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v798",
+      "title": "夜墨水を下る",
+      "poet": "服部南郭",
+      "performer": "陶山昇霊",
+      "performerId": "p251",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=17EI-ADcOPM",
+      "youtubeId": "17EI-ADcOPM",
+      "youtubeTitle": "【少壮吟士愛吟集】「夜墨水を下る」（吟詠）陶山昇霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v799",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "明神岳春",
+      "performerId": "p180",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6t2VhkyxVkU",
+      "youtubeId": "6t2VhkyxVkU",
+      "youtubeTitle": "【少壮吟士愛吟集】「絶句」（吟詠）明神春岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２８回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v800",
+      "title": "母を奉じて嵐山に遊ぶ",
+      "poet": "頼山陽",
+      "performer": "北瀬岳櫻",
+      "performerId": "p252",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=mXfAbV5fSJ8",
+      "youtubeId": "mXfAbV5fSJ8",
+      "youtubeTitle": "【少壮吟士愛吟集】「母を奉じて嵐山に遊ぶ」（吟詠）北瀬岳櫻",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v801",
+      "title": "雪梅",
+      "poet": "方岳",
+      "performer": "塩澤宗鳳",
+      "performerId": "p253",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1cshxAOMQZQ",
+      "youtubeId": "1cshxAOMQZQ",
+      "youtubeTitle": "【少壮吟士愛吟集】「雪梅」（吟詠）塩澤宗鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v802",
+      "title": "春日偶成",
+      "poet": "夏目漱石",
+      "performer": "大澤雅翠",
+      "performerId": "p254",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JhnB6NwN_MQ",
+      "youtubeId": "JhnB6NwN_MQ",
+      "youtubeTitle": "【少壮吟士愛吟集】「春日偶成」（吟詠）大澤雅翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v803",
+      "title": "松竹梅",
+      "poet": "",
+      "performer": "後藤娟桜",
+      "performerId": "p255",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=kIlKtiGeClQ",
+      "youtubeId": "kIlKtiGeClQ",
+      "youtubeTitle": "【少壮吟士愛吟集】「松竹梅」（吟詠）後藤娟桜",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v804",
+      "title": "九月十三夜陣中の作",
+      "poet": "上杉謙信",
+      "performer": "今村契鉅",
+      "performerId": "p239",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=rySSPQpwkvM",
+      "youtubeId": "rySSPQpwkvM",
+      "youtubeTitle": "【少壮吟士愛吟集】「九月十三夜陣中の作」（吟詠）今村契鉅",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v805",
+      "title": "江雪",
+      "poet": "柳宗元",
+      "performer": "成田鳩旺",
+      "performerId": "p256",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=IozLGQwK6vY",
+      "youtubeId": "IozLGQwK6vY",
+      "youtubeTitle": "【少壮吟士愛吟集】「江雪」（吟詠）成田鳩旺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v806",
+      "title": "花を惜しむ",
+      "poet": "福沢諭吉",
+      "performer": "小林雅鵬",
+      "performerId": "p240",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ohz48mWc8sw",
+      "youtubeId": "ohz48mWc8sw",
+      "youtubeTitle": "【少壮吟士愛吟集】「花を惜しむ」（吟詠）小林雅鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v807",
+      "title": "舟中子規を聞く",
+      "poet": "城野静軒",
+      "performer": "米山岳麗",
+      "performerId": "p248",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=oc61F3o2XOE",
+      "youtubeId": "oc61F3o2XOE",
+      "youtubeTitle": "【少壮吟士愛吟集】「舟中子規を聞く」（吟詠）米山岳麗",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v808",
+      "title": "半夜",
+      "poet": "良寛",
+      "performer": "梶原麗修",
+      "performerId": "p257",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=R2FwOm18MbU",
+      "youtubeId": "R2FwOm18MbU",
+      "youtubeTitle": "【少壮吟士愛吟集】「半夜」（吟詠）梶原麗修",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２６回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v809",
+      "title": "後夜仏法僧鳥を聞く",
+      "poet": "空海",
+      "performer": "河田﨟泉",
+      "performerId": "p258",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=h-c3qbPQVYg",
+      "youtubeId": "h-c3qbPQVYg",
+      "youtubeTitle": "【少壮吟士愛吟集】「後夜仏法僧鳥を聞く」（吟詠）河田﨟泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v810",
+      "title": "舟八島を過ぐ",
+      "poet": "",
+      "performer": "大熊岳秀",
+      "performerId": "p259",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L2YNMGBJPA",
+      "youtubeId": "_L2YNMGBJPA",
+      "youtubeTitle": "【少壮吟士愛吟集】「舟八島を過ぐ」（吟詠）大熊岳秀",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v811",
+      "title": "問梅閣",
+      "poet": "高啓",
+      "performer": "明神岳春",
+      "performerId": "p180",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=nCHWydYbFr8",
+      "youtubeId": "nCHWydYbFr8",
+      "youtubeTitle": "【少壮吟士愛吟集】「問梅閣」（吟詠）明神春岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v812",
+      "title": "汪倫に贈る",
+      "poet": "李白",
+      "performer": "久保草風",
+      "performerId": "p249",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1Udc_m0Khuk",
+      "youtubeId": "1Udc_m0Khuk",
+      "youtubeTitle": "【少壮吟士愛吟集】「汪倫に贈る」（吟詠）久保草風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v813",
+      "title": "金剛山",
+      "poet": "",
+      "performer": "米本耿泉",
+      "performerId": "p242",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=h9eruJ-w6Zg",
+      "youtubeId": "h9eruJ-w6Zg",
+      "youtubeTitle": "【少壮吟士愛吟集】「金剛山」（吟詠）米本耿泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v814",
+      "title": "廬山の瀑布を望む",
+      "poet": "李白",
+      "performer": "中武岳玲",
+      "performerId": "p260",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=rAAxAIPUDeI",
+      "youtubeId": "rAAxAIPUDeI",
+      "youtubeTitle": "【少壮吟士愛吟集】「廬山の瀑布を望む」（吟詠）中武岳玲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v815",
+      "title": "江南の春",
+      "poet": "杜牧",
+      "performer": "塚本光陽",
+      "performerId": "p250",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ly3IUw_dEOQ",
+      "youtubeId": "Ly3IUw_dEOQ",
+      "youtubeTitle": "【少壮吟士愛吟集】「江南の春」（吟詠）塚本光陽",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v816",
+      "title": "山間の秋夜",
+      "poet": "真山民",
+      "performer": "山中鈴鶯",
+      "performerId": "p246",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=gMvELcjrhlM",
+      "youtubeId": "gMvELcjrhlM",
+      "youtubeTitle": "【少壮吟士愛吟集】「山間の秋夜」（吟詠）山中鈴鶯",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v817",
+      "title": "短歌 ああ広島",
+      "poet": "",
+      "performer": "藤河賀久清",
+      "performerId": "p261",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=9bLuEvXGjBU",
+      "youtubeId": "9bLuEvXGjBU",
+      "youtubeTitle": "【少壮吟士愛吟集】「短歌 ああ広島」（吟詠）藤河賀久清",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v818",
+      "title": "桂林荘雑詠諸生に示す",
+      "poet": "広瀬淡窓",
+      "performer": "陶山昇霊",
+      "performerId": "p251",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=AEys0o8jqPk",
+      "youtubeId": "AEys0o8jqPk",
+      "youtubeTitle": "【少壮吟士愛吟集】「桂林荘雑詠諸生に示す」（吟詠）陶山昇霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v819",
+      "title": "秋思",
+      "poet": "",
+      "performer": "木村幻泉",
+      "performerId": "p262",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=vuE9TwzArIg",
+      "youtubeId": "vuE9TwzArIg",
+      "youtubeTitle": "【少壮吟士愛吟集】「秋思」（吟詠）木村幻泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v820",
+      "title": "事に感ず",
+      "poet": "于濆",
+      "performer": "有森芳由",
+      "performerId": "p263",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=aMdngLiZwaM",
+      "youtubeId": "aMdngLiZwaM",
+      "youtubeTitle": "【少壮吟士愛吟集】「事に感ず」（吟詠）有森芳由",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２５回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v821",
+      "title": "胡隠君を尋ぬ",
+      "poet": "高啓",
+      "performer": "金戸静華",
+      "performerId": "p264",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ABr9CSU91Ss",
+      "youtubeId": "ABr9CSU91Ss",
+      "youtubeTitle": "【少壮吟士愛吟集】「胡隠君を尋ぬ」（吟詠）金戸静華",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v822",
+      "title": "山中諸生に示す",
+      "poet": "王守仁（王陽明）",
+      "performer": "大木詠岳",
+      "performerId": "p265",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=u_ME9rKSiAM",
+      "youtubeId": "u_ME9rKSiAM",
+      "youtubeTitle": "【少壮吟士愛吟集】「山中諸生に示す」（吟詠）大木詠岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v823",
+      "title": "焦心録後に題す",
+      "poet": "高杉晋作",
+      "performer": "辻本水晴",
+      "performerId": "p266",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=5mxw-oaKLgs",
+      "youtubeId": "5mxw-oaKLgs",
+      "youtubeTitle": "【少壮吟士愛吟集】「焦心録後に題す」（吟詠）辻本水晴",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v824",
+      "title": "山中幽人と対酌す",
+      "poet": "李白",
+      "performer": "陣川虎鳳龍",
+      "performerId": "p267",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BS4J_x14MGY",
+      "youtubeId": "BS4J_x14MGY",
+      "youtubeTitle": "【少壮吟士愛吟集】「山中幽人と対酌す」（吟詠）陣川虎鳳龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v825",
+      "title": "秋思",
+      "poet": "",
+      "performer": "長山国嶺",
+      "performerId": "p268",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=A20gtCdaoVg",
+      "youtubeId": "A20gtCdaoVg",
+      "youtubeTitle": "【少壮吟士愛吟集】「秋思」（吟詠）長山国嶺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v826",
+      "title": "江雪",
+      "poet": "柳宗元",
+      "performer": "佐々木一景",
+      "performerId": "p269",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Wi7QFLwMl_8",
+      "youtubeId": "Wi7QFLwMl_8",
+      "youtubeTitle": "【少壮吟士愛吟集】「江雪」（吟詠）佐々木一景",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v827",
+      "title": "楠公を詠ず",
+      "poet": "日柳燕石",
+      "performer": "中尾仁泉",
+      "performerId": "p270",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=FBBIw_LwRSg",
+      "youtubeId": "FBBIw_LwRSg",
+      "youtubeTitle": "【少壮吟士愛吟集】「楠公を詠ず」（吟詠）中尾仁泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v828",
+      "title": "除夜の作",
+      "poet": "",
+      "performer": "忽那琥龍",
+      "performerId": "p271",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=yONsinRXqXY",
+      "youtubeId": "yONsinRXqXY",
+      "youtubeTitle": "【少壮吟士愛吟集】「除夜の作」（吟詠）忽那琥龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v829",
+      "title": "海を望む",
+      "poet": "藤井竹外",
+      "performer": "北村嶂泉",
+      "performerId": "p272",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=s6WtCjZ5dEI",
+      "youtubeId": "s6WtCjZ5dEI",
+      "youtubeTitle": "【少壮吟士愛吟集】「海を望む」（吟詠）北村嶂泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v830",
+      "title": "余生",
+      "poet": "良寛",
+      "performer": "矢田星旺",
+      "performerId": "p273",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=kgWCA3-50iA",
+      "youtubeId": "kgWCA3-50iA",
+      "youtubeTitle": "【少壮吟士愛吟集】「余生」（吟詠）矢田星旺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２４回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v831",
+      "title": "郷に回って偶書す",
+      "poet": "賀知章",
+      "performer": "北瀬美岳",
+      "performerId": "p274",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dp1uhynVgsw",
+      "youtubeId": "Dp1uhynVgsw",
+      "youtubeTitle": "【少壮吟士愛吟集】「郷に回って偶書す」（吟詠）北瀬美岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v832",
+      "title": "烏江亭に題す",
+      "poet": "杜牧",
+      "performer": "前山紫峰",
+      "performerId": "p238",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8b0Zu3RXzeI",
+      "youtubeId": "8b0Zu3RXzeI",
+      "youtubeTitle": "【少壮吟士愛吟集】「烏江亭に題す」（吟詠）前山紫峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v833",
+      "title": "秋浦の歌",
+      "poet": "李白",
+      "performer": "塩澤宗鳳",
+      "performerId": "p253",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=4xnivQZnbEU",
+      "youtubeId": "4xnivQZnbEU",
+      "youtubeTitle": "【少壮吟士愛吟集】「秋浦の歌」（吟詠）塩澤宗鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v834",
+      "title": "鏡に照らして白髪を見る",
+      "poet": "張九齢",
+      "performer": "大澤雅翠",
+      "performerId": "p254",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=MU4i2sO_syA",
+      "youtubeId": "MU4i2sO_syA",
+      "youtubeTitle": "【少壮吟士愛吟集】「鏡に照らして白髪を見る」（吟詠）大澤雅翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v835",
+      "title": "舟由良港に到る",
+      "poet": "吉村寅太郎",
+      "performer": "後藤娟桜",
+      "performerId": "p255",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wo_Oh5eXuK8",
+      "youtubeId": "wo_Oh5eXuK8",
+      "youtubeTitle": "【少壮吟士愛吟集】「舟由良港に到る」（吟詠）後藤娟桜",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v836",
+      "title": "舟大垣を発し桑名に赴く",
+      "poet": "頼山陽",
+      "performer": "今村契鉅",
+      "performerId": "p239",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=04MYdLeaRJg",
+      "youtubeId": "04MYdLeaRJg",
+      "youtubeTitle": "【少壮吟士愛吟集】「舟大垣を発し桑名に赴く」（吟詠）今村契鉅",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v837",
+      "title": "親を夢む",
+      "poet": "細井平洲",
+      "performer": "成田鳩旺",
+      "performerId": "p256",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=yUQKLyx1otM",
+      "youtubeId": "yUQKLyx1otM",
+      "youtubeTitle": "【少壮吟士愛吟集】「親を夢む」（吟詠）成田鳩旺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v838",
+      "title": "母を奉じて嵐山に遊ぶ",
+      "poet": "頼山陽",
+      "performer": "小林雅鵬",
+      "performerId": "p240",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=CckIMcMGB4o",
+      "youtubeId": "CckIMcMGB4o",
+      "youtubeTitle": "【少壮吟士愛吟集】「母を奉じて嵐山に遊ぶ」（吟詠）小林雅鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２３回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v839",
+      "title": "新涼書を読む",
+      "poet": "菊池三渓",
+      "performer": "八代輝霊",
+      "performerId": "p275",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eReuMFJtu9I",
+      "youtubeId": "eReuMFJtu9I",
+      "youtubeTitle": "【少壮吟士愛吟集】「新涼書を読む」（吟詠）八代輝霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v840",
+      "title": "短歌 平らぎの",
+      "poet": "",
+      "performer": "藤河賀久清",
+      "performerId": "p261",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=gTlvg8eNvRk",
+      "youtubeId": "gTlvg8eNvRk",
+      "youtubeTitle": "【少壮吟士愛吟集】「短歌 平らぎの」（吟詠）藤河賀久清",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v841",
+      "title": "偶成",
+      "poet": "",
+      "performer": "陶山昇霊",
+      "performerId": "p251",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Y0xuwMA8O-I",
+      "youtubeId": "Y0xuwMA8O-I",
+      "youtubeTitle": "【少壮吟士愛吟集】「偶成」（吟詠）陶山昇霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v842",
+      "title": "甲斐の客中",
+      "poet": "荻生徂徠",
+      "performer": "大野壮洲",
+      "performerId": "p276",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ee2QdRToJzA",
+      "youtubeId": "Ee2QdRToJzA",
+      "youtubeTitle": "【少壮吟士愛吟集】「甲斐の客中」（吟詠）大野壮洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v843",
+      "title": "秋浦の歌",
+      "poet": "李白",
+      "performer": "有森芳由",
+      "performerId": "p263",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fi9QBlrjv4g",
+      "youtubeId": "fi9QBlrjv4g",
+      "youtubeTitle": "【少壮吟士愛吟集】「秋浦の歌」（吟詠）有森芳由",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v844",
+      "title": "親を夢む",
+      "poet": "細井平洲",
+      "performer": "河田﨟泉",
+      "performerId": "p258",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=iBsIu3IrZZ0",
+      "youtubeId": "iBsIu3IrZZ0",
+      "youtubeTitle": "【少壮吟士愛吟集】「親を夢む」（吟詠）河田﨟泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v845",
+      "title": "重ねて楓橋に宿す",
+      "poet": "張継",
+      "performer": "大熊岳秀",
+      "performerId": "p259",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=m_eHj5fyZpY",
+      "youtubeId": "m_eHj5fyZpY",
+      "youtubeTitle": "【少壮吟士愛吟集】「重ねて楓橋に宿す」（吟詠）大熊岳秀",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v846",
+      "title": "母を奉じて嵐山に遊ぶ",
+      "poet": "頼山陽",
+      "performer": "明神岳春",
+      "performerId": "p180",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Brnna2DvjmE",
+      "youtubeId": "Brnna2DvjmE",
+      "youtubeTitle": "【少壮吟士愛吟集】「母を奉じて嵐山に遊ぶ」（吟詠）明神春岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v847",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "久保草風",
+      "performerId": "p249",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=7TOH2O6SVpA",
+      "youtubeId": "7TOH2O6SVpA",
+      "youtubeTitle": "【少壮吟士愛吟集】「絶句」（吟詠）久保草風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v848",
+      "title": "涼州詞",
+      "poet": "",
+      "performer": "米本耿泉",
+      "performerId": "p242",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=qQ8odG4z1XM",
+      "youtubeId": "qQ8odG4z1XM",
+      "youtubeTitle": "【少壮吟士愛吟集】「涼州詞」（吟詠）米本耿泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v849",
+      "title": "偶成",
+      "poet": "",
+      "performer": "中武岳玲",
+      "performerId": "p260",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=QtN2G0DbB50",
+      "youtubeId": "QtN2G0DbB50",
+      "youtubeTitle": "【少壮吟士愛吟集】「偶成」（吟詠）中武岳玲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v850",
+      "title": "志を言う",
+      "poet": "藤田東湖",
+      "performer": "塚本白光",
+      "performerId": "p277",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wxfqwIiO8tg",
+      "youtubeId": "wxfqwIiO8tg",
+      "youtubeTitle": "【少壮吟士愛吟集】「志を言う」（吟詠）塚本白光",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２２回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v851",
+      "title": "名槍日本号",
+      "poet": "松口月城",
+      "performer": "横田岳瑆",
+      "performerId": "p278",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Dw7wfTBsoZ4",
+      "youtubeId": "Dw7wfTBsoZ4",
+      "youtubeTitle": "【少壮吟士愛吟集】「名槍日本号」（吟詠）横田岳瑆",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v852",
+      "title": "中庸",
+      "poet": "元田東野（元田永孚）",
+      "performer": "土方春城",
+      "performerId": "p279",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JzW5xeH4CS0",
+      "youtubeId": "JzW5xeH4CS0",
+      "youtubeTitle": "【少壮吟士愛吟集】「中庸」（吟詠）土方春城",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v853",
+      "title": "董大に別る",
+      "poet": "高適",
+      "performer": "渡辺桜虎",
+      "performerId": "p280",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=vbpYfjhgCl8",
+      "youtubeId": "vbpYfjhgCl8",
+      "youtubeTitle": "【少壮吟士愛吟集】「董大に別る」（吟詠）渡辺桜虎",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v854",
+      "title": "春暁",
+      "poet": "",
+      "performer": "斉藤獅愛",
+      "performerId": "p281",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1nl5aMDcH6Q",
+      "youtubeId": "1nl5aMDcH6Q",
+      "youtubeTitle": "【少壮吟士愛吟集】「春暁」（吟詠）斉藤獅愛",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v855",
+      "title": "峨眉山月の歌",
+      "poet": "李白",
+      "performer": "薦田南尚",
+      "performerId": "p282",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=OAchXGPuMks",
+      "youtubeId": "OAchXGPuMks",
+      "youtubeTitle": "【少壮吟士愛吟集】「峨眉山月の歌」（吟詠）薦田南尚",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v856",
+      "title": "太田道灌蓑を借るの図に題す",
+      "poet": "",
+      "performer": "奥村龍愛",
+      "performerId": "p283",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=v0lpWbHAIF4",
+      "youtubeId": "v0lpWbHAIF4",
+      "youtubeTitle": "【少壮吟士愛吟集】「太田道灌蓑を借るの図に題す」（吟詠）奥村龍愛",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v857",
+      "title": "春日偶成",
+      "poet": "夏目漱石",
+      "performer": "北瀬美岳",
+      "performerId": "p274",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=KhJJ_mzZ8DA",
+      "youtubeId": "KhJJ_mzZ8DA",
+      "youtubeTitle": "【少壮吟士愛吟集】「春日偶成」（吟詠）北瀬美岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v858",
+      "title": "舟中子規を聞く",
+      "poet": "城野静軒",
+      "performer": "渡辺翔峰",
+      "performerId": "p284",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DQ7LGI9RZmA",
+      "youtubeId": "DQ7LGI9RZmA",
+      "youtubeTitle": "【少壮吟士愛吟集】「舟中子規を聞く」（吟詠）渡辺翔峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v859",
+      "title": "彦山",
+      "poet": "",
+      "performer": "前山紫峰",
+      "performerId": "p238",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=WE4umNVS__k",
+      "youtubeId": "WE4umNVS__k",
+      "youtubeTitle": "【少壮吟士愛吟集】「彦山」（吟詠）前山紫峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v860",
+      "title": "春の花を尋ぬ",
+      "poet": "菅原文時",
+      "performer": "伊藤契麗",
+      "performerId": "p241",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6XbqjGi4Oek",
+      "youtubeId": "6XbqjGi4Oek",
+      "youtubeTitle": "【少壮吟士愛吟集】「春の花を尋ぬ」（吟詠）伊藤契麗",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第１７回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v861",
+      "title": "寒夜の即事",
+      "poet": "寂室元光",
+      "performer": "佐々木一景",
+      "performerId": "p269",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=UTxb5Q4cyWQ",
+      "youtubeId": "UTxb5Q4cyWQ",
+      "youtubeTitle": "【少壮吟士愛吟集】「寒夜の即事」（吟詠）佐々木一景",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v862",
+      "title": "胡隠君を尋ぬ",
+      "poet": "高啓",
+      "performer": "中尾仁泉",
+      "performerId": "p270",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=XqVJUR6DGus",
+      "youtubeId": "XqVJUR6DGus",
+      "youtubeTitle": "【少壮吟士愛吟集】「胡隠君を尋ぬ」（吟詠）中尾仁泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v863",
+      "title": "竹里館",
+      "poet": "王維",
+      "performer": "忽那琥龍",
+      "performerId": "p271",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=hS3YR4Nul30",
+      "youtubeId": "hS3YR4Nul30",
+      "youtubeTitle": "【少壮吟士愛吟集】「竹里館」（吟詠）忽那琥龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v864",
+      "title": "京師にて家書を得たり",
+      "poet": "袁凱",
+      "performer": "金戸静華",
+      "performerId": "p264",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=UNG4kBgW-BM",
+      "youtubeId": "UNG4kBgW-BM",
+      "youtubeTitle": "【少壮吟士愛吟集】「京師にて家書を得たり」（吟詠）金戸静華",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v865",
+      "title": "時に憩う",
+      "poet": "良寛",
+      "performer": "白波瀬緑斎",
+      "performerId": "p285",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=p1hUOYa8_U4",
+      "youtubeId": "p1hUOYa8_U4",
+      "youtubeTitle": "【少壮吟士愛吟集】「時に憩う」（吟詠）白波瀬緑斎",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v866",
+      "title": "桶狭間を過ぐ",
+      "poet": "太田錦城",
+      "performer": "矢田星旺",
+      "performerId": "p273",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jWSTyLkTUpY",
+      "youtubeId": "jWSTyLkTUpY",
+      "youtubeTitle": "【少壮吟士愛吟集】「桶狭間を過ぐ」（吟詠）矢田星旺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v867",
+      "title": "富嶽",
+      "poet": "乃木希典",
+      "performer": "田中摂洋",
+      "performerId": "p286",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=vNC1i21p_iY",
+      "youtubeId": "vNC1i21p_iY",
+      "youtubeTitle": "【少壮吟士愛吟集】「富嶽」（吟詠）田中摂洋",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v868",
+      "title": "新正口号",
+      "poet": "武田信玄",
+      "performer": "大木詠岳",
+      "performerId": "p265",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=cT1NtRjXEro",
+      "youtubeId": "cT1NtRjXEro",
+      "youtubeTitle": "【少壮吟士愛吟集】「新正口号」（吟詠）大木詠岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v869",
+      "title": "子規を聞く",
+      "poet": "",
+      "performer": "伏尾琵城",
+      "performerId": "p287",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=h-5t5uzTXTc",
+      "youtubeId": "h-5t5uzTXTc",
+      "youtubeTitle": "【少壮吟士愛吟集】「子規を聞く」（吟詠）伏尾琵城",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v870",
+      "title": "客舎の壁に題す",
+      "poet": "雲井龍雄",
+      "performer": "辻本水晴",
+      "performerId": "p266",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=cwN2Xf1BGdM",
+      "youtubeId": "cwN2Xf1BGdM",
+      "youtubeTitle": "【少壮吟士愛吟集】「客舎の壁に題す」（吟詠）辻本水晴",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v871",
+      "title": "酔うて祝融峰を下る",
+      "poet": "朱熹",
+      "performer": "陣川虎鳳龍",
+      "performerId": "p267",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=NGA8sIF1uYA",
+      "youtubeId": "NGA8sIF1uYA",
+      "youtubeTitle": "【少壮吟士愛吟集】「酔うて祝融峰を下る」（吟詠）陣川虎鳳龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v872",
+      "title": "独柳",
+      "poet": "杜牧",
+      "performer": "長山国嶺",
+      "performerId": "p268",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=qIPR4WUP1xc",
+      "youtubeId": "qIPR4WUP1xc",
+      "youtubeTitle": "【少壮吟士愛吟集】「独柳」（吟詠）長山国嶺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v873",
+      "title": "峨眉山月の歌",
+      "poet": "李白",
+      "performer": "若原峰洲",
+      "performerId": "p288",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2ig2Z8cbGk0",
+      "youtubeId": "2ig2Z8cbGk0",
+      "youtubeTitle": "【少壮吟士愛吟集】「峨眉山月の歌」（吟詠）若原峰洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v874",
+      "title": "静夜思",
+      "poet": "李白",
+      "performer": "安福緑玲",
+      "performerId": "p289",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=z3xuUHAeh9g",
+      "youtubeId": "z3xuUHAeh9g",
+      "youtubeTitle": "【少壮吟士愛吟集】「静夜思」（吟詠）安福緑玲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v875",
+      "title": "京都東山",
+      "poet": "徳富蘇峰",
+      "performer": "北村嶂泉",
+      "performerId": "p272",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-LuBw7gP500",
+      "youtubeId": "-LuBw7gP500",
+      "youtubeTitle": "【少壮吟士愛吟集】「京都東山」（吟詠）北村嶂泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第２１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v876",
+      "title": "うらをみせ",
+      "poet": "",
+      "performer": "小林北鵬",
+      "performerId": "p290",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=WkzolGp_Jrc",
+      "youtubeId": "WkzolGp_Jrc",
+      "youtubeTitle": "【少壮吟士】「うらをみせ」（吟）小林北鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v877",
+      "title": "和歌 古へに",
+      "poet": "",
+      "performer": "和田瑞鵬",
+      "performerId": "p234",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6ZslKwHU2XA",
+      "youtubeId": "6ZslKwHU2XA",
+      "youtubeTitle": "【少壮吟士】「古へに」（吟）和田瑞鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v878",
+      "title": "折楊柳",
+      "poet": "楊巨源",
+      "performer": "中山豈子",
+      "performerId": "p291",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=MM8ArDVbNWo",
+      "youtubeId": "MM8ArDVbNWo",
+      "youtubeTitle": "【全国大会】「折楊柳」（吟）中山豈子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第５０回全国吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v879",
+      "title": "静夜思",
+      "poet": "李白",
+      "performer": "富山正一",
+      "performerId": "p292",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=tUvxq8NhsU0",
+      "youtubeId": "tUvxq8NhsU0",
+      "youtubeTitle": "【全国大会】「静夜思」（吟）富山正一",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第５０回全国吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v880",
+      "title": "母を奉じて嵐山に遊ぶ",
+      "poet": "頼山陽",
+      "performer": "石渡千紘",
+      "performerId": "p293",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-wqqLGOPYC0",
+      "youtubeId": "-wqqLGOPYC0",
+      "youtubeTitle": "【全国大会】「母を奉じて嵐山に遊ぶ」（吟）石渡千紘",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第５０回全国吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v881",
+      "title": "和歌 土佐の海",
+      "poet": "",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=brLMVtUTeSA",
+      "youtubeId": "brLMVtUTeSA",
+      "youtubeTitle": "【名流大会】「和歌 土佐の海」（吟）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v882",
+      "title": "海に泛ぶ",
+      "poet": "",
+      "performer": "赤塚瑞鳳",
+      "performerId": "p295",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BsDAhlicjgA",
+      "youtubeId": "BsDAhlicjgA",
+      "youtubeTitle": "【名流大会】「海に泛ぶ」（吟）赤塚瑞鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２８年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v883",
+      "title": "和歌 かひこぞよ",
+      "poet": "",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=3w9BK3594EU",
+      "youtubeId": "3w9BK3594EU",
+      "youtubeTitle": "【名流大会】「和歌かひこぞよ」（吟）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２８年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v884",
+      "title": "和歌 いけたもる",
+      "poet": "",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=iqeg_oxZ_3U",
+      "youtubeId": "iqeg_oxZ_3U",
+      "youtubeTitle": "【名流大会】「和歌いけたもる」（吟詠）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v885",
+      "title": "夜墨水を下る",
+      "poet": "服部南郭",
+      "performer": "梅村娟華",
+      "performerId": "p296",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eRRj_vj-Tv8",
+      "youtubeId": "eRRj_vj-Tv8",
+      "youtubeTitle": "【名流大会】「夜墨水を下る」（吟詠）梅村娟華",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成３０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v886",
+      "title": "焦心録後に題す",
+      "poet": "高杉晋作",
+      "performer": "竹内瀟泉",
+      "performerId": "p297",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=l1c8B-Y13RY",
+      "youtubeId": "l1c8B-Y13RY",
+      "youtubeTitle": "【名流大会】「焦心録後に題す」（吟詠）竹内瀟泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成３０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v887",
+      "title": "涼州詞",
+      "poet": "",
+      "performer": "植田絆風",
+      "performerId": "p298",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eqJpgZEWD5g",
+      "youtubeId": "eqJpgZEWD5g",
+      "youtubeTitle": "【名流大会】「涼州詞」（吟詠）植田絆風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成３０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v888",
+      "title": "楠公を詠ず",
+      "poet": "日柳燕石",
+      "performer": "赤松翔景",
+      "performerId": "p299",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=mbvdeJ_omt4",
+      "youtubeId": "mbvdeJ_omt4",
+      "youtubeTitle": "【名流大会】「楠公を詠ず」（吟詠）赤松翔景",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成３０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v889",
+      "title": "山行",
+      "poet": "杜牧",
+      "performer": "髙橋心裳",
+      "performerId": "p300",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=L678sQaao0k",
+      "youtubeId": "L678sQaao0k",
+      "youtubeTitle": "【名流大会】「山行」（吟詠）髙橋心裳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成３０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v890",
+      "title": "阿蘇山",
+      "poet": "",
+      "performer": "牛島豊凛",
+      "performerId": "p301",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=dwWqdPE51do",
+      "youtubeId": "dwWqdPE51do",
+      "youtubeTitle": "【名流大会】「阿蘇山」（吟詠）牛島豊凛",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成３０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v891",
+      "title": "某楼に飲す",
+      "poet": "伊藤博文",
+      "performer": "桶谷美岳",
+      "performerId": "p302",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=nlL5oerHtB4",
+      "youtubeId": "nlL5oerHtB4",
+      "youtubeTitle": "【名流大会】「某楼に飲す」（吟詠）桶谷美岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成３０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v892",
+      "title": "寒夜の即事",
+      "poet": "寂室元光",
+      "performer": "春藤光馥子",
+      "performerId": "p303",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ry__FwDnIQY",
+      "youtubeId": "ry__FwDnIQY",
+      "youtubeTitle": "【名流大会】「寒夜の即時」（吟詠）春藤光馥子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v893",
+      "title": "夏夜涼を追う",
+      "poet": "楊萬里",
+      "performer": "藤原月詳城",
+      "performerId": "p304",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=_PSZDC87u7s",
+      "youtubeId": "_PSZDC87u7s",
+      "youtubeTitle": "【名流大会】「夏夜涼を追う」（吟詠）藤原月詳城",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v894",
+      "title": "酒を勧む",
+      "poet": "于武陵",
+      "performer": "栗田優岳",
+      "performerId": "p305",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=e5dwAqzDhIU",
+      "youtubeId": "e5dwAqzDhIU",
+      "youtubeTitle": "【名流大会】「酒を勧む」（吟詠）栗田優岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v895",
+      "title": "烏衣巷",
+      "poet": "劉禹錫",
+      "performer": "吉澤秀蝶",
+      "performerId": "p306",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-sHomx_y-94",
+      "youtubeId": "-sHomx_y-94",
+      "youtubeTitle": "【名流大会】「烏衣港」（吟詠）吉澤秀蝶",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v896",
+      "title": "寒梅",
+      "poet": "新島襄",
+      "performer": "青木光茜子",
+      "performerId": "p244",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=tpNjRVcs_fA",
+      "youtubeId": "tpNjRVcs_fA",
+      "youtubeTitle": "【名流大会】「寒梅」（吟詠）青木光茜子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v897",
+      "title": "楠公子に訣るるの図に題す",
+      "poet": "頼山陽",
+      "performer": "藤井芳穂",
+      "performerId": "p307",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-z2goVQyxd8",
+      "youtubeId": "-z2goVQyxd8",
+      "youtubeTitle": "【名流大会】「楠公子に訣るるの図に題す」（吟詠）藤井芳穂",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v898",
+      "title": "時に憩う",
+      "poet": "良寛",
+      "performer": "梅村娟華",
+      "performerId": "p296",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6-nSWZxBdAU",
+      "youtubeId": "6-nSWZxBdAU",
+      "youtubeTitle": "【名流大会】「時に憩う」（吟詠）梅村娟華",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v899",
+      "title": "奥羽道中",
+      "poet": "榎本武揚",
+      "performer": "竹内瀟泉",
+      "performerId": "p297",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Nt-goB9A9VI",
+      "youtubeId": "Nt-goB9A9VI",
+      "youtubeTitle": "【名流大会】「奥羽道中」（吟詠）竹内瀟泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v900",
+      "title": "烏衣巷",
+      "poet": "劉禹錫",
+      "performer": "廣瀬光詔子",
+      "performerId": "p308",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Mic_b6tiPv4",
+      "youtubeId": "Mic_b6tiPv4",
+      "youtubeTitle": "【名流大会】「烏衣港」（吟詠）廣瀬光紹子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v901",
+      "title": "川中島（不識庵機山を撃つの図に題す）",
+      "poet": "頼山陽",
+      "performer": "藤井芳穂",
+      "performerId": "p307",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JgfiVgjBtfw",
+      "youtubeId": "JgfiVgjBtfw",
+      "youtubeTitle": "【名流大会】「不識庵機山を撃つの図に題す」（吟詠）藤井芳穂",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v902",
+      "title": "春夜",
+      "poet": "",
+      "performer": "奥村美山",
+      "performerId": "p309",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fBOt-BSEM9Y",
+      "youtubeId": "fBOt-BSEM9Y",
+      "youtubeTitle": "【名流大会】「春夜」（吟詠）奥村美山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v903",
+      "title": "菊花",
+      "poet": "白居易（白楽天）",
+      "performer": "津田夏城",
+      "performerId": "p310",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ajA6U9unipo",
+      "youtubeId": "ajA6U9unipo",
+      "youtubeTitle": "【名流大会】「菊花」（吟詠）津田夏城",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v904",
+      "title": "春夜",
+      "poet": "",
+      "performer": "井川邑帥",
+      "performerId": "p311",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=pdU67jia6LI",
+      "youtubeId": "pdU67jia6LI",
+      "youtubeTitle": "【名流大会】「春夜」（吟詠）井川邑帥",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v905",
+      "title": "鹿児島客中の作",
+      "poet": "亀井南冥",
+      "performer": "廣瀬光詔子",
+      "performerId": "p308",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=xWHs9gN4TaI",
+      "youtubeId": "xWHs9gN4TaI",
+      "youtubeTitle": "【名流大会】「鹿児島客中の作」（吟詠）廣瀬光詔子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v906",
+      "title": "春簾雨窓",
+      "poet": "頼三樹三郎（頼鴨厓）",
+      "performer": "下河邊佳景",
+      "performerId": "p312",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=YxZTz56Bi1w",
+      "youtubeId": "YxZTz56Bi1w",
+      "youtubeTitle": "【名流大会】「春簾雨窓」（吟詠）下河邊佳景",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v907",
+      "title": "汪倫に贈る",
+      "poet": "李白",
+      "performer": "春藤光馥子",
+      "performerId": "p303",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=YuZptfUOm5A",
+      "youtubeId": "YuZptfUOm5A",
+      "youtubeTitle": "【名流大会】「汪倫に贈る」（吟詠）春藤光馥子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v908",
+      "title": "春暁",
+      "poet": "",
+      "performer": "箱田秀宗",
+      "performerId": "p313",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=tP4_Ww1Dyko",
+      "youtubeId": "tP4_Ww1Dyko",
+      "youtubeTitle": "【名流大会】「春暁」（吟詠）箱田秀宗",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v909",
+      "title": "春日山懐古",
+      "poet": "大槻磐渓",
+      "performer": "深田振霊",
+      "performerId": "p314",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Mpb-8sLxEJs",
+      "youtubeId": "Mpb-8sLxEJs",
+      "youtubeTitle": "詩吟「春日山懐古」（吟詠）深田振霊",
+      "mediaType": "video",
+      "note": "吟遊会 詩吟チャンネルの公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v910",
+      "title": "大志",
+      "poet": "",
+      "performer": "今村暉霊",
+      "performerId": "p315",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=sOf6fOhMMO4",
+      "youtubeId": "sOf6fOhMMO4",
+      "youtubeTitle": "詩吟「大志」字幕歌詞　吟声明瞭（吟）今村暉霊（書道）大分高校書道部（漢詩）深田光霊宗家",
+      "mediaType": "video",
+      "note": "吟遊会 詩吟チャンネルの公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v911",
+      "title": "壇の浦を過ぐ",
+      "poet": "村上仏山",
+      "performer": "横田岳瑆",
+      "performerId": "p278",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1Brlz-X29N8",
+      "youtubeId": "1Brlz-X29N8",
+      "youtubeTitle": "「壇の浦を過ぐ」（吟）横田岳瑆",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v912",
+      "title": "山中問答",
+      "poet": "李白",
+      "performer": "石井心超",
+      "performerId": "p316",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=YuDh-GDw-mc",
+      "youtubeId": "YuDh-GDw-mc",
+      "youtubeTitle": "「山中問答」（吟）石井心超",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v913",
+      "title": "和歌集 一握の砂",
+      "poet": "石川啄木",
+      "performer": "北川哲水",
+      "performerId": "p317",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=p7wGR0x6Wak",
+      "youtubeId": "p7wGR0x6Wak",
+      "youtubeTitle": "「和歌集 一握の砂」（吟）北川哲水",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v914",
+      "title": "春を探る",
+      "poet": "戴益",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=mx5C1OVVH_E",
+      "youtubeId": "mx5C1OVVH_E",
+      "youtubeTitle": "「春を探る」（吟）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v915",
+      "title": "山中幽人と対酌す",
+      "poet": "李白",
+      "performer": "黒川哲泉",
+      "performerId": "p318",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ij0Uu0f1_bI",
+      "youtubeId": "Ij0Uu0f1_bI",
+      "youtubeTitle": "「山中幽人と対酌す」（吟）黒川哲泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v916",
+      "title": "秋浦の歌",
+      "poet": "李白",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=TWlDfAo2RXY",
+      "youtubeId": "TWlDfAo2RXY",
+      "youtubeTitle": "「秋浦の歌」（吟）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v917",
+      "title": "立山を望む",
+      "poet": "国分青厓",
+      "performer": "中尾仁泉",
+      "performerId": "p270",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=3zWoWeiTQ7E",
+      "youtubeId": "3zWoWeiTQ7E",
+      "youtubeTitle": "「立山を望む」（吟）中尾仁泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v918",
+      "title": "富嶽",
+      "poet": "乃木希典",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=cOtaQbtoNaw",
+      "youtubeId": "cOtaQbtoNaw",
+      "youtubeTitle": "「富嶽」（吟）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v919",
+      "title": "中秋月を望む",
+      "poet": "王建",
+      "performer": "宮本ロサリー",
+      "performerId": "p320",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Y5eC8Bu-Nx8",
+      "youtubeId": "Y5eC8Bu-Nx8",
+      "youtubeTitle": "「中秋月を望む」（吟）宮本ロサリー",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v920",
+      "title": "古今和歌集巻第一春歌上",
+      "poet": "",
+      "performer": "花田紫旭",
+      "performerId": "p321",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wWKCPSHIX7U",
+      "youtubeId": "wWKCPSHIX7U",
+      "youtubeTitle": "「古今和歌集 巻第一 春歌上」（吟）花田紫旭",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v921",
+      "title": "楠公子に訣るるの図に題す",
+      "poet": "頼山陽",
+      "performer": "白神信子",
+      "performerId": "p322",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=tDjyJR4bMYw",
+      "youtubeId": "tDjyJR4bMYw",
+      "youtubeTitle": "「楠公子に訣るるの図に題す」（吟）白神信子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。令和元年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v922",
+      "title": "江上の船",
+      "poet": "嵯峨天皇",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jyW21WRmWzU",
+      "youtubeId": "jyW21WRmWzU",
+      "youtubeTitle": "「江上の船」（吟）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v923",
+      "title": "雨後登楼",
+      "poet": "釈絶海",
+      "performer": "明神岳春",
+      "performerId": "p180",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fV5y2YqW1zo",
+      "youtubeId": "fV5y2YqW1zo",
+      "youtubeTitle": "「雨後登楼」（吟）明神春岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v924",
+      "title": "菊花",
+      "poet": "白居易（白楽天）",
+      "performer": "竹川心彩",
+      "performerId": "p323",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=NtxKk3Kshd4",
+      "youtubeId": "NtxKk3Kshd4",
+      "youtubeTitle": "「菊花」（吟）竹川心彩",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。令和元年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v925",
+      "title": "花を惜しむ",
+      "poet": "福沢諭吉",
+      "performer": "福永瀧霊",
+      "performerId": "p324",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=T9ma4LJaEE0",
+      "youtubeId": "T9ma4LJaEE0",
+      "youtubeTitle": "「花を惜しむ」（吟）福永瀧霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v926",
+      "title": "海に泛ぶ",
+      "poet": "王守仁（王陽明）",
+      "performer": "山地好信",
+      "performerId": "p325",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=HQuj7S663Lo",
+      "youtubeId": "HQuj7S663Lo",
+      "youtubeTitle": "「海に泛ぶ」（吟）山地好信",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v927",
+      "title": "楠公子に訣るるの図に題す",
+      "poet": "頼山陽",
+      "performer": "藤井真美",
+      "performerId": "p326",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=TNApm51oihM",
+      "youtubeId": "TNApm51oihM",
+      "youtubeTitle": "「楠公子に訣るるの図に題す」（吟） 藤井真美",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。令和元年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v928",
+      "title": "事に感ず",
+      "poet": "于濆",
+      "performer": "久保草風",
+      "performerId": "p249",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=srIyhLjRTnE",
+      "youtubeId": "srIyhLjRTnE",
+      "youtubeTitle": "「事に感ず」（吟）久保草風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v929",
+      "title": "松島",
+      "poet": "岩渓裳川",
+      "performer": "肥後玉翠",
+      "performerId": "p327",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=gG0yjdJOzFk",
+      "youtubeId": "gG0yjdJOzFk",
+      "youtubeTitle": "海をうたう「松島」（吟）肥後玉翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v930",
+      "title": "応制天の橋立",
+      "poet": "釈希世",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JEmNsUi2sgg",
+      "youtubeId": "JEmNsUi2sgg",
+      "youtubeTitle": "海をうたう「応制天の橋立」（吟）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v931",
+      "title": "望湖楼酔書",
+      "poet": "蘇軾",
+      "performer": "髙橋恵子",
+      "performerId": "p328",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8wDhTUIeAu0",
+      "youtubeId": "8wDhTUIeAu0",
+      "youtubeTitle": "「望湖楼酔書」（吟）髙橋恵子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v932",
+      "title": "花を惜しむ",
+      "poet": "福沢諭吉",
+      "performer": "米山岳麗",
+      "performerId": "p248",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=XjP2n4QANOg",
+      "youtubeId": "XjP2n4QANOg",
+      "youtubeTitle": "「花を惜しむ」（吟）米山麗岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v933",
+      "title": "山中問答",
+      "poet": "李白",
+      "performer": "山田守",
+      "performerId": "p329",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eRTgwGPRSo8",
+      "youtubeId": "eRTgwGPRSo8",
+      "youtubeTitle": "「山中問答」（吟）山田 守",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v934",
+      "title": "名槍日本号",
+      "poet": "松口月城",
+      "performer": "黒川哲泉",
+      "performerId": "p318",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=AIhnRXVgS_M",
+      "youtubeId": "AIhnRXVgS_M",
+      "youtubeTitle": "特集 日本の城「名槍日本号」（吟）黒川哲泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v935",
+      "title": "熊本城",
+      "poet": "原雨城",
+      "performer": "橋本芳玉",
+      "performerId": "p330",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=4OOZjmqXLys",
+      "youtubeId": "4OOZjmqXLys",
+      "youtubeTitle": "特集 日本の城「熊本城」（吟）橋本芳玉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v936",
+      "title": "春暁",
+      "poet": "",
+      "performer": "中村利江子",
+      "performerId": "p331",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SXoT-amvPSA",
+      "youtubeId": "SXoT-amvPSA",
+      "youtubeTitle": "「春暁」（吟）中村利江子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v937",
+      "title": "蘇台覧古",
+      "poet": "李白",
+      "performer": "綿谷未由子",
+      "performerId": "p332",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-_G0dPQKUUo",
+      "youtubeId": "-_G0dPQKUUo",
+      "youtubeTitle": "「蘇台覧古」（吟）綿谷未由子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v938",
+      "title": "白虎隊",
+      "poet": "徳富蘇峰",
+      "performer": "中西錦陽",
+      "performerId": "p333",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=OeiDwo5Qvx4",
+      "youtubeId": "OeiDwo5Qvx4",
+      "youtubeTitle": "「白虎隊」（吟）中西錦陽",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v939",
+      "title": "和歌 くもりなき",
+      "poet": "伊達政宗",
+      "performer": "鈴木鶴玲",
+      "performerId": "p334",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6P4LS82ZrmY",
+      "youtubeId": "6P4LS82ZrmY",
+      "youtubeTitle": "「和歌 くもりなき」（吟）鈴木鶴玲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v940",
+      "title": "月",
+      "poet": "大野恵造",
+      "performer": "米谷吟鵬",
+      "performerId": "p335",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BAUE19b1I3c",
+      "youtubeId": "BAUE19b1I3c",
+      "youtubeTitle": "「月」（吟）米谷吟鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v941",
+      "title": "和歌 春の夜の",
+      "poet": "",
+      "performer": "高橋匠摂",
+      "performerId": "p336",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=osBsA_rD38M",
+      "youtubeId": "osBsA_rD38M",
+      "youtubeTitle": "義経物語 第十幕「春の夜の」（吟）高橋匠摂",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v942",
+      "title": "思ふ人あらば",
+      "poet": "",
+      "performer": "忽那琥龍",
+      "performerId": "p271",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=0xN4FUJ20EA",
+      "youtubeId": "0xN4FUJ20EA",
+      "youtubeTitle": "義経物語 第九幕「思ふ人あらば」（吟）忽那琥龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v943",
+      "title": "九月十日",
+      "poet": "菅原道真",
+      "performer": "藤田錦信",
+      "performerId": "p337",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8Z0WdXNfu7c",
+      "youtubeId": "8Z0WdXNfu7c",
+      "youtubeTitle": "「九月十日」（吟）藤田錦信",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v944",
+      "title": "出つる日の雪のうちに",
+      "poet": "藤原定家",
+      "performer": "肥後玉翠",
+      "performerId": "p327",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=rDZM-OjQ-e4",
+      "youtubeId": "rDZM-OjQ-e4",
+      "youtubeTitle": "義経物語 第八幕「出つる日の雪のうちに」（吟）肥後玉翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v945",
+      "title": "涼州詞",
+      "poet": "王之渙",
+      "performer": "平石真凰",
+      "performerId": "p338",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jX2fvFuCpno",
+      "youtubeId": "jX2fvFuCpno",
+      "youtubeTitle": "「涼州詞」（吟）平石真凰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v946",
+      "title": "鵯越え",
+      "poet": "",
+      "performer": "橋本芳玉",
+      "performerId": "p330",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DKPKCrz5NYk",
+      "youtubeId": "DKPKCrz5NYk",
+      "youtubeTitle": "義経物語 第五幕「鵯越え」（吟）橋本芳玉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v947",
+      "title": "鍾山即事",
+      "poet": "王安石",
+      "performer": "藤原摂楠",
+      "performerId": "p339",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=PUBSwYrpP2g",
+      "youtubeId": "PUBSwYrpP2g",
+      "youtubeTitle": "「鐘山即時」（吟）藤原摂楠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v948",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "伊藤契麗",
+      "performerId": "p241",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=nWKOQxOud2k",
+      "youtubeId": "nWKOQxOud2k",
+      "youtubeTitle": "「絶句」（吟）伊藤契麗",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v949",
+      "title": "松竹梅",
+      "poet": "松口月城",
+      "performer": "黒川哲泉",
+      "performerId": "p318",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=drMT2b4fNNU",
+      "youtubeId": "drMT2b4fNNU",
+      "youtubeTitle": "「松竹梅」（吟）黒川哲泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v950",
+      "title": "新春を祝う",
+      "poet": "木村岳風",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jhBmPy5mH5Q",
+      "youtubeId": "jhBmPy5mH5Q",
+      "youtubeTitle": "「新春を祝う」（吟）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v951",
+      "title": "菊花",
+      "poet": "白居易（白楽天）",
+      "performer": "前山紫峰",
+      "performerId": "p238",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=E_s-59ZPvpI",
+      "youtubeId": "E_s-59ZPvpI",
+      "youtubeTitle": "「菊花」（吟）前山紫峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v952",
+      "title": "藤樹書院に過る",
+      "poet": "伊藤東涯",
+      "performer": "山中鈴鶯",
+      "performerId": "p246",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1RgoLlo86Bk",
+      "youtubeId": "1RgoLlo86Bk",
+      "youtubeTitle": "「藤樹書院に過る」（吟）山中鈴鶯",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v953",
+      "title": "春日山懐古",
+      "poet": "大槻磐渓",
+      "performer": "肥後玉翠",
+      "performerId": "p327",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=FmlT5oAUxH8",
+      "youtubeId": "FmlT5oAUxH8",
+      "youtubeTitle": "戦国終焉～信長の天下統一と武士のこころ～第四幕「春日山懐古」（吟）肥後玉翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v954",
+      "title": "甲斐途上",
+      "poet": "岡鹿門",
+      "performer": "河田神泉",
+      "performerId": "p340",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=FMYRHaSrcLU",
+      "youtubeId": "FMYRHaSrcLU",
+      "youtubeTitle": "戦国終焉～信長の天下統一と武士のこころ～第三幕「甲斐途上」（吟）河田神泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v955",
+      "title": "和歌 白鳥は",
+      "poet": "若山牧水",
+      "performer": "米谷吟鵬",
+      "performerId": "p335",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=UTpVP76Stzs",
+      "youtubeId": "UTpVP76Stzs",
+      "youtubeTitle": "「和歌 白鳥は」（吟）米谷吟鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v956",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=R0fIG2qSkUY",
+      "youtubeId": "R0fIG2qSkUY",
+      "youtubeTitle": "「絶句」（吟）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v957",
+      "title": "山間の秋夜",
+      "poet": "真山民",
+      "performer": "宮田実龍",
+      "performerId": "p341",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=bvd7CKrS-6g",
+      "youtubeId": "bvd7CKrS-6g",
+      "youtubeTitle": "「山間の秋夜」（吟）宮田実龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v958",
+      "title": "春流",
+      "poet": "北条時頼",
+      "performer": "山中梅鈴",
+      "performerId": "p342",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DLoMxGlwklo",
+      "youtubeId": "DLoMxGlwklo",
+      "youtubeTitle": "「春流」（吟）山中梅鈴",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v959",
+      "title": "花朝澱江を下る",
+      "poet": "藤井竹外",
+      "performer": "渡辺吟水",
+      "performerId": "p343",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=B6LoIayDBNU",
+      "youtubeId": "B6LoIayDBNU",
+      "youtubeTitle": "「花朝澱江を下る」（吟）渡辺吟水",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v960",
+      "title": "山の夜",
+      "poet": "嵯峨天皇",
+      "performer": "白波瀬緑斎",
+      "performerId": "p285",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=lcqekezVKuE",
+      "youtubeId": "lcqekezVKuE",
+      "youtubeTitle": "「山の夜」（吟）白波瀬緑斎",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v961",
+      "title": "和歌 親思ふ",
+      "poet": "吉田松陰",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=VqC4bkdgijs",
+      "youtubeId": "VqC4bkdgijs",
+      "youtubeTitle": "「親思う心」（吟）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v962",
+      "title": "静夜思",
+      "poet": "李白",
+      "performer": "白神信子",
+      "performerId": "p322",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=lCCfXaBnu_o",
+      "youtubeId": "lCCfXaBnu_o",
+      "youtubeTitle": "「静夜思」（吟）白神信子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２６年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v963",
+      "title": "春夜",
+      "poet": "",
+      "performer": "東瑞",
+      "performerId": "p344",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=mhau9b-zfxo",
+      "youtubeId": "mhau9b-zfxo",
+      "youtubeTitle": "「春夜」（吟）東 瑞",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。令和元年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v964",
+      "title": "桂林荘雑詠諸生に示す",
+      "poet": "広瀬淡窓",
+      "performer": "橋本芳玉",
+      "performerId": "p330",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wCcEHnU7Jrc",
+      "youtubeId": "wCcEHnU7Jrc",
+      "youtubeTitle": "「桂林荘雑詠諸生に示す」（吟）橋本芳玉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v965",
+      "title": "志を言う",
+      "poet": "藤田東湖",
+      "performer": "八島紫海",
+      "performerId": "p345",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ChKPGj9tb5Q",
+      "youtubeId": "ChKPGj9tb5Q",
+      "youtubeTitle": "「志を言う」（吟）八島紫海",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v966",
+      "title": "舟中子規を聞く",
+      "poet": "城野静軒",
+      "performer": "日置彩峰",
+      "performerId": "p346",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=E_HkN23knDo",
+      "youtubeId": "E_HkN23knDo",
+      "youtubeTitle": "「舟中子規を聞く」（吟）日置彩峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v967",
+      "title": "平重盛",
+      "poet": "角田錦江",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=U2bVwYR0ZKQ",
+      "youtubeId": "U2bVwYR0ZKQ",
+      "youtubeTitle": "平家物語 第四幕「平重盛」（吟）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v968",
+      "title": "海を望む",
+      "poet": "藤井竹外",
+      "performer": "綿谷未由子",
+      "performerId": "p332",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Y12Bj3r_mCQ",
+      "youtubeId": "Y12Bj3r_mCQ",
+      "youtubeTitle": "「海を望む」（吟）綿谷未由子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v969",
+      "title": "桜祠に遊ぶ",
+      "poet": "広瀬旭荘",
+      "performer": "和田彩楓",
+      "performerId": "p347",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=oFmUlG45A1g",
+      "youtubeId": "oFmUlG45A1g",
+      "youtubeTitle": "「桜詞に遊ぶ」（吟）和田彩楓",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v970",
+      "title": "桶狭間を過ぐ",
+      "poet": "太田錦城",
+      "performer": "竹内芳子",
+      "performerId": "p348",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=dELy-ElpVdw",
+      "youtubeId": "dELy-ElpVdw",
+      "youtubeTitle": "「桶狭間を過ぐ」（吟）竹内芳子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。令和３年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v971",
+      "title": "桶狭間を過ぐ",
+      "poet": "太田錦城",
+      "performer": "石田義則",
+      "performerId": "p349",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=GCARUHG7_2w",
+      "youtubeId": "GCARUHG7_2w",
+      "youtubeTitle": "「桶狭間を過ぐ」（吟）石田義則",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。令和３年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v972",
+      "title": "赤馬が関舟中の作",
+      "poet": "伊形霊雨",
+      "performer": "荒﨑有紀江",
+      "performerId": "p350",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=mGcqub8cSmY",
+      "youtubeId": "mGcqub8cSmY",
+      "youtubeTitle": "「赤馬が関舟中の作」（吟）荒﨑有紀江",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。令和３年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v973",
+      "title": "早に白帝城を発す",
+      "poet": "李白",
+      "performer": "荒瀬龍鳳",
+      "performerId": "p351",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=cMq0Q_KBVlo",
+      "youtubeId": "cMq0Q_KBVlo",
+      "youtubeTitle": "「早に白帝城を発す」（吟）荒瀬龍鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v974",
+      "title": "胡隠君を尋ぬ",
+      "poet": "高啓",
+      "performer": "松岡萠洲",
+      "performerId": "p352",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=62VawzgZCAg",
+      "youtubeId": "62VawzgZCAg",
+      "youtubeTitle": "「胡隠君を尋ぬ」（吟）松岡萠洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v975",
+      "title": "夜墨水を下る",
+      "poet": "服部南郭",
+      "performer": "宮本浩風",
+      "performerId": "p353",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=J-86CfnFNSM",
+      "youtubeId": "J-86CfnFNSM",
+      "youtubeTitle": "「夜墨水を下る」（吟）宮本浩風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v976",
+      "title": "事に感ず",
+      "poet": "于濆",
+      "performer": "染田璋洲",
+      "performerId": "p354",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=FVf3Ufwu67E",
+      "youtubeId": "FVf3Ufwu67E",
+      "youtubeTitle": "「事に感ず」（吟）染田璋洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v977",
+      "title": "早に白帝城を発す",
+      "poet": "李白",
+      "performer": "若原峰洲",
+      "performerId": "p288",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=s6ZQdlZ1ytM",
+      "youtubeId": "s6ZQdlZ1ytM",
+      "youtubeTitle": "「早に白帝城を発す」（吟）若原峰洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v978",
+      "title": "桂林荘雑詠諸生に示す",
+      "poet": "広瀬淡窓",
+      "performer": "上林菖公",
+      "performerId": "p355",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-axe8UcsLDU",
+      "youtubeId": "-axe8UcsLDU",
+      "youtubeTitle": "「桂林荘雑詠諸生に示す」（吟）上林菖公",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v979",
+      "title": "寒梅",
+      "poet": "新島襄",
+      "performer": "中谷将鳳",
+      "performerId": "p356",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=P6FqiST4ZCU",
+      "youtubeId": "P6FqiST4ZCU",
+      "youtubeTitle": "「寒梅」（吟）中谷将鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v980",
+      "title": "感有り",
+      "poet": "山崎闇斎",
+      "performer": "木村幻泉",
+      "performerId": "p262",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1eyeR2zuHUI",
+      "youtubeId": "1eyeR2zuHUI",
+      "youtubeTitle": "「感有り」（吟）木村幻泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v981",
+      "title": "舟中子規を聞く",
+      "poet": "城野静軒",
+      "performer": "植松摂志",
+      "performerId": "p357",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-JRd2p4m6MI",
+      "youtubeId": "-JRd2p4m6MI",
+      "youtubeTitle": "「舟中子規を聞く」（吟）植松摂志",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v982",
+      "title": "養老瀑泉",
+      "poet": "",
+      "performer": "久保田信風",
+      "performerId": "p358",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=CCqPHbmy5Ek",
+      "youtubeId": "CCqPHbmy5Ek",
+      "youtubeTitle": "「養老瀑泉」（吟）久保田信風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v983",
+      "title": "某楼に飲す",
+      "poet": "伊藤博文",
+      "performer": "渡辺桜虎",
+      "performerId": "p280",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ph0QE2ALaeg",
+      "youtubeId": "ph0QE2ALaeg",
+      "youtubeTitle": "「某楼に飲す」（吟）渡辺桜虎",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v984",
+      "title": "余生",
+      "poet": "良寛",
+      "performer": "宮田実龍",
+      "performerId": "p341",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=je-aNq03jbI",
+      "youtubeId": "je-aNq03jbI",
+      "youtubeTitle": "「余生」（吟）宮田実龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v985",
+      "title": "時に憩う",
+      "poet": "良寛",
+      "performer": "志塚心彰",
+      "performerId": "p359",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=hRXl400DZBo",
+      "youtubeId": "hRXl400DZBo",
+      "youtubeTitle": "「時に憩う」（吟）志塚心彰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v986",
+      "title": "早に白帝城を発す",
+      "poet": "李白",
+      "performer": "横田岳瑆",
+      "performerId": "p278",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZjFwswJpFBc",
+      "youtubeId": "ZjFwswJpFBc",
+      "youtubeTitle": "「早に白帝城を発す」（吟）横田岳瑆",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v987",
+      "title": "時に憩う",
+      "poet": "良寛",
+      "performer": "小松大獅",
+      "performerId": "p360",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=bDTWEJBtR_Q",
+      "youtubeId": "bDTWEJBtR_Q",
+      "youtubeTitle": "「時に憩う」（吟）小松大獅",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v988",
+      "title": "獄中の作",
+      "poet": "",
+      "performer": "平形鴻成",
+      "performerId": "p361",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Un5Epj-AjYo",
+      "youtubeId": "Un5Epj-AjYo",
+      "youtubeTitle": "「獄中の作」（吟）平形鴻成",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v989",
+      "title": "酔うて祝融峰を下る",
+      "poet": "朱熹",
+      "performer": "野中秀鳳",
+      "performerId": "p362",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZiCDOT2uXQY",
+      "youtubeId": "ZiCDOT2uXQY",
+      "youtubeTitle": "「酔うて祝融峰を下る」（吟）野中秀鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v990",
+      "title": "偶感",
+      "poet": "",
+      "performer": "神薗岳心",
+      "performerId": "p363",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=MSvl4YZ1ODc",
+      "youtubeId": "MSvl4YZ1ODc",
+      "youtubeTitle": "「偶感」（吟）神薗岳心",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v991",
+      "title": "無題",
+      "poet": "",
+      "performer": "藤河賀久清",
+      "performerId": "p261",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=AXV1AzlxGyg",
+      "youtubeId": "AXV1AzlxGyg",
+      "youtubeTitle": "「無題」（吟）藤河賀久清",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v992",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "松岡吟琇",
+      "performerId": "p364",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=7TdlGpAvX98",
+      "youtubeId": "7TdlGpAvX98",
+      "youtubeTitle": "「絶句（両箇の黄鸝）」（吟）松岡吟琇",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v993",
+      "title": "桂林荘雑詠諸生に示す",
+      "poet": "広瀬淡窓",
+      "performer": "八代光霊",
+      "performerId": "p365",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ke8JcTfQoj0",
+      "youtubeId": "Ke8JcTfQoj0",
+      "youtubeTitle": "「桂林荘雑詠諸生に示す」（吟）八代光霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v994",
+      "title": "竹里館",
+      "poet": "王維",
+      "performer": "田邑嘉風",
+      "performerId": "p218",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=d1lAq5qNzh4",
+      "youtubeId": "d1lAq5qNzh4",
+      "youtubeTitle": "「竹里館」（吟）田邑家風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v995",
+      "title": "胡隠君を尋ぬ",
+      "poet": "高啓",
+      "performer": "森川精修",
+      "performerId": "p366",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8Pu0BwRENv8",
+      "youtubeId": "8Pu0BwRENv8",
+      "youtubeTitle": "「胡隠君を尋ぬ」（吟）森川精修",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v996",
+      "title": "楠公子に訣るるの図に題す",
+      "poet": "頼山陽",
+      "performer": "武田禧洲",
+      "performerId": "p367",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Fu-zKl0vd4s",
+      "youtubeId": "Fu-zKl0vd4s",
+      "youtubeTitle": "「楠公子に訣るるの図に題す」（吟）武田禧洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v997",
+      "title": "辞世",
+      "poet": "",
+      "performer": "廣重光風",
+      "performerId": "p368",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JdWuX6QqGew",
+      "youtubeId": "JdWuX6QqGew",
+      "youtubeTitle": "「辞世」（吟）廣重光風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v998",
+      "title": "汪倫に贈る",
+      "poet": "李白",
+      "performer": "益中鵬山",
+      "performerId": "p369",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=OTrdMiaaY9o",
+      "youtubeId": "OTrdMiaaY9o",
+      "youtubeTitle": "「汪倫に贈る」（吟）益中鵬山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v999",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "佐々木一景",
+      "performerId": "p269",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=0ZQYdUeOdUc",
+      "youtubeId": "0ZQYdUeOdUc",
+      "youtubeTitle": "「絶句（両箇の黄鸝）」（吟）佐々木一景",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1000",
+      "title": "弘道館に梅花を賞す",
+      "poet": "徳川斉昭",
+      "performer": "井上游洲",
+      "performerId": "p370",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=MBYSK9b68sc",
+      "youtubeId": "MBYSK9b68sc",
+      "youtubeTitle": "「弘道館に梅花を賞す」（吟）井上游洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1001",
+      "title": "子規を聞く",
+      "poet": "",
+      "performer": "高谷光風",
+      "performerId": "p371",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6jO5vxPug8g",
+      "youtubeId": "6jO5vxPug8g",
+      "youtubeTitle": "「子規を聞く」（吟）高谷光風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1002",
+      "title": "鹿柴",
+      "poet": "王維",
+      "performer": "伊藤晃績",
+      "performerId": "p372",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=P58s7C7b8f8",
+      "youtubeId": "P58s7C7b8f8",
+      "youtubeTitle": "「鹿柴」（吟）伊藤晃績",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1003",
+      "title": "山行",
+      "poet": "杜牧",
+      "performer": "為広泰鈴",
+      "performerId": "p373",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Vuq947OE0JE",
+      "youtubeId": "Vuq947OE0JE",
+      "youtubeTitle": "「山行」（吟）為広泰鈴",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1004",
+      "title": "清平調詞その三",
+      "poet": "",
+      "performer": "石渡千紘",
+      "performerId": "p293",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=XQ-xvy6vPbQ",
+      "youtubeId": "XQ-xvy6vPbQ",
+      "youtubeTitle": "「清平調詞その三」（吟）石渡千紘",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v1005",
+      "title": "静夜思",
+      "poet": "李白",
+      "performer": "植田飭菖",
+      "performerId": "p243",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=WrCyyDjCeus",
+      "youtubeId": "WrCyyDjCeus",
+      "youtubeTitle": "「静夜思」（吟）植田飭菖",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1006",
+      "title": "山行同志に示す",
+      "poet": "草場佩川",
+      "performer": "甲斐光櫻子",
+      "performerId": "p374",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=MKLaLNr5558",
+      "youtubeId": "MKLaLNr5558",
+      "youtubeTitle": "「山行同志に示す」（吟）甲斐光櫻子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1007",
+      "title": "漢江",
+      "poet": "杜牧",
+      "performer": "古賀鶯凰",
+      "performerId": "p375",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1VfWK5DYLE8",
+      "youtubeId": "1VfWK5DYLE8",
+      "youtubeTitle": "「漢江」（吟）古賀鶯凰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1008",
+      "title": "花を惜しむ",
+      "poet": "福沢諭吉",
+      "performer": "粥川翔風",
+      "performerId": "p376",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2xy9NFukfiQ",
+      "youtubeId": "2xy9NFukfiQ",
+      "youtubeTitle": "「花を惜しむ」（吟）粥川翔風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２０年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1009",
+      "title": "桜祠に遊ぶ",
+      "poet": "広瀬旭荘",
+      "performer": "中村利江子",
+      "performerId": "p331",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=9QWV2xuUjRA",
+      "youtubeId": "9QWV2xuUjRA",
+      "youtubeTitle": "「桜祠に遊ぶ」（吟）中村利江子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２８年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v1010",
+      "title": "涼州詞",
+      "poet": "",
+      "performer": "竹内芳子",
+      "performerId": "p348",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=4S_1eDMKtQQ",
+      "youtubeId": "4S_1eDMKtQQ",
+      "youtubeTitle": "「涼州詞」（吟）竹内芳子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２７年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v1011",
+      "title": "雁を聞く",
+      "poet": "韋応物",
+      "performer": "坪内浤洲",
+      "performerId": "p377",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wX6atvtRnvk",
+      "youtubeId": "wX6atvtRnvk",
+      "youtubeTitle": "「雁を聞く」（吟）坪内浤洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1012",
+      "title": "汪倫に贈る",
+      "poet": "李白",
+      "performer": "土方春城",
+      "performerId": "p279",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=tYWeip65ero",
+      "youtubeId": "tYWeip65ero",
+      "youtubeTitle": "「汪倫に贈る」（吟）土方春城",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1013",
+      "title": "和歌 家ごとに",
+      "poet": "",
+      "performer": "吉見芳蘭",
+      "performerId": "p378",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=nY3VRx5HvDY",
+      "youtubeId": "nY3VRx5HvDY",
+      "youtubeTitle": "「和歌家ごとに」（吟）吉見芳蘭",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1014",
+      "title": "蝦夷竹枝その一",
+      "poet": "",
+      "performer": "梶凰映",
+      "performerId": "p379",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=RH6kEh4pPLk",
+      "youtubeId": "RH6kEh4pPLk",
+      "youtubeTitle": "「蝦夷竹枝その一」（吟）梶 凰映",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1015",
+      "title": "漫述",
+      "poet": "佐久間象山",
+      "performer": "平形鴻成",
+      "performerId": "p361",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=pEReDm-FRus",
+      "youtubeId": "pEReDm-FRus",
+      "youtubeTitle": "「慢述」（吟）平形鴻成",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1016",
+      "title": "出郷の作",
+      "poet": "佐野竹之助",
+      "performer": "八代輝霊",
+      "performerId": "p275",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=pb_Pi42yXwk",
+      "youtubeId": "pb_Pi42yXwk",
+      "youtubeTitle": "「出郷の作」（吟）八代輝霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1017",
+      "title": "オホツクの",
+      "poet": "",
+      "performer": "福永瀧霊",
+      "performerId": "p324",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6TYpzmA-Xtg",
+      "youtubeId": "6TYpzmA-Xtg",
+      "youtubeTitle": "「オホツクの」（吟）福永瀧霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1018",
+      "title": "春日山懐古",
+      "poet": "大槻磐渓",
+      "performer": "武田禧洲",
+      "performerId": "p367",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=k5W5cruzTIs",
+      "youtubeId": "k5W5cruzTIs",
+      "youtubeTitle": "「春日山懐古」（吟）武田禧洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1019",
+      "title": "出郷の作",
+      "poet": "佐野竹之助",
+      "performer": "宮田実龍",
+      "performerId": "p341",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jhGOguSIUz8",
+      "youtubeId": "jhGOguSIUz8",
+      "youtubeTitle": "「出郷の作」（吟）宮田実龍",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1020",
+      "title": "獄中の作",
+      "poet": "",
+      "performer": "野中秀鳳",
+      "performerId": "p362",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eTRpQ9Loizg",
+      "youtubeId": "eTRpQ9Loizg",
+      "youtubeTitle": "「獄中の作」（吟）野中秀鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1021",
+      "title": "楠公子に訣るるの図に題す",
+      "poet": "頼山陽",
+      "performer": "日枝師鵬",
+      "performerId": "p380",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=dhapA2pMXGw",
+      "youtubeId": "dhapA2pMXGw",
+      "youtubeTitle": "「楠公子に訣るるの図に題す」（吟）日枝師鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1022",
+      "title": "春夜",
+      "poet": "",
+      "performer": "森川精修",
+      "performerId": "p366",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=c9zfAQxIXkU",
+      "youtubeId": "c9zfAQxIXkU",
+      "youtubeTitle": "「春夜」（吟）森川精修",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1023",
+      "title": "壇の浦夜泊",
+      "poet": "木下犀潭",
+      "performer": "廣重光風",
+      "performerId": "p368",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZiSj7TLDCiU",
+      "youtubeId": "ZiSj7TLDCiU",
+      "youtubeTitle": "「壇の浦夜泊」（吟）廣重光風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1024",
+      "title": "常盤孤を抱くの図に題す",
+      "poet": "梁川星巌",
+      "performer": "渡辺桜虎",
+      "performerId": "p280",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Tibqe7kVOUQ",
+      "youtubeId": "Tibqe7kVOUQ",
+      "youtubeTitle": "「常盤弧を抱くの図に題す」（吟）渡辺桜虎",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1025",
+      "title": "中庸",
+      "poet": "元田東野（元田永孚）",
+      "performer": "中山賢風",
+      "performerId": "p381",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=My0FKRw_a5I",
+      "youtubeId": "My0FKRw_a5I",
+      "youtubeTitle": "「中庸」（吟）中山賢風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1026",
+      "title": "蝦夷竹枝その二",
+      "poet": "",
+      "performer": "藤原摂楠",
+      "performerId": "p339",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Km7jQbDD9J4",
+      "youtubeId": "Km7jQbDD9J4",
+      "youtubeTitle": "「蝦夷竹枝その二」（吟）藤原摂楠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1027",
+      "title": "花に対して月を見る",
+      "poet": "",
+      "performer": "松岡吟秀",
+      "performerId": "p382",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Rr0zLfMl3PU",
+      "youtubeId": "Rr0zLfMl3PU",
+      "youtubeTitle": "「花に対して月を見る」（吟）松岡吟秀",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1028",
+      "title": "後夜仏法僧鳥を聞く",
+      "poet": "空海",
+      "performer": "横田岳瑆",
+      "performerId": "p278",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=QAMzVXCnIxQ",
+      "youtubeId": "QAMzVXCnIxQ",
+      "youtubeTitle": "「後夜仏法僧鳥を聞く」（吟）横田岳瑆",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1029",
+      "title": "楠公を詠ず",
+      "poet": "日柳燕石",
+      "performer": "益中鵬山",
+      "performerId": "p369",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=AOB17fp68MA",
+      "youtubeId": "AOB17fp68MA",
+      "youtubeTitle": "「楠公を詠ず」（吟）益中鵬山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1030",
+      "title": "寒梅",
+      "poet": "新島襄",
+      "performer": "志塚心彰",
+      "performerId": "p359",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=4Vm1Nm9CpfE",
+      "youtubeId": "4Vm1Nm9CpfE",
+      "youtubeTitle": "「寒梅」（吟）志塚心彰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1031",
+      "title": "農を憫む",
+      "poet": "李紳",
+      "performer": "藤河賀久清",
+      "performerId": "p261",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=-AXsdSOKjO0",
+      "youtubeId": "-AXsdSOKjO0",
+      "youtubeTitle": "「農を憫む」（吟）藤河賀久清",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1032",
+      "title": "桜祠に遊ぶ",
+      "poet": "広瀬旭荘",
+      "performer": "大場岳正",
+      "performerId": "p383",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=boJMLZUyuY8",
+      "youtubeId": "boJMLZUyuY8",
+      "youtubeTitle": "「桜詞に遊ぶ」（吟）大場岳正",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1033",
+      "title": "中庸",
+      "poet": "元田東野（元田永孚）",
+      "performer": "山口岳政",
+      "performerId": "p384",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wtvs78qSCJk",
+      "youtubeId": "wtvs78qSCJk",
+      "youtubeTitle": "「中庸」（吟）山口岳政",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1034",
+      "title": "半夜",
+      "poet": "良寛",
+      "performer": "若原峰洲",
+      "performerId": "p288",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=uzuMNqprmj0",
+      "youtubeId": "uzuMNqprmj0",
+      "youtubeTitle": "「半夜」（吟）若原峰洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1035",
+      "title": "立山を望む",
+      "poet": "国分青厓",
+      "performer": "久保田信風",
+      "performerId": "p358",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=sFxDwlFIHi0",
+      "youtubeId": "sFxDwlFIHi0",
+      "youtubeTitle": "「立山を望む」（吟）久保田信風",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1036",
+      "title": "千島慕情",
+      "poet": "",
+      "performer": "尾池國都",
+      "performerId": "p385",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=kdQMnLErLI8",
+      "youtubeId": "kdQMnLErLI8",
+      "youtubeTitle": "「千鳥慕情」（吟）尾池國都",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1037",
+      "title": "河内路上",
+      "poet": "菊池渓琴（菊池海荘）",
+      "performer": "伊東鶯伸",
+      "performerId": "p386",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=j_bKXPJ6uhQ",
+      "youtubeId": "j_bKXPJ6uhQ",
+      "youtubeTitle": "「河内路上」（吟）伊東鶯伸",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1038",
+      "title": "芳野に遊ぶ",
+      "poet": "頼杏坪",
+      "performer": "大村堤岳",
+      "performerId": "p387",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fl1o9h4qLMI",
+      "youtubeId": "fl1o9h4qLMI",
+      "youtubeTitle": "「芳野に遊ぶ」（吟）大村堤岳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1039",
+      "title": "諸生と月を見る",
+      "poet": "中江藤樹",
+      "performer": "足立育城",
+      "performerId": "p388",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ViJ9GV2hxMQ",
+      "youtubeId": "ViJ9GV2hxMQ",
+      "youtubeTitle": "「諸生と月を見る」（吟）足立育城",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1040",
+      "title": "涼州詞",
+      "poet": "",
+      "performer": "松岡萠洲",
+      "performerId": "p352",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=PqXMhrY_pGM",
+      "youtubeId": "PqXMhrY_pGM",
+      "youtubeTitle": "「涼州詞」（吟）松岡萠洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1041",
+      "title": "和歌 浜菊を",
+      "poet": "",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=VgTLsVzvEAE",
+      "youtubeId": "VgTLsVzvEAE",
+      "youtubeTitle": "「和歌浜菊を」「和歌啄木の」（吟）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1042",
+      "title": "胡隠君を尋ぬ",
+      "poet": "高啓",
+      "performer": "神薗岳心",
+      "performerId": "p363",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZXBo5_99f40",
+      "youtubeId": "ZXBo5_99f40",
+      "youtubeTitle": "「胡隠君を尋ぬ」（吟）神薗岳心",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1043",
+      "title": "事に感ず",
+      "poet": "于濆",
+      "performer": "日置彩峰",
+      "performerId": "p346",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SwnrEFs1bik",
+      "youtubeId": "SwnrEFs1bik",
+      "youtubeTitle": "「事に感ず」（吟）日置彩峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1044",
+      "title": "黒田武士",
+      "poet": "",
+      "performer": "佐藤岳稜",
+      "performerId": "p389",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JG3XdsjnxfY",
+      "youtubeId": "JG3XdsjnxfY",
+      "youtubeTitle": "「黒田武士」（吟）佐藤岳稜",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1045",
+      "title": "芳野懐古",
+      "poet": "",
+      "performer": "岡内嶺蒼",
+      "performerId": "p390",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BwCiLX7LLEs",
+      "youtubeId": "BwCiLX7LLEs",
+      "youtubeTitle": "「芳野懐古」（吟）岡内嶺蒼",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1046",
+      "title": "舟中子規を聞く",
+      "poet": "城野静軒",
+      "performer": "伊藤晃績",
+      "performerId": "p372",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=sVdnZjHxABs",
+      "youtubeId": "sVdnZjHxABs",
+      "youtubeTitle": "「舟中子規を聞く」（吟）伊東晃績",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1047",
+      "title": "春夜",
+      "poet": "",
+      "performer": "阿部錦蒼",
+      "performerId": "p391",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jX97JAmY7sM",
+      "youtubeId": "jX97JAmY7sM",
+      "youtubeTitle": "「春夜」（吟）阿部錦蒼",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1048",
+      "title": "従軍行",
+      "poet": "",
+      "performer": "小林雅鵬",
+      "performerId": "p240",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eWOOJPAU8JU",
+      "youtubeId": "eWOOJPAU8JU",
+      "youtubeTitle": "「従軍行」（吟）小林雅鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1049",
+      "title": "汪倫に贈る",
+      "poet": "李白",
+      "performer": "渡辺秀翔",
+      "performerId": "p392",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=pff9aWNuDqM",
+      "youtubeId": "pff9aWNuDqM",
+      "youtubeTitle": "「汪倫に贈る」（吟）渡辺秀翔",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1050",
+      "title": "金剛山",
+      "poet": "",
+      "performer": "田中水緑",
+      "performerId": "p393",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=qyEjUAZ4r_g",
+      "youtubeId": "qyEjUAZ4r_g",
+      "youtubeTitle": "「金剛山」（吟）田中水緑",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1051",
+      "title": "時に憩う",
+      "poet": "良寛",
+      "performer": "佐々木一景",
+      "performerId": "p269",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=wJ31e3fC8L4",
+      "youtubeId": "wJ31e3fC8L4",
+      "youtubeTitle": "「時に憩う」（吟）佐々木一景",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1052",
+      "title": "長城",
+      "poet": "汪遵",
+      "performer": "米田紫潤",
+      "performerId": "p394",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=P6BXyfCupr4",
+      "youtubeId": "P6BXyfCupr4",
+      "youtubeTitle": "「長城」（吟）米田紫潤",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1053",
+      "title": "中庸",
+      "poet": "元田東野（元田永孚）",
+      "performer": "成田鳩旺",
+      "performerId": "p256",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=4N90fWrSupo",
+      "youtubeId": "4N90fWrSupo",
+      "youtubeTitle": "「中庸」（吟）成田鳩旺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1054",
+      "title": "月夜三叉口に舟を泛ぶ",
+      "poet": "",
+      "performer": "梶原志麗",
+      "performerId": "p395",
+      "categories": [
+        "コンクール入賞者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=khINSe5_SkY",
+      "youtubeId": "khINSe5_SkY",
+      "youtubeTitle": "「月夜三叉口に舟を泛ぶ」（吟）梶原志麗",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成１９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1055",
+      "title": "九月十日",
+      "poet": "菅原道真",
+      "performer": "益中鵬山",
+      "performerId": "p369",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=x4bUYXTyugU",
+      "youtubeId": "x4bUYXTyugU",
+      "youtubeTitle": "「九月十日」（吟）益中鵬山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1056",
+      "title": "和歌 袖ひちて",
+      "poet": "紀貫之",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BBknJmvFveo",
+      "youtubeId": "BBknJmvFveo",
+      "youtubeTitle": "「和歌袖ひちて」（吟）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1057",
+      "title": "暁に発す",
+      "poet": "月田蒙斎",
+      "performer": "竹内芳子",
+      "performerId": "p348",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=bEuPW0BMK7A",
+      "youtubeId": "bEuPW0BMK7A",
+      "youtubeTitle": "「暁に発す」（吟）竹内芳子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1058",
+      "title": "新正口号",
+      "poet": "武田信玄",
+      "performer": "大木岳扇",
+      "performerId": "p396",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=AaCRmZGna1w",
+      "youtubeId": "AaCRmZGna1w",
+      "youtubeTitle": "「新正口号」（吟）大木岳扇",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1059",
+      "title": "甲斐の客中",
+      "poet": "荻生徂徠",
+      "performer": "白波瀬緑斎",
+      "performerId": "p285",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=srL4RoEO5Fg",
+      "youtubeId": "srL4RoEO5Fg",
+      "youtubeTitle": "「甲斐の客中」（吟）白波瀬緑斎",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1060",
+      "title": "長安春望",
+      "poet": "盧綸",
+      "performer": "山岡翆山",
+      "performerId": "p213",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=kQpeohaZGHY",
+      "youtubeId": "kQpeohaZGHY",
+      "youtubeTitle": "「長安春望」（吟）山岡翠山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1061",
+      "title": "烏帽子",
+      "poet": "頼山陽",
+      "performer": "工藤信霊",
+      "performerId": "p397",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=m0V0Dnyfl7o",
+      "youtubeId": "m0V0Dnyfl7o",
+      "youtubeTitle": "「烏帽子」（吟）工藤信霊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1062",
+      "title": "音戸瀬戸公園",
+      "poet": "榛葉竹庭",
+      "performer": "山本賀陽",
+      "performerId": "p398",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=23pMFjbVUsA",
+      "youtubeId": "23pMFjbVUsA",
+      "youtubeTitle": "「音戸瀬戸公園」（吟）山本賀陽",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1063",
+      "title": "俊寛慟哭",
+      "poet": "大野恵造",
+      "performer": "幡地滄月",
+      "performerId": "p399",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=oD0A4IJafLg",
+      "youtubeId": "oD0A4IJafLg",
+      "youtubeTitle": "「俊寛慟哭」（吟）幡地滄月",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1064",
+      "title": "金谷園",
+      "poet": "杜牧",
+      "performer": "田中摂洋",
+      "performerId": "p286",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=lVjQuRukwHw",
+      "youtubeId": "lVjQuRukwHw",
+      "youtubeTitle": "「金谷園」（吟）田中摂洋",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1065",
+      "title": "桑乾を渡る",
+      "poet": "賈島",
+      "performer": "矢田星旺",
+      "performerId": "p273",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=NG-Y7Qt7rZM",
+      "youtubeId": "NG-Y7Qt7rZM",
+      "youtubeTitle": "「桑乾を渡る」（吟）矢田星旺",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1066",
+      "title": "山の夜",
+      "poet": "嵯峨天皇",
+      "performer": "松岡萠洲",
+      "performerId": "p352",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JQcVpIwvTNA",
+      "youtubeId": "JQcVpIwvTNA",
+      "youtubeTitle": "「山の夜」（吟）松岡萠洲",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1067",
+      "title": "まさに小梅に徒らんとし吾妻橋畔を過ぎ感有り",
+      "poet": "藤田東湖",
+      "performer": "丸山隆楓",
+      "performerId": "p400",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=GBucuX4gY5Q",
+      "youtubeId": "GBucuX4gY5Q",
+      "youtubeTitle": "「まさに小梅に徒らんとし吾妻橋畔を過ぎ感有り」（吟）丸山隆楓",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1068",
+      "title": "黄鶴楼にて孟浩然の広陵に之くを送る",
+      "poet": "李白",
+      "performer": "野中秀鳳",
+      "performerId": "p362",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=es1UicAmv50",
+      "youtubeId": "es1UicAmv50",
+      "youtubeTitle": "「黄鶴楼にて孟浩然の広陵に之くを送る」（吟）野中秀鳳",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1069",
+      "title": "山行",
+      "poet": "杜牧",
+      "performer": "河田﨟泉",
+      "performerId": "p258",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ESHTQ6qqRFY",
+      "youtubeId": "ESHTQ6qqRFY",
+      "youtubeTitle": "「山行」（吟）河田﨟泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1070",
+      "title": "親を夢む",
+      "poet": "細井平洲",
+      "performer": "橋本芳玉",
+      "performerId": "p330",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=PnDYWsyrSdc",
+      "youtubeId": "PnDYWsyrSdc",
+      "youtubeTitle": "「親を夢む」（吟）橋本芳玉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1071",
+      "title": "秋思",
+      "poet": "",
+      "performer": "河野鶴馨",
+      "performerId": "p401",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=U-q51IH7PYE",
+      "youtubeId": "U-q51IH7PYE",
+      "youtubeTitle": "「秋思」（吟詠）河野鶴馨",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1072",
+      "title": "半夜",
+      "poet": "良寛",
+      "performer": "菊池吟正",
+      "performerId": "p402",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Lrt4dnpnQ_I",
+      "youtubeId": "Lrt4dnpnQ_I",
+      "youtubeTitle": "【懐かしの名舞台】「半夜」（吟詠）菊池吟正",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1073",
+      "title": "舟八島を過ぐ",
+      "poet": "正岡子規",
+      "performer": "菅原雪山",
+      "performerId": "p294",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=K2Rgm29Rl4Q",
+      "youtubeId": "K2Rgm29Rl4Q",
+      "youtubeTitle": "【懐かしの名舞台】「舟八島を過ぐ」（吟詠）菅原雪山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1074",
+      "title": "春風",
+      "poet": "白居易（白楽天）",
+      "performer": "清水照鵬",
+      "performerId": "p403",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=jVFkPOYA5Fk",
+      "youtubeId": "jVFkPOYA5Fk",
+      "youtubeTitle": "【懐かしの名舞台】「春風」（吟詠）清水照鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1075",
+      "title": "和歌 秋の山",
+      "poet": "紀貫之",
+      "performer": "河田神泉",
+      "performerId": "p340",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=nYq1YOuE3Uw",
+      "youtubeId": "nYq1YOuE3Uw",
+      "youtubeTitle": "【懐かしの名舞台】「和歌 秋の山」（吟詠）河田神泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1076",
+      "title": "絵の島",
+      "poet": "菅茶山",
+      "performer": "清水照鵬",
+      "performerId": "p403",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=DbFVDNZFiJU",
+      "youtubeId": "DbFVDNZFiJU",
+      "youtubeTitle": "【懐かしの名舞台】「絵の島」（吟詠）清水照鵬",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1077",
+      "title": "和歌 山ふかみ",
+      "poet": "式子内親王",
+      "performer": "河田神泉",
+      "performerId": "p340",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SuojOwiHqHU",
+      "youtubeId": "SuojOwiHqHU",
+      "youtubeTitle": "【懐かしの名舞台】「和歌 山ふかみ」（吟詠）河田神泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1078",
+      "title": "竹里館",
+      "poet": "王維",
+      "performer": "八島紫海",
+      "performerId": "p345",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Z5DbqDqa1zQ",
+      "youtubeId": "Z5DbqDqa1zQ",
+      "youtubeTitle": "【懐かしの名舞台】「竹里館」（吟詠）八島紫海",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1079",
+      "title": "甲斐の客中",
+      "poet": "荻生徂徠",
+      "performer": "小松大獅",
+      "performerId": "p360",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=3hi180snuZs",
+      "youtubeId": "3hi180snuZs",
+      "youtubeTitle": "【懐かしの名舞台】「甲斐の客中」（吟詠）小松大獅",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1080",
+      "title": "松前城下の作",
+      "poet": "長尾秋水",
+      "performer": "河田神泉",
+      "performerId": "p340",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=PYqUhAqr62I",
+      "youtubeId": "PYqUhAqr62I",
+      "youtubeTitle": "【懐かしの名舞台】「松前城下の作」（吟詠）河田神泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1081",
+      "title": "富士山",
+      "poet": "安積艮斎",
+      "performer": "八島紫海",
+      "performerId": "p345",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=dAcLWl2H8-4",
+      "youtubeId": "dAcLWl2H8-4",
+      "youtubeTitle": "【懐かしの名舞台】「富士山」（吟詠）八島紫海",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1082",
+      "title": "勧学",
+      "poet": "陶淵明（陶潜）",
+      "performer": "林鳳俊",
+      "performerId": "p404",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xg_TNcruEqw",
+      "youtubeId": "Xg_TNcruEqw",
+      "youtubeTitle": "【懐かしの名舞台】「勧学」（吟詠）林鳳俊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1083",
+      "title": "古今和歌集巻第一春歌上",
+      "poet": "",
+      "performer": "肥後玉翠",
+      "performerId": "p327",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=flDtMbJimjM",
+      "youtubeId": "flDtMbJimjM",
+      "youtubeTitle": "【懐かしの名舞台】「古今和歌集 巻第一 春歌上」（吟詠）肥後玉翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1084",
+      "title": "春を探る",
+      "poet": "戴益",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=o8vgKkWOK64",
+      "youtubeId": "o8vgKkWOK64",
+      "youtubeTitle": "【懐かしの名舞台】「春を探る」（吟詠）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1085",
+      "title": "芳野懐古",
+      "poet": "藤井竹外",
+      "performer": "橋本芳玉",
+      "performerId": "p330",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ArUYjqshfvo",
+      "youtubeId": "ArUYjqshfvo",
+      "youtubeTitle": "【懐かしの名舞台】「芳野懐古」（吟詠）橋本芳玉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1086",
+      "title": "芳野懐古",
+      "poet": "梁川星巌",
+      "performer": "横山岳精",
+      "performerId": "p319",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=xJhMCrTdyhw",
+      "youtubeId": "xJhMCrTdyhw",
+      "youtubeTitle": "【懐かしの名舞台】「芳野懐古」（吟詠）横山岳精",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1087",
+      "title": "春暁",
+      "poet": "孟浩然",
+      "performer": "肥後玉翠",
+      "performerId": "p327",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=E_J_ECONjZs",
+      "youtubeId": "E_J_ECONjZs",
+      "youtubeTitle": "【懐かしの名舞台】「春暁」（吟詠）肥後玉翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1088",
+      "title": "雲二つ",
+      "poet": "若山牧水",
+      "performer": "佐々木一景",
+      "performerId": "p269",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JzCHBGjzmhY",
+      "youtubeId": "JzCHBGjzmhY",
+      "youtubeTitle": "【懐かしの名舞台】「雲二つ」（吟詠）佐々木一景",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1089",
+      "title": "山中問答",
+      "poet": "李白",
+      "performer": "長岡吟峰",
+      "performerId": "p405",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=nyAUiUlo4Qo",
+      "youtubeId": "nyAUiUlo4Qo",
+      "youtubeTitle": "【懐かしの名舞台】「山中問答」（吟詠）長岡吟峰",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1090",
+      "title": "富士を仰ぐ",
+      "poet": "太田道灌",
+      "performer": "花田紫旭",
+      "performerId": "p321",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=p5mUecXH03Q",
+      "youtubeId": "p5mUecXH03Q",
+      "youtubeTitle": "【懐かしの名舞台】「富士を仰ぐ」（吟詠）花田紫旭",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1091",
+      "title": "新春に思う",
+      "poet": "佐々木信綱",
+      "performer": "肥後玉翠",
+      "performerId": "p327",
+      "categories": [
+        "宗家・家元"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ma61l5AhspE",
+      "youtubeId": "ma61l5AhspE",
+      "youtubeTitle": "【懐かしの名舞台】「新春に思う」（吟詠）肥後玉翠",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1092",
+      "title": "将に東遊せんとして壁に題す",
+      "poet": "釈月性",
+      "performer": "林鳳俊",
+      "performerId": "p404",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ImBbxx63Hz4",
+      "youtubeId": "ImBbxx63Hz4",
+      "youtubeTitle": "【懐かしの名舞台】「将に東遊せんとして壁に題す」（吟詠）林 鳳俊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1093",
+      "title": "甲斐の客中",
+      "poet": "荻生徂徠",
+      "performer": "林鳳俊",
+      "performerId": "p404",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=foeJxxpnofk",
+      "youtubeId": "foeJxxpnofk",
+      "youtubeTitle": "【懐かしの名舞台】「甲斐の客中」（吟詠）林 鳳俊",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1094",
+      "title": "時に憩う",
+      "poet": "良寛",
+      "performer": "牧野笙山",
+      "performerId": "p406",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=QCPI4suNk0I",
+      "youtubeId": "QCPI4suNk0I",
+      "youtubeTitle": "【懐かしの名舞台】「時に憩う」（吟詠）牧野笙山",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1095",
+      "title": "和歌 社頭寒梅",
+      "poet": "",
+      "performer": "河田神泉",
+      "performerId": "p340",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fB9KhTPOFsg",
+      "youtubeId": "fB9KhTPOFsg",
+      "youtubeTitle": "【懐かしの名舞台】「和歌 社頭寒梅」(吟詠)河田神泉",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル（懐かしの名舞台）",
+      "verified": true
+    },
+    {
+      "id": "v1096",
+      "title": "述懐",
+      "poet": "雲井龍雄",
+      "performer": "奥山久美子",
+      "performerId": "p407",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=w5raZj0Nzjo",
+      "youtubeId": "w5raZj0Nzjo",
+      "youtubeTitle": "「述　懐」雲井龍雄〈吟〉奥山久美子 （華洲会）",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1097",
+      "title": "大楠公",
+      "poet": "河野天籟",
+      "performer": "山本和彦",
+      "performerId": "p408",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=z7k890Yz6r8",
+      "youtubeId": "z7k890Yz6r8",
+      "youtubeTitle": "「大楠公」河野天籟〈吟〉山本和彦（華洲会）",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1098",
+      "title": "城山",
+      "poet": "西道仙",
+      "performer": "奥山瑛雅",
+      "performerId": "p409",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=xE1N0L8jbz4",
+      "youtubeId": "xE1N0L8jbz4",
+      "youtubeTitle": "吟＆舞「城山」西道仙　〈吟〉奥山瑛雅〈舞〉奥山大雅・奥山友雅",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1099",
+      "title": "川中島（不識庵機山を撃つの図に題す）",
+      "poet": "頼山陽",
+      "performer": "月足成月",
+      "performerId": "p410",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=cK2YF65W3aQ",
+      "youtubeId": "cK2YF65W3aQ",
+      "youtubeTitle": "吟＆舞「川中島」頼山陽〈吟〉月足成月〈舞〉嶋﨑雄仁",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1100",
+      "title": "佳賓好主",
+      "poet": "佐藤一斎",
+      "performer": "奥山紅雋",
+      "performerId": "p065",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=lxOBBnGGOsY",
+      "youtubeId": "lxOBBnGGOsY",
+      "youtubeTitle": "吟＆舞「佳賓好主」佐藤一斎〈吟〉奥山紅雋〈舞〉橋口稔子",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1101",
+      "title": "清平調詞その一",
+      "poet": "李白",
+      "performer": "嶋﨑瑛簫",
+      "performerId": "p411",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SziPTXKkymU",
+      "youtubeId": "SziPTXKkymU",
+      "youtubeTitle": "モデル吟「清平調詞その一」〈吟〉嶋﨑瑛簫",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1102",
+      "title": "坂本龍馬を思う",
+      "poet": "河野天籟",
+      "performer": "奥山夕雅",
+      "performerId": "p412",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=keLk2ZEmFTk",
+      "youtubeId": "keLk2ZEmFTk",
+      "youtubeTitle": "「思坂本龍馬」河野天籟〈吟〉奥山夕雅",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル。令和８年度　吟詠普及推進研修会 京滋大会より",
+      "verified": true
+    },
+    {
+      "id": "v1103",
+      "title": "貧交行",
+      "poet": "杜甫",
+      "performer": "鷲見峰兎",
+      "performerId": "p413",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=eoRiRPKZReI",
+      "youtubeId": "eoRiRPKZReI",
+      "youtubeTitle": "吟舞「貧交行」杜甫〈吟〉鷲見峰兎〈舞〉正親流",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1104",
+      "title": "貧交行",
+      "poet": "杜甫",
+      "performer": "吉村勝弘",
+      "performerId": "p414",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=yg4wNY7JTwI",
+      "youtubeId": "yg4wNY7JTwI",
+      "youtubeTitle": "「貧交行」杜甫〈吟〉吉村勝弘",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1105",
+      "title": "楠河州の墳に謁して作有り",
+      "poet": "頼山陽",
+      "performer": "堀彩剡",
+      "performerId": "p415",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=H5pIrnlPPx0",
+      "youtubeId": "H5pIrnlPPx0",
+      "youtubeTitle": "《吟士権者吟詠》「謁楠河州墳有作」頼山陽〈吟〉 堀　彩剡 （華洲会）",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル。令和７年度　秋季錬成吟詠大会より",
+      "verified": true
+    },
+    {
+      "id": "v1106",
+      "title": "和歌 ひさかたの",
+      "poet": "紀友則",
+      "performer": "川田麻衣子",
+      "performerId": "p416",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Sh6Tqb4eWdw",
+      "youtubeId": "Sh6Tqb4eWdw",
+      "youtubeTitle": "和歌「ひさかたの」紀　友則　〈朗詠〉川田麻衣子",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル。第３３回競吟大会より",
+      "verified": true
+    },
+    {
+      "id": "v1107",
+      "title": "日本刀",
+      "poet": "大鳥圭介",
+      "performer": "奥山紅雋",
+      "performerId": "p065",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=t0Im5IWZlcI",
+      "youtubeId": "t0Im5IWZlcI",
+      "youtubeTitle": "「日本刀」大鳥圭介〈吟〉奥山紅雋",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル。第３３回 競吟大会より",
+      "verified": true
+    },
+    {
+      "id": "v1108",
+      "title": "和歌 天の原",
+      "poet": "阿部仲麻呂",
+      "performer": "源知菖",
+      "performerId": "p417",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=G83IfpMWMpU",
+      "youtubeId": "G83IfpMWMpU",
+      "youtubeTitle": "和歌朗詠「天の原」阿部仲麻呂〈朗詠〉源　知菖",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1109",
+      "title": "洞庭湖に遊ぶ",
+      "poet": "李白",
+      "performer": "秋月奎翁",
+      "performerId": "p418",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ovETA313hTw",
+      "youtubeId": "ovETA313hTw",
+      "youtubeTitle": "「洞庭湖に遊ぶ」李白〈吟〉秋月 奎翁",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1110",
+      "title": "獄中の作",
+      "poet": "武市半平太",
+      "performer": "奥山紅雋",
+      "performerId": "p065",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2G5lrA0bc5Q",
+      "youtubeId": "2G5lrA0bc5Q",
+      "youtubeTitle": "範吟「獄中作」武市半平太〈吟〉奥山 紅雋",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1111",
+      "title": "垓下の歌",
+      "poet": "項籍",
+      "performer": "加納奎穣",
+      "performerId": "p419",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=NOoQuSFbnm8",
+      "youtubeId": "NOoQuSFbnm8",
+      "youtubeTitle": "「垓下の歌」項　籍〈吟〉加納奎穣〈舞〉入口寛都",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1112",
+      "title": "壇の浦を過ぐ",
+      "poet": "村上仏山",
+      "performer": "奥山紅雅",
+      "performerId": "p420",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=spUlU7hOyEg",
+      "youtubeId": "spUlU7hOyEg",
+      "youtubeTitle": "「過壇ノ浦」村上佛山〈吟〉奥山紅雅〈舞〉川田麻衣子",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1113",
+      "title": "弘道館に梅花を賞す",
+      "poet": "徳川斉昭",
+      "performer": "上野釣恵",
+      "performerId": "p421",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Cn51zQgVJec",
+      "youtubeId": "Cn51zQgVJec",
+      "youtubeTitle": "「弘道館賞梅花」徳川斉昭〈吟〉上野釣恵〈舞〉高谷兼子",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1114",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "川田紅月",
+      "performerId": "p422",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Cp8YudFPvhM",
+      "youtubeId": "Cp8YudFPvhM",
+      "youtubeTitle": "「絶 句」杜 甫〈吟〉川田紅月〈舞」奥山久美子",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1115",
+      "title": "富士山",
+      "poet": "石川丈山",
+      "performer": "高橋箏瑛",
+      "performerId": "p423",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=GsG1ORQ5pZk",
+      "youtubeId": "GsG1ORQ5pZk",
+      "youtubeTitle": "「富士山」石川丈山〈吟〉高橋箏瑛〈舞〉嶋﨑千夏・嶋﨑雄仁",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1116",
+      "title": "松",
+      "poet": "宮崎東明",
+      "performer": "嶋﨑瑛簫",
+      "performerId": "p411",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=vfqA0EJqYG4",
+      "youtubeId": "vfqA0EJqYG4",
+      "youtubeTitle": "青年部「松」宮崎東明〈吟〉嶋﨑瑛簫",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1117",
+      "title": "出塞行",
+      "poet": "王昌齢",
+      "performer": "飯田快正",
+      "performerId": "p424",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=CGvXP7PBnFc",
+      "youtubeId": "CGvXP7PBnFc",
+      "youtubeTitle": "吟＆舞「出寨行」王　昌齢〈吟〉飯田快正〈舞〉入口寛都",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1118",
+      "title": "絶句",
+      "poet": "杜甫",
+      "performer": "北尾慶萌",
+      "performerId": "p425",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2YXwqzZ8v6s",
+      "youtubeId": "2YXwqzZ8v6s",
+      "youtubeTitle": "吟＆扇「絶句」杜　甫〈吟〉北尾 慶萌〈舞〉棉生　璃",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1119",
+      "title": "壇の浦を過ぐ",
+      "poet": "村上仏山",
+      "performer": "衣松盛蕾",
+      "performerId": "p426",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=5scmD9AgbWQ",
+      "youtubeId": "5scmD9AgbWQ",
+      "youtubeTitle": "吟＆舞「過壇浦」村上 仏山〈吟〉衣松 盛蕾〈舞〉川田麻衣子",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1120",
+      "title": "京都東山",
+      "poet": "徳富蘇峰",
+      "performer": "岡島彩鼓",
+      "performerId": "p427",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6BWnB7rr9J8",
+      "youtubeId": "6BWnB7rr9J8",
+      "youtubeTitle": "「京都東山」徳富蘇峰〈吟〉岡島彩鼓",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1121",
+      "title": "舟中子規を聞く",
+      "poet": "城野静軒",
+      "performer": "政安惠豊",
+      "performerId": "p428",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=6WjS5ElJw3o",
+      "youtubeId": "6WjS5ElJw3o",
+      "youtubeTitle": "「舟中子規を聞く」城野静軒〈吟〉政安惠豊",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1122",
+      "title": "菊花",
+      "poet": "白居易（白楽天）",
+      "performer": "高橋箏瑛",
+      "performerId": "p423",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BbxiZzMjfOQ",
+      "youtubeId": "BbxiZzMjfOQ",
+      "youtubeTitle": "「菊花」白居易〈吟〉高橋箏瑛",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1123",
+      "title": "海を望む",
+      "poet": "藤井竹外",
+      "performer": "藤原兗晟",
+      "performerId": "p429",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=2wm2XeibNIU",
+      "youtubeId": "2wm2XeibNIU",
+      "youtubeTitle": "「海を望む」藤井竹外〈吟〉藤原兗晟",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1124",
+      "title": "壇の浦を過ぐ",
+      "poet": "村上仏山",
+      "performer": "中村尚瑛",
+      "performerId": "p430",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JLkeceLS0wU",
+      "youtubeId": "JLkeceLS0wU",
+      "youtubeTitle": "「壇の浦を過ぐ」村上佛山〈吟〉中村尚瑛",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1125",
+      "title": "出郷の作",
+      "poet": "佐野竹之助",
+      "performer": "吉田鳳襄",
+      "performerId": "p431",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=yW8hW356tos",
+      "youtubeId": "yW8hW356tos",
+      "youtubeTitle": "「出郷作」佐野竹之助〈吟〉吉田鳳襄",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1126",
+      "title": "廬山の瀑布を望む",
+      "poet": "李白",
+      "performer": "小寺竜鵬",
+      "performerId": "p432",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=RrK8Ul_Y6oo",
+      "youtubeId": "RrK8Ul_Y6oo",
+      "youtubeTitle": "「廬山の瀑布を望む」李白〈吟〉小寺竜鵬",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1127",
+      "title": "和歌 親思ふ",
+      "poet": "吉田松陰",
+      "performer": "箱田儒海",
+      "performerId": "p433",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=JT8xIFpLUNg",
+      "youtubeId": "JT8xIFpLUNg",
+      "youtubeTitle": "和歌「親思ふ」吉田松陰〈吟〉箱田儒海",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1128",
+      "title": "中庸",
+      "poet": "元田東野（元田永孚）",
+      "performer": "奥山紅雅",
+      "performerId": "p420",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=3OJliudfTgI",
+      "youtubeId": "3OJliudfTgI",
+      "youtubeTitle": "「中庸」元田永孚　〈吟〉奥山紅雅（令和四年度 優勝）",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1129",
+      "title": "和歌 いにしへの",
+      "poet": "伊勢大輔",
+      "performer": "嶋﨑瑛簫",
+      "performerId": "p411",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=4J4EkiAfIZg",
+      "youtubeId": "4J4EkiAfIZg",
+      "youtubeTitle": "和歌「いにしへの」伊勢大輔　〈朗詠〉嶋﨑瑛簫",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1130",
+      "title": "春日山懐古",
+      "poet": "大槻磐渓",
+      "performer": "古比谷唽子",
+      "performerId": "p434",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1jXWM_Dysic",
+      "youtubeId": "1jXWM_Dysic",
+      "youtubeTitle": "剣詩舞の部　「春日山懐古」大月盤渓　　　　　　　　　　　　　　　　　詩舞　青柳流　山川麗子　〈吟〉古比谷唽子（吟淡窓伝光霊流）",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1131",
+      "title": "嵐山に遊ぶ",
+      "poet": "頼山陽",
+      "performer": "中村尚瑛",
+      "performerId": "p430",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=1kSpoeyOFFk",
+      "youtubeId": "1kSpoeyOFFk",
+      "youtubeTitle": "審査員吟詠「遊嵐山」頼　山陽（吟）中村尚瑛（関西吟詩・川西北支部）",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1132",
+      "title": "磧中の作",
+      "poet": "岑参",
+      "performer": "中村尚儒",
+      "performerId": "p435",
+      "categories": [
+        "模範吟詠"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=8et9PS0my4w",
+      "youtubeId": "8et9PS0my4w",
+      "youtubeTitle": "審査員吟詠「碩中作」岑　參　〈吟〉中村尚儒（関西吟詩）",
+      "mediaType": "video",
+      "note": "華洲会の公式チャンネル",
+      "verified": true
+    },
+    {
+      "id": "v1133",
+      "title": "近江八景",
+      "poet": "",
+      "performer": "田村勇樹",
+      "performerId": "p436",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=apeAzBikMbI",
+      "youtubeId": "apeAzBikMbI",
+      "youtubeTitle": "【コンクール】特別審査「近江八景」（吟）田村勇樹",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４６回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1134",
+      "title": "山行",
+      "poet": "杜牧",
+      "performer": "田村勇樹",
+      "performerId": "p436",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=MWF-UOoxqmM",
+      "youtubeId": "MWF-UOoxqmM",
+      "youtubeTitle": "【コンクール】「山行」（吟）田村勇樹",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４６回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1135",
+      "title": "焦心録後に題す",
+      "poet": "高杉晋作",
+      "performer": "竹内彩",
+      "performerId": "p437",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=FtnT6TZxUZU",
+      "youtubeId": "FtnT6TZxUZU",
+      "youtubeTitle": "【コンクール】「焦心録後に題す」（吟）竹内 彩",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４６回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1136",
+      "title": "楠公を詠ず",
+      "poet": "日柳燕石",
+      "performer": "赤松由紀",
+      "performerId": "p438",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=rxS-Sf_K3bY",
+      "youtubeId": "rxS-Sf_K3bY",
+      "youtubeTitle": "【コンクール】「楠公を詠ず」（吟）赤松由紀",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４６回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1137",
+      "title": "夜墨水を下る",
+      "poet": "服部南郭",
+      "performer": "大山知己",
+      "performerId": "p439",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=QJTDtXP-2cg",
+      "youtubeId": "QJTDtXP-2cg",
+      "youtubeTitle": "【コンクール】「夜墨水を下る」（吟）大山知己",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４６回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1138",
+      "title": "前兵児の謡",
+      "poet": "頼山陽",
+      "performer": "山中真理子",
+      "performerId": "p440",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=BTV3ncneQpg",
+      "youtubeId": "BTV3ncneQpg",
+      "youtubeTitle": "【コンクール】特別審査「前兵児の謡」（吟）山中真理子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1139",
+      "title": "感懐",
+      "poet": "松平春嶽",
+      "performer": "林明美",
+      "performerId": "p441",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=5rarzuApEjQ",
+      "youtubeId": "5rarzuApEjQ",
+      "youtubeTitle": "【コンクール】特別審査「感懐」（吟）林 明美",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1140",
+      "title": "生田に宿す",
+      "poet": "菅茶山",
+      "performer": "林綾香",
+      "performerId": "p442",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Y3X1WMZKqS4",
+      "youtubeId": "Y3X1WMZKqS4",
+      "youtubeTitle": "【コンクール】「生田に宿す」（吟）林 綾香",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1141",
+      "title": "奥羽道中",
+      "poet": "榎本武揚",
+      "performer": "竹内彩",
+      "performerId": "p437",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=cog1bZ5b4zM",
+      "youtubeId": "cog1bZ5b4zM",
+      "youtubeTitle": "【コンクール】「奥羽道中」（吟）竹内 彩",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1142",
+      "title": "楠公子に訣るるの図に題す",
+      "poet": "頼山陽",
+      "performer": "山中真理子",
+      "performerId": "p440",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=SzdV79KqpIc",
+      "youtubeId": "SzdV79KqpIc",
+      "youtubeTitle": "【コンクール】「楠公子に訣るるの図に題す」（吟）山中真理子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1143",
+      "title": "奥羽道中",
+      "poet": "榎本武揚",
+      "performer": "今井美津子",
+      "performerId": "p443",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZoA37u9AlNw",
+      "youtubeId": "ZoA37u9AlNw",
+      "youtubeTitle": "【コンクール】「奥羽道中」（吟）今井美津子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1144",
+      "title": "西宮秋怨",
+      "poet": "王昌齢",
+      "performer": "林明美",
+      "performerId": "p441",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fc0bWnzG_qw",
+      "youtubeId": "fc0bWnzG_qw",
+      "youtubeTitle": "【コンクール】「西宮秋怨」（吟）林 明美",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1145",
+      "title": "幽居即事",
+      "poet": "",
+      "performer": "石川和男",
+      "performerId": "p444",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=_i0bSHZjak8",
+      "youtubeId": "_i0bSHZjak8",
+      "youtubeTitle": "【コンクール】特別審査「幽居即事」（吟）石川和男",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４４回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1146",
+      "title": "出郷の作",
+      "poet": "佐野竹之助",
+      "performer": "石川和男",
+      "performerId": "p444",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=dxx22EYrxag",
+      "youtubeId": "dxx22EYrxag",
+      "youtubeTitle": "【コンクール】「出郷の作」（吟）石川和男",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４４回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1147",
+      "title": "偶成",
+      "poet": "",
+      "performer": "山中真理子",
+      "performerId": "p440",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=CK00q9Ehzmc",
+      "youtubeId": "CK00q9Ehzmc",
+      "youtubeTitle": "【コンクール】「偶成」（吟）山中真理子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４４回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1148",
+      "title": "夏日悟空上人の院に題するの詩",
+      "poet": "杜荀鶴",
+      "performer": "田村勇樹",
+      "performerId": "p436",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=ER6eWsX_LCI",
+      "youtubeId": "ER6eWsX_LCI",
+      "youtubeTitle": "【コンクール】「夏日悟空上人の院に題するの詩」（吟）田村勇樹",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４４回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1149",
+      "title": "春風",
+      "poet": "白居易（白楽天）",
+      "performer": "中野理恵",
+      "performerId": "p445",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=_CDz_DKV-N8",
+      "youtubeId": "_CDz_DKV-N8",
+      "youtubeTitle": "【コンクール】「春風」（吟）中野理恵",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４４回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1150",
+      "title": "出郷の作",
+      "poet": "佐野竹之助",
+      "performer": "今井美津子",
+      "performerId": "p443",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=zL9uGeZ7kCs",
+      "youtubeId": "zL9uGeZ7kCs",
+      "youtubeTitle": "【コンクール】「出郷の作」（吟）今井美津子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４４回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1151",
+      "title": "酒を勧む",
+      "poet": "于武陵",
+      "performer": "林明美",
+      "performerId": "p441",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=lQ2990SgltI",
+      "youtubeId": "lQ2990SgltI",
+      "youtubeTitle": "【コンクール】「酒を勧む」（吟）林 明美",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４３回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1152",
+      "title": "菊花",
+      "poet": "白居易（白楽天）",
+      "performer": "藤井真美",
+      "performerId": "p326",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=l7zhCJ0Rba4",
+      "youtubeId": "l7zhCJ0Rba4",
+      "youtubeTitle": "【コンクール】「菊花」（吟）藤井真美",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４３回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1153",
+      "title": "初夏即事",
+      "poet": "王安石",
+      "performer": "中野理恵",
+      "performerId": "p445",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=fgQKpGj6EEA",
+      "youtubeId": "fgQKpGj6EEA",
+      "youtubeTitle": "【コンクール】「初夏即事」（吟）中野理恵",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４３回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1154",
+      "title": "初夏即事",
+      "poet": "王安石",
+      "performer": "山中真理子",
+      "performerId": "p440",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ov-0gy8bVeQ",
+      "youtubeId": "Ov-0gy8bVeQ",
+      "youtubeTitle": "【コンクール】「初夏即事」（吟）山中真理子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４３回全国少壮吟詠家審査コンクール決選大会より",
+      "verified": true
+    },
+    {
+      "id": "v1155",
+      "title": "芙蓉楼にて辛漸を送る",
+      "poet": "王昌齢",
+      "performer": "山田守",
+      "performerId": "p329",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=tva1WXnVOLU",
+      "youtubeId": "tva1WXnVOLU",
+      "youtubeTitle": "【コンクール】「芙蓉楼にて辛漸を送る」（吟詠）山田 守",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v1156",
+      "title": "桑乾を渡る",
+      "poet": "賈島",
+      "performer": "竹内芳子",
+      "performerId": "p348",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=gy7noYJMcNE",
+      "youtubeId": "gy7noYJMcNE",
+      "youtubeTitle": "【コンクール】「桑乾を渡る」（吟詠）竹内芳子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２８年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v1157",
+      "title": "花朝澱江を下る",
+      "poet": "藤井竹外",
+      "performer": "中山豈子",
+      "performerId": "p291",
+      "categories": [
+        "その他"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=m6tKv4mviWU",
+      "youtubeId": "m6tKv4mviWU",
+      "youtubeTitle": "【コンクール】「花朝澱江を下る」（吟詠）中山豈子",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２８年度全国吟詠コンクール決勝大会より",
+      "verified": true
+    },
+    {
+      "id": "v1158",
+      "title": "大楠公",
+      "poet": "",
+      "performer": "向山侑諒",
+      "performerId": "p446",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=qLKMecTr-tE",
+      "youtubeId": "qLKMecTr-tE",
+      "youtubeTitle": "【スーパーチーム】「大楠公」（吟）向山侑諒",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。平成２９年度全国名流吟剣詩舞道大会より",
+      "verified": true
+    },
+    {
+      "id": "v1159",
+      "title": "偶成",
+      "poet": "",
+      "performer": "向山侑諒",
+      "performerId": "p446",
+      "categories": [
+        "少壮吟士"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=Mmmb1dbDV6Y",
+      "youtubeId": "Mmmb1dbDV6Y",
+      "youtubeTitle": "【スーパーチーム】「偶成」（吟詠）向山侑諒",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第３１回少壮吟士吟詠チャリティーリサイタルより",
+      "verified": true
+    },
+    {
+      "id": "v1160",
+      "title": "秋思",
+      "poet": "",
+      "performer": "山田守",
+      "performerId": "p329",
+      "categories": [
+        "コンクール優勝者"
+      ],
+      "source": "youtube",
+      "url": "https://www.youtube.com/watch?v=KwhR7jaUewI",
+      "youtubeId": "KwhR7jaUewI",
+      "youtubeTitle": "【アーカイブ】「秋思」（吟詠）山田 守",
+      "mediaType": "video",
+      "note": "日本吟剣詩舞振興会の公式チャンネル。第４５回全国吟剣詩舞道大会より",
+      "verified": true
     }
   ],
   "performers": [
@@ -14821,7 +23083,7 @@ window.ARCHIVE_DATA = {
         "日本詩吟学院 常任参事・高知岳風会 指導部長（2017年時点）"
       ],
       "school": "日本詩吟学院 高知岳風会",
-      "profile": "日本吟剣詩舞振興会認定の第二十二期少壮吟士。全国名流吟剣詩舞道大会（平成27年度・平成29年度）に出場し、「後夜仏法僧鳥を聞く」・「花に対して旧を懐う」などの吟詠が公開されている。",
+      "profile": "日本吟剣詩舞振興会認定の第二十二期少壮吟士。全国名流吟剣詩舞道大会（平成27年度・平成29年度）に出場し、「後夜仏法僧鳥を聞く」・「花に対して旧を懐う」などの吟詠が公開されている。月刊『吟剣詩舞』2003年3月号の対談「新進少壮吟士 大いに語る」に登場している（公式動画・会報には「明神春岳」の表記もある）。",
       "links": [
         {
           "label": "活動報告・平成29年（宮城岳風会）",
@@ -15854,6 +24116,3834 @@ window.ARCHIVE_DATA = {
         {
           "label": "東日本少壮吟士会「和歌 あさみどり」（YouTube）",
           "url": "https://www.youtube.com/watch?v=A6h9xLZd7As"
+        }
+      ]
+    },
+    {
+      "id": "p235",
+      "name": "眞子西洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "昔のレコードの吟者"
+      ],
+      "school": "",
+      "profile": "昔のレコードに残る「黒田節」・「和歌 かへらじと」・「吉野懐古」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「黒田節」眞子西洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=kZLtq49kwMc"
+        }
+      ]
+    },
+    {
+      "id": "p236",
+      "name": "藤井銀城",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "昔のレコードの吟者"
+      ],
+      "school": "",
+      "profile": "昔のレコードに残る「詩吟物語 飯盛山の朝露」・「岩崎谷の洞に題す」・「凱旋」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「詩吟物語 飯盛山の朝露」藤井銀城（YouTube）",
+          "url": "https://www.youtube.com/watch?v=myH3GaErxdk"
+        }
+      ]
+    },
+    {
+      "id": "p237",
+      "name": "小林心風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "吟道館流 二代館長"
+      ],
+      "school": "吟道館流",
+      "profile": "「桑乾を渡る」・「春望」・「夏の夜」などの吟詠が公開されている。",
+      "links": [
+        {
+          "label": "「桑乾を渡る」小林心風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=1W-e_c-DG-E"
+        }
+      ]
+    },
+    {
+      "id": "p238",
+      "name": "前山紫峰",
+      "kana": "",
+      "shosoTerm": 21,
+      "prefecture": "石川県",
+      "titles": [
+        "少壮吟士（第二十一期）"
+      ],
+      "school": "吟道紫虹流",
+      "profile": "日本吟剣詩舞振興会認定の第二十一期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「九段の桜」・「烏江亭に題す」・「彦山」などの吟詠が公開されている。月刊『吟剣詩舞』2003年4月号の対談「新進少壮吟士 大いに語る」に登場している。",
+      "links": [
+        {
+          "label": "「九段の桜」前山紫峰（YouTube）",
+          "url": "https://www.youtube.com/watch?v=RIfJfVYku-M"
+        }
+      ]
+    },
+    {
+      "id": "p239",
+      "name": "今村契鉅",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「桂林荘雑詠諸生に示す」・「九月十三夜陣中の作」・「舟大垣を発し桑名に赴く」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「桂林荘雑詠諸生に示す」今村契鉅（YouTube）",
+          "url": "https://www.youtube.com/watch?v=chPPh1eAPH0"
+        }
+      ]
+    },
+    {
+      "id": "p240",
+      "name": "小林雅鵬",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「太田道灌蓑を借るの図に題す」・「花を惜しむ」・「母を奉じて嵐山に遊ぶ」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「太田道灌蓑を借るの図に題す」小林雅鵬（YouTube）",
+          "url": "https://www.youtube.com/watch?v=jBZjQgu5OcE"
+        }
+      ]
+    },
+    {
+      "id": "p241",
+      "name": "伊藤契麗",
+      "kana": "",
+      "shosoTerm": 22,
+      "prefecture": "神奈川県",
+      "titles": [
+        "少壮吟士（第二十二期）"
+      ],
+      "school": "契秀流吟詠会",
+      "profile": "日本吟剣詩舞振興会認定の第二十二期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「春夜洛城に笛を聞く」・「春の花を尋ぬ」・「絶句」などの吟詠が公開されている。月刊『吟剣詩舞』2003年2月号の対談「新進少壮吟士 大いに語る」に登場している。",
+      "links": [
+        {
+          "label": "「春夜洛城に笛を聞く」伊藤契麗（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Ojw4wwRLz2A"
+        }
+      ]
+    },
+    {
+      "id": "p242",
+      "name": "米本耿泉",
+      "kana": "",
+      "shosoTerm": 24,
+      "prefecture": "岡山県",
+      "titles": [
+        "少壮吟士（第二十四期）"
+      ],
+      "school": "哲泉流日本吟詠協会",
+      "profile": "日本吟剣詩舞振興会認定の第二十四期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「折楊柳」・「弘道館に梅花を賞す」・「金剛山」などの吟詠が公開されている。月刊『吟剣詩舞』2003年1月号の対談「新進少壮吟士 大いに語る」に登場している。",
+      "links": [
+        {
+          "label": "「折楊柳」米本耿泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=DfQ8nbPuqPk"
+        }
+      ]
+    },
+    {
+      "id": "p243",
+      "name": "植田飭菖",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「芙蓉楼にて辛漸を送る」・「静夜思」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「芙蓉楼にて辛漸を送る」植田飭菖（YouTube）",
+          "url": "https://www.youtube.com/watch?v=jz5nu8DgY08"
+        }
+      ]
+    },
+    {
+      "id": "p244",
+      "name": "青木光茜子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「山行同志に示す」・「早に白帝城を発す」・「寒梅」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山行同志に示す」青木光茜子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Y50-N9Bdc1U"
+        }
+      ]
+    },
+    {
+      "id": "p245",
+      "name": "菊野桜山",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「九月十日」・「夜墨水を下る」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「九月十日」菊野桜山（YouTube）",
+          "url": "https://www.youtube.com/watch?v=VRLZn0YiF_A"
+        }
+      ]
+    },
+    {
+      "id": "p246",
+      "name": "山中鈴鶯",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「母を奉じて嵐山に遊ぶ」・「桂林荘雑詠諸生に示す」・「山間の秋夜」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「母を奉じて嵐山に遊ぶ」山中鈴鶯（YouTube）",
+          "url": "https://www.youtube.com/watch?v=x9nbjwfwTtA"
+        }
+      ]
+    },
+    {
+      "id": "p247",
+      "name": "中武玲星",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「夜受降城に上って笛を聞く」・「雁を聞く」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「夜受降城に上って笛を聞く」中武玲星（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Qd1zHK1PMJA"
+        }
+      ]
+    },
+    {
+      "id": "p248",
+      "name": "米山岳麗",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「芳野懐古」・「舟中子規を聞く」・「花を惜しむ」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「芳野懐古」米山岳麗（YouTube）",
+          "url": "https://www.youtube.com/watch?v=v-wpenvSAQE"
+        }
+      ]
+    },
+    {
+      "id": "p249",
+      "name": "久保草風",
+      "kana": "",
+      "shosoTerm": 25,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士（第二十五期）"
+      ],
+      "school": "臥風流吟詠会",
+      "profile": "日本吟剣詩舞振興会認定の第二十五期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「偶成」・「汪倫に贈る」・「絶句」などの吟詠が公開されている。月刊『吟剣詩舞』2002年11月号の対談「新進少壮吟士 大いに語る」に登場している。",
+      "links": [
+        {
+          "label": "「偶成」久保草風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=2l-lK4SGfOg"
+        }
+      ]
+    },
+    {
+      "id": "p250",
+      "name": "塚本光陽",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「涼州詞」・「江南の春」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「涼州詞」塚本光陽（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ymjBMOl36qQ"
+        }
+      ]
+    },
+    {
+      "id": "p251",
+      "name": "陶山昇霊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「夜墨水を下る」・「桂林荘雑詠諸生に示す」・「偶成」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「夜墨水を下る」陶山昇霊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=17EI-ADcOPM"
+        }
+      ]
+    },
+    {
+      "id": "p252",
+      "name": "北瀬岳櫻",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「母を奉じて嵐山に遊ぶ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「母を奉じて嵐山に遊ぶ」北瀬岳櫻（YouTube）",
+          "url": "https://www.youtube.com/watch?v=mXfAbV5fSJ8"
+        }
+      ]
+    },
+    {
+      "id": "p253",
+      "name": "塩澤宗鳳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「雪梅」・「秋浦の歌」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「雪梅」塩澤宗鳳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=1cshxAOMQZQ"
+        }
+      ]
+    },
+    {
+      "id": "p254",
+      "name": "大澤雅翠",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「春日偶成」・「鏡に照らして白髪を見る」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春日偶成」大澤雅翠（YouTube）",
+          "url": "https://www.youtube.com/watch?v=JhnB6NwN_MQ"
+        }
+      ]
+    },
+    {
+      "id": "p255",
+      "name": "後藤娟桜",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「松竹梅」・「舟由良港に到る」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「松竹梅」後藤娟桜（YouTube）",
+          "url": "https://www.youtube.com/watch?v=kIlKtiGeClQ"
+        }
+      ]
+    },
+    {
+      "id": "p256",
+      "name": "成田鳩旺",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士",
+        "北辰神桜流 桜鳩会会長（2001年時点）"
+      ],
+      "school": "北辰神桜流",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「江雪」・「親を夢む」・「中庸」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「江雪」成田鳩旺（YouTube）",
+          "url": "https://www.youtube.com/watch?v=IozLGQwK6vY"
+        }
+      ]
+    },
+    {
+      "id": "p257",
+      "name": "梶原麗修",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「半夜」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「半夜」梶原麗修（YouTube）",
+          "url": "https://www.youtube.com/watch?v=R2FwOm18MbU"
+        }
+      ]
+    },
+    {
+      "id": "p258",
+      "name": "河田﨟泉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「後夜仏法僧鳥を聞く」・「親を夢む」・「山行」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「後夜仏法僧鳥を聞く」河田﨟泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=h-c3qbPQVYg"
+        }
+      ]
+    },
+    {
+      "id": "p259",
+      "name": "大熊岳秀",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「舟八島を過ぐ」・「重ねて楓橋に宿す」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「舟八島を過ぐ」大熊岳秀（YouTube）",
+          "url": "https://www.youtube.com/watch?v=_L2YNMGBJPA"
+        }
+      ]
+    },
+    {
+      "id": "p260",
+      "name": "中武岳玲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "宮崎県",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「廬山の瀑布を望む」・「偶成」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に宮崎県吟剣詩舞道総連盟の事務局次長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「廬山の瀑布を望む」中武岳玲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=rAAxAIPUDeI"
+        }
+      ]
+    },
+    {
+      "id": "p261",
+      "name": "藤河賀久清",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士",
+        "吟道賀堂流 普及指導部長（2001年時点）"
+      ],
+      "school": "吟道賀堂流",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「短歌 ああ広島」・「短歌 平らぎの」・「無題」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「短歌 ああ広島」藤河賀久清（YouTube）",
+          "url": "https://www.youtube.com/watch?v=9bLuEvXGjBU"
+        }
+      ]
+    },
+    {
+      "id": "p262",
+      "name": "木村幻泉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「秋思」・「感有り」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「秋思」木村幻泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=vuE9TwzArIg"
+        }
+      ]
+    },
+    {
+      "id": "p263",
+      "name": "有森芳由",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "岡山県",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「事に感ず」・「秋浦の歌」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に岡山県吟剣詩舞道総連盟の常任理事として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「事に感ず」有森芳由（YouTube）",
+          "url": "https://www.youtube.com/watch?v=aMdngLiZwaM"
+        }
+      ]
+    },
+    {
+      "id": "p264",
+      "name": "金戸静華",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「胡隠君を尋ぬ」・「京師にて家書を得たり」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「胡隠君を尋ぬ」金戸静華（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ABr9CSU91Ss"
+        }
+      ]
+    },
+    {
+      "id": "p265",
+      "name": "大木詠岳",
+      "kana": "",
+      "shosoTerm": 24,
+      "prefecture": "兵庫県",
+      "titles": [
+        "少壮吟士（第二十四期）"
+      ],
+      "school": "日本詩吟学院岳風会",
+      "profile": "日本吟剣詩舞振興会認定の第二十四期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「山中諸生に示す」・「新正口号」などの吟詠が公開されている。月刊『吟剣詩舞』2003年1月号の対談「新進少壮吟士 大いに語る」に登場している。",
+      "links": [
+        {
+          "label": "「山中諸生に示す」大木詠岳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=u_ME9rKSiAM"
+        }
+      ]
+    },
+    {
+      "id": "p266",
+      "name": "辻本水晴",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「焦心録後に題す」・「客舎の壁に題す」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「焦心録後に題す」辻本水晴（YouTube）",
+          "url": "https://www.youtube.com/watch?v=5mxw-oaKLgs"
+        }
+      ]
+    },
+    {
+      "id": "p267",
+      "name": "陣川虎鳳龍",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「山中幽人と対酌す」・「酔うて祝融峰を下る」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山中幽人と対酌す」陣川虎鳳龍（YouTube）",
+          "url": "https://www.youtube.com/watch?v=BS4J_x14MGY"
+        }
+      ]
+    },
+    {
+      "id": "p268",
+      "name": "長山国嶺",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「秋思」・「独柳」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「秋思」長山国嶺（YouTube）",
+          "url": "https://www.youtube.com/watch?v=A20gtCdaoVg"
+        }
+      ]
+    },
+    {
+      "id": "p269",
+      "name": "佐々木一景",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士",
+        "詩歌吟詠景心流六映会 宗家・会長（2001年時点）"
+      ],
+      "school": "詩歌吟詠景心流六映会",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「江雪」・「寒夜の即事」・「絶句」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「江雪」佐々木一景（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Wi7QFLwMl_8"
+        }
+      ]
+    },
+    {
+      "id": "p270",
+      "name": "中尾仁泉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "哲泉流日本吟詠協会",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「楠公を詠ず」・「胡隠君を尋ぬ」・「立山を望む」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「楠公を詠ず」中尾仁泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=FBBIw_LwRSg"
+        }
+      ]
+    },
+    {
+      "id": "p271",
+      "name": "忽那琥龍",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士",
+        "竜吟流実竜吟詠会 副会長（2001年時点）"
+      ],
+      "school": "竜吟流実竜吟詠会",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「除夜の作」・「竹里館」・「思ふ人あらば」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「除夜の作」忽那琥龍（YouTube）",
+          "url": "https://www.youtube.com/watch?v=yONsinRXqXY"
+        }
+      ]
+    },
+    {
+      "id": "p272",
+      "name": "北村嶂泉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「海を望む」・「京都東山」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「海を望む」北村嶂泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=s6WtCjZ5dEI"
+        }
+      ]
+    },
+    {
+      "id": "p273",
+      "name": "矢田星旺",
+      "kana": "",
+      "shosoTerm": 20,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士（第二十期）"
+      ],
+      "school": "粋心流星華吟詠会",
+      "profile": "日本吟剣詩舞振興会認定の第二十期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「余生」・「桶狭間を過ぐ」・「桑乾を渡る」などの吟詠が公開されている。月刊『吟剣詩舞』2002年9月号の対談「新進少壮吟士 大いに語る」に登場している。",
+      "links": [
+        {
+          "label": "「余生」矢田星旺（YouTube）",
+          "url": "https://www.youtube.com/watch?v=kgWCA3-50iA"
+        }
+      ]
+    },
+    {
+      "id": "p274",
+      "name": "北瀬美岳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「郷に回って偶書す」・「春日偶成」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「郷に回って偶書す」北瀬美岳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Dp1uhynVgsw"
+        }
+      ]
+    },
+    {
+      "id": "p275",
+      "name": "八代輝霊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "宮崎県",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「新涼書を読む」・「出郷の作」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に宮崎県吟剣詩舞道総連盟の理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「新涼書を読む」八代輝霊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=eReuMFJtu9I"
+        }
+      ]
+    },
+    {
+      "id": "p276",
+      "name": "大野壮洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士",
+        "吟道壮洲流與力吟詠会 会長（2001年時点）"
+      ],
+      "school": "吟道壮洲流與力吟詠会",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「甲斐の客中」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「甲斐の客中」大野壮洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Ee2QdRToJzA"
+        }
+      ]
+    },
+    {
+      "id": "p277",
+      "name": "塚本白光",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「志を言う」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「志を言う」塚本白光（YouTube）",
+          "url": "https://www.youtube.com/watch?v=wxfqwIiO8tg"
+        }
+      ]
+    },
+    {
+      "id": "p278",
+      "name": "横田岳瑆",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「名槍日本号」・「壇の浦を過ぐ」・「早に白帝城を発す」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「名槍日本号」横田岳瑆（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Dw7wfTBsoZ4"
+        }
+      ]
+    },
+    {
+      "id": "p279",
+      "name": "土方春城",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「中庸」・「汪倫に贈る」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「中庸」土方春城（YouTube）",
+          "url": "https://www.youtube.com/watch?v=JzW5xeH4CS0"
+        }
+      ]
+    },
+    {
+      "id": "p280",
+      "name": "渡辺桜虎",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "静岡県",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「董大に別る」・「某楼に飲す」・「常盤孤を抱くの図に題す」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に静岡県吟剣詩舞道総連盟の副理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「董大に別る」渡辺桜虎（YouTube）",
+          "url": "https://www.youtube.com/watch?v=vbpYfjhgCl8"
+        }
+      ]
+    },
+    {
+      "id": "p281",
+      "name": "斉藤獅愛",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "山梨県",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「春暁」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に山梨県吟剣詩舞道総連盟の理事として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春暁」斉藤獅愛（YouTube）",
+          "url": "https://www.youtube.com/watch?v=1nl5aMDcH6Q"
+        }
+      ]
+    },
+    {
+      "id": "p282",
+      "name": "薦田南尚",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「峨眉山月の歌」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「峨眉山月の歌」薦田南尚（YouTube）",
+          "url": "https://www.youtube.com/watch?v=OAchXGPuMks"
+        }
+      ]
+    },
+    {
+      "id": "p283",
+      "name": "奥村龍愛",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "岳精流日本吟院",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「太田道灌蓑を借るの図に題す」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「太田道灌蓑を借るの図に題す」奥村龍愛（YouTube）",
+          "url": "https://www.youtube.com/watch?v=v0lpWbHAIF4"
+        }
+      ]
+    },
+    {
+      "id": "p284",
+      "name": "渡辺翔峰",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「舟中子規を聞く」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「舟中子規を聞く」渡辺翔峰（YouTube）",
+          "url": "https://www.youtube.com/watch?v=DQ7LGI9RZmA"
+        }
+      ]
+    },
+    {
+      "id": "p285",
+      "name": "白波瀬緑斎",
+      "kana": "",
+      "shosoTerm": 14,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士（第十四期）"
+      ],
+      "school": "",
+      "profile": "日本吟剣詩舞振興会認定の第十四期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「時に憩う」・「山の夜」・「甲斐の客中」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「時に憩う」白波瀬緑斎（YouTube）",
+          "url": "https://www.youtube.com/watch?v=p1hUOYa8_U4"
+        }
+      ]
+    },
+    {
+      "id": "p286",
+      "name": "田中摂洋",
+      "kana": "",
+      "shosoTerm": 20,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士（第二十期）"
+      ],
+      "school": "吟道摂楠流",
+      "profile": "日本吟剣詩舞振興会認定の第二十期少壮吟士。少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「富嶽」・「金谷園」などの吟詠が公開されている。月刊『吟剣詩舞』2002年9月号の対談「新進少壮吟士 大いに語る」に登場している。",
+      "links": [
+        {
+          "label": "「富嶽」田中摂洋（YouTube）",
+          "url": "https://www.youtube.com/watch?v=vNC1i21p_iY"
+        }
+      ]
+    },
+    {
+      "id": "p287",
+      "name": "伏尾琵城",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士",
+        "吟道賀城流詶城吟詠会 副会長",
+        "日本吟剣詩舞振興会 理事（令和7年度）"
+      ],
+      "school": "吟道賀城流詶城吟詠会",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「子規を聞く」の吟詠が公開されている。令和7年度の日本吟剣詩舞振興会役員名簿に掲載。",
+      "links": [
+        {
+          "label": "令和7年度 役員名簿（日本吟剣詩舞振興会）",
+          "url": "https://www.ginken.or.jp/wordpress/wp-content/uploads/2025/06/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E6%97%A5%E6%9C%AC%E5%90%9F%E5%89%A3%E8%A9%A9%E8%88%9E%E6%8C%AF%E8%88%88%E4%BC%9A%E5%BD%B9%E5%93%A1%E5%90%8D%E7%B0%BF.pdf"
+        },
+        {
+          "label": "「子規を聞く」伏尾琵城（YouTube）",
+          "url": "https://www.youtube.com/watch?v=h-5t5uzTXTc"
+        }
+      ]
+    },
+    {
+      "id": "p288",
+      "name": "若原峰洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「峨眉山月の歌」・「早に白帝城を発す」・「半夜」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「峨眉山月の歌」若原峰洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=2ig2Z8cbGk0"
+        }
+      ]
+    },
+    {
+      "id": "p289",
+      "name": "安福緑玲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "大阪府",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「静夜思」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に大阪府吟剣詩舞道総連盟の会計理事として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「静夜思」安福緑玲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=z3xuUHAeh9g"
+        }
+      ]
+    },
+    {
+      "id": "p290",
+      "name": "小林北鵬",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士",
+        "朝翠流朝翠会 副理事長（2001年時点）"
+      ],
+      "school": "朝翠流朝翠会",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「うらをみせ」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「うらをみせ」小林北鵬（YouTube）",
+          "url": "https://www.youtube.com/watch?v=WkzolGp_Jrc"
+        }
+      ]
+    },
+    {
+      "id": "p291",
+      "name": "中山豈子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「折楊柳」・「花朝澱江を下る」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「折楊柳」中山豈子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=MM8ArDVbNWo"
+        }
+      ]
+    },
+    {
+      "id": "p292",
+      "name": "富山正一",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「静夜思」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「静夜思」富山正一（YouTube）",
+          "url": "https://www.youtube.com/watch?v=tUvxq8NhsU0"
+        }
+      ]
+    },
+    {
+      "id": "p293",
+      "name": "石渡千紘",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「母を奉じて嵐山に遊ぶ」・「清平調詞その三」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「母を奉じて嵐山に遊ぶ」石渡千紘（YouTube）",
+          "url": "https://www.youtube.com/watch?v=-wqqLGOPYC0"
+        }
+      ]
+    },
+    {
+      "id": "p294",
+      "name": "菅原雪山",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "雪山流日本吟詠学院 二代目宗家（2001年時点）"
+      ],
+      "school": "雪山流日本吟詠学院",
+      "profile": "「和歌 土佐の海」・「和歌 かひこぞよ」・「和歌 いけたもる」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「和歌 土佐の海」菅原雪山（YouTube）",
+          "url": "https://www.youtube.com/watch?v=brLMVtUTeSA"
+        }
+      ]
+    },
+    {
+      "id": "p295",
+      "name": "赤塚瑞鳳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「海に泛ぶ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「海に泛ぶ」赤塚瑞鳳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=BsDAhlicjgA"
+        }
+      ]
+    },
+    {
+      "id": "p296",
+      "name": "梅村娟華",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「夜墨水を下る」・「時に憩う」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「夜墨水を下る」梅村娟華（YouTube）",
+          "url": "https://www.youtube.com/watch?v=eRRj_vj-Tv8"
+        }
+      ]
+    },
+    {
+      "id": "p297",
+      "name": "竹内瀟泉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「焦心録後に題す」・「奥羽道中」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「焦心録後に題す」竹内瀟泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=l1c8B-Y13RY"
+        }
+      ]
+    },
+    {
+      "id": "p298",
+      "name": "植田絆風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「涼州詞」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「涼州詞」植田絆風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=eqJpgZEWD5g"
+        }
+      ]
+    },
+    {
+      "id": "p299",
+      "name": "赤松翔景",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「楠公を詠ず」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「楠公を詠ず」赤松翔景（YouTube）",
+          "url": "https://www.youtube.com/watch?v=mbvdeJ_omt4"
+        }
+      ]
+    },
+    {
+      "id": "p300",
+      "name": "髙橋心裳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「山行」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山行」髙橋心裳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=L678sQaao0k"
+        }
+      ]
+    },
+    {
+      "id": "p301",
+      "name": "牛島豊凛",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「阿蘇山」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「阿蘇山」牛島豊凛（YouTube）",
+          "url": "https://www.youtube.com/watch?v=dwWqdPE51do"
+        }
+      ]
+    },
+    {
+      "id": "p302",
+      "name": "桶谷美岳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「某楼に飲す」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「某楼に飲す」桶谷美岳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=nlL5oerHtB4"
+        }
+      ]
+    },
+    {
+      "id": "p303",
+      "name": "春藤光馥子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「寒夜の即事」・「汪倫に贈る」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「寒夜の即事」春藤光馥子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ry__FwDnIQY"
+        }
+      ]
+    },
+    {
+      "id": "p304",
+      "name": "藤原月詳城",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「夏夜涼を追う」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「夏夜涼を追う」藤原月詳城（YouTube）",
+          "url": "https://www.youtube.com/watch?v=_PSZDC87u7s"
+        }
+      ]
+    },
+    {
+      "id": "p305",
+      "name": "栗田優岳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「酒を勧む」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「酒を勧む」栗田優岳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=e5dwAqzDhIU"
+        }
+      ]
+    },
+    {
+      "id": "p306",
+      "name": "吉澤秀蝶",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「烏衣巷」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「烏衣巷」吉澤秀蝶（YouTube）",
+          "url": "https://www.youtube.com/watch?v=-sHomx_y-94"
+        }
+      ]
+    },
+    {
+      "id": "p307",
+      "name": "藤井芳穂",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「楠公子に訣るるの図に題す」・「川中島（不識庵機山を撃つの図に題す）」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「楠公子に訣るるの図に題す」藤井芳穂（YouTube）",
+          "url": "https://www.youtube.com/watch?v=-z2goVQyxd8"
+        }
+      ]
+    },
+    {
+      "id": "p308",
+      "name": "廣瀬光詔子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「烏衣巷」・「鹿児島客中の作」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「烏衣巷」廣瀬光詔子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Mic_b6tiPv4"
+        }
+      ]
+    },
+    {
+      "id": "p309",
+      "name": "奥村美山",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「春夜」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春夜」奥村美山（YouTube）",
+          "url": "https://www.youtube.com/watch?v=fBOt-BSEM9Y"
+        }
+      ]
+    },
+    {
+      "id": "p310",
+      "name": "津田夏城",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「菊花」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「菊花」津田夏城（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ajA6U9unipo"
+        }
+      ]
+    },
+    {
+      "id": "p311",
+      "name": "井川邑帥",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「春夜」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春夜」井川邑帥（YouTube）",
+          "url": "https://www.youtube.com/watch?v=pdU67jia6LI"
+        }
+      ]
+    },
+    {
+      "id": "p312",
+      "name": "下河邊佳景",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「春簾雨窓」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春簾雨窓」下河邊佳景（YouTube）",
+          "url": "https://www.youtube.com/watch?v=YxZTz56Bi1w"
+        }
+      ]
+    },
+    {
+      "id": "p313",
+      "name": "箱田秀宗",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「春暁」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春暁」箱田秀宗（YouTube）",
+          "url": "https://www.youtube.com/watch?v=tP4_Ww1Dyko"
+        }
+      ]
+    },
+    {
+      "id": "p314",
+      "name": "深田振霊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "吟遊会 詩吟チャンネル 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「春日山懐古」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春日山懐古」深田振霊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Mpb-8sLxEJs"
+        }
+      ]
+    },
+    {
+      "id": "p315",
+      "name": "今村暉霊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "吟遊会 詩吟チャンネル 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「大志」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「大志」今村暉霊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=sOf6fOhMMO4"
+        }
+      ]
+    },
+    {
+      "id": "p316",
+      "name": "石井心超",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「山中問答」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山中問答」石井心超（YouTube）",
+          "url": "https://www.youtube.com/watch?v=YuDh-GDw-mc"
+        }
+      ]
+    },
+    {
+      "id": "p317",
+      "name": "北川哲水",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "奈良県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「和歌集 一握の砂」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に奈良県吟剣詩舞道総連盟の副理事長・事務局長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「和歌集 一握の砂」北川哲水（YouTube）",
+          "url": "https://www.youtube.com/watch?v=p7wGR0x6Wak"
+        }
+      ]
+    },
+    {
+      "id": "p318",
+      "name": "黒川哲泉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "哲泉流日本吟詠協会 宗家・会長（2001年時点）"
+      ],
+      "school": "哲泉流日本吟詠協会",
+      "profile": "「山中幽人と対酌す」・「名槍日本号」・「松竹梅」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「山中幽人と対酌す」黒川哲泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Ij0Uu0f1_bI"
+        }
+      ]
+    },
+    {
+      "id": "p319",
+      "name": "横山岳精",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "岳精流日本吟院 宗家（2001年時点）"
+      ],
+      "school": "岳精流日本吟院",
+      "profile": "「秋浦の歌」・「応制天の橋立」・「新春を祝う」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「秋浦の歌」横山岳精（YouTube）",
+          "url": "https://www.youtube.com/watch?v=TWlDfAo2RXY"
+        }
+      ]
+    },
+    {
+      "id": "p320",
+      "name": "宮本ロサリー",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「中秋月を望む」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「中秋月を望む」宮本ロサリー（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Y5eC8Bu-Nx8"
+        }
+      ]
+    },
+    {
+      "id": "p321",
+      "name": "花田紫旭",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「古今和歌集巻第一春歌上」・「富士を仰ぐ」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「古今和歌集巻第一春歌上」花田紫旭（YouTube）",
+          "url": "https://www.youtube.com/watch?v=wWKCPSHIX7U"
+        }
+      ]
+    },
+    {
+      "id": "p322",
+      "name": "白神信子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール決勝大会 出場"
+      ],
+      "school": "",
+      "profile": "「楠公子に訣るるの図に題す」・「静夜思」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「楠公子に訣るるの図に題す」白神信子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=tDjyJR4bMYw"
+        }
+      ]
+    },
+    {
+      "id": "p323",
+      "name": "竹川心彩",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール決勝大会 出場"
+      ],
+      "school": "",
+      "profile": "「菊花」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「菊花」竹川心彩（YouTube）",
+          "url": "https://www.youtube.com/watch?v=NtxKk3Kshd4"
+        }
+      ]
+    },
+    {
+      "id": "p324",
+      "name": "福永瀧霊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "大分県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "淡窓伝光霊流日本詩道会",
+      "profile": "「花を惜しむ」・「オホツクの」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「花を惜しむ」福永瀧霊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=T9ma4LJaEE0"
+        }
+      ]
+    },
+    {
+      "id": "p325",
+      "name": "山地好信",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「海に泛ぶ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「海に泛ぶ」山地好信（YouTube）",
+          "url": "https://www.youtube.com/watch?v=HQuj7S663Lo"
+        }
+      ]
+    },
+    {
+      "id": "p326",
+      "name": "藤井真美",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「楠公子に訣るるの図に題す」・「菊花」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「楠公子に訣るるの図に題す」藤井真美（YouTube）",
+          "url": "https://www.youtube.com/watch?v=TNApm51oihM"
+        }
+      ]
+    },
+    {
+      "id": "p327",
+      "name": "肥後玉翠",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "玉翠流 宗家（2001年時点）"
+      ],
+      "school": "玉翠流",
+      "profile": "「松島」・「出つる日の雪のうちに」・「春日山懐古」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「松島」肥後玉翠（YouTube）",
+          "url": "https://www.youtube.com/watch?v=gG0yjdJOzFk"
+        }
+      ]
+    },
+    {
+      "id": "p328",
+      "name": "髙橋恵子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「望湖楼酔書」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「望湖楼酔書」髙橋恵子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=8wDhTUIeAu0"
+        }
+      ]
+    },
+    {
+      "id": "p329",
+      "name": "山田守",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「山中問答」・「芙蓉楼にて辛漸を送る」・「秋思」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山中問答」山田守（YouTube）",
+          "url": "https://www.youtube.com/watch?v=eRTgwGPRSo8"
+        }
+      ]
+    },
+    {
+      "id": "p330",
+      "name": "橋本芳玉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「熊本城」・「鵯越え」・「桂林荘雑詠諸生に示す」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「熊本城」橋本芳玉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=4OOZjmqXLys"
+        }
+      ]
+    },
+    {
+      "id": "p331",
+      "name": "中村利江子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「春暁」・「桜祠に遊ぶ」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春暁」中村利江子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=SXoT-amvPSA"
+        }
+      ]
+    },
+    {
+      "id": "p332",
+      "name": "綿谷未由子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「蘇台覧古」・「海を望む」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「蘇台覧古」綿谷未由子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=-_G0dPQKUUo"
+        }
+      ]
+    },
+    {
+      "id": "p333",
+      "name": "中西錦陽",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「白虎隊」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「白虎隊」中西錦陽（YouTube）",
+          "url": "https://www.youtube.com/watch?v=OeiDwo5Qvx4"
+        }
+      ]
+    },
+    {
+      "id": "p334",
+      "name": "鈴木鶴玲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「和歌 くもりなき」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「和歌 くもりなき」鈴木鶴玲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=6P4LS82ZrmY"
+        }
+      ]
+    },
+    {
+      "id": "p335",
+      "name": "米谷吟鵬",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「月」・「和歌 白鳥は」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「月」米谷吟鵬（YouTube）",
+          "url": "https://www.youtube.com/watch?v=BAUE19b1I3c"
+        }
+      ]
+    },
+    {
+      "id": "p336",
+      "name": "高橋匠摂",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「和歌 春の夜の」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「和歌 春の夜の」高橋匠摂（YouTube）",
+          "url": "https://www.youtube.com/watch?v=osBsA_rD38M"
+        }
+      ]
+    },
+    {
+      "id": "p337",
+      "name": "藤田錦信",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「九月十日」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「九月十日」藤田錦信（YouTube）",
+          "url": "https://www.youtube.com/watch?v=8Z0WdXNfu7c"
+        }
+      ]
+    },
+    {
+      "id": "p338",
+      "name": "平石真凰",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「涼州詞」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「涼州詞」平石真凰（YouTube）",
+          "url": "https://www.youtube.com/watch?v=jX2fvFuCpno"
+        }
+      ]
+    },
+    {
+      "id": "p339",
+      "name": "藤原摂楠",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "兵庫県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "摂楠流",
+      "profile": "「鍾山即事」・「蝦夷竹枝その二」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に兵庫県吟剣詩舞道総連盟の副会長として掲載。",
+      "links": [
+        {
+          "label": "「鍾山即事」藤原摂楠（YouTube）",
+          "url": "https://www.youtube.com/watch?v=PUBSwYrpP2g"
+        }
+      ]
+    },
+    {
+      "id": "p340",
+      "name": "河田神泉",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "岡山県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "哲泉流日本吟詠協会",
+      "profile": "「甲斐途上」・「和歌 秋の山」・「和歌 山ふかみ」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に岡山県吟剣詩舞道総連盟の会長・哲泉流日本吟詠協会の理事として掲載。",
+      "links": [
+        {
+          "label": "「甲斐途上」河田神泉（YouTube）",
+          "url": "https://www.youtube.com/watch?v=FMYRHaSrcLU"
+        }
+      ]
+    },
+    {
+      "id": "p341",
+      "name": "宮田実龍",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "竜吟流実竜吟詠会 宗家・会長（2001年時点）"
+      ],
+      "school": "竜吟流実竜吟詠会",
+      "profile": "「山間の秋夜」・「余生」・「出郷の作」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「山間の秋夜」宮田実龍（YouTube）",
+          "url": "https://www.youtube.com/watch?v=bvd7CKrS-6g"
+        }
+      ]
+    },
+    {
+      "id": "p342",
+      "name": "山中梅鈴",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "熊本県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「春流」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に熊本県吟剣詩舞道総連盟の副理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春流」山中梅鈴（YouTube）",
+          "url": "https://www.youtube.com/watch?v=DLoMxGlwklo"
+        }
+      ]
+    },
+    {
+      "id": "p343",
+      "name": "渡辺吟水",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「花朝澱江を下る」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「花朝澱江を下る」渡辺吟水（YouTube）",
+          "url": "https://www.youtube.com/watch?v=B6LoIayDBNU"
+        }
+      ]
+    },
+    {
+      "id": "p344",
+      "name": "東瑞",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール決勝大会 出場"
+      ],
+      "school": "",
+      "profile": "「春夜」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春夜」東瑞（YouTube）",
+          "url": "https://www.youtube.com/watch?v=mhau9b-zfxo"
+        }
+      ]
+    },
+    {
+      "id": "p345",
+      "name": "八島紫海",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "紫海流日本峰秀吟詩会 宗家・会長（2001年時点）"
+      ],
+      "school": "紫海流日本峰秀吟詩会",
+      "profile": "「志を言う」・「竹里館」・「富士山」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「志を言う」八島紫海（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ChKPGj9tb5Q"
+        }
+      ]
+    },
+    {
+      "id": "p346",
+      "name": "日置彩峰",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "吟道彩峰流 宗家（2002年時点）"
+      ],
+      "school": "吟道彩峰流",
+      "profile": "「舟中子規を聞く」・「事に感ず」などの吟詠が公開されている。月刊『吟剣詩舞』2002年12月号に掲載。",
+      "links": [
+        {
+          "label": "「舟中子規を聞く」日置彩峰（YouTube）",
+          "url": "https://www.youtube.com/watch?v=E_HkN23knDo"
+        }
+      ]
+    },
+    {
+      "id": "p347",
+      "name": "和田彩楓",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "北辰神明流修箔会 副会長（2001年時点）"
+      ],
+      "school": "北辰神明流修箔会",
+      "profile": "「桜祠に遊ぶ」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「桜祠に遊ぶ」和田彩楓（YouTube）",
+          "url": "https://www.youtube.com/watch?v=oFmUlG45A1g"
+        }
+      ]
+    },
+    {
+      "id": "p348",
+      "name": "竹内芳子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「桶狭間を過ぐ」・「涼州詞」・「暁に発す」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「桶狭間を過ぐ」竹内芳子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=dELy-ElpVdw"
+        }
+      ]
+    },
+    {
+      "id": "p349",
+      "name": "石田義則",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール決勝大会 出場"
+      ],
+      "school": "",
+      "profile": "「桶狭間を過ぐ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「桶狭間を過ぐ」石田義則（YouTube）",
+          "url": "https://www.youtube.com/watch?v=GCARUHG7_2w"
+        }
+      ]
+    },
+    {
+      "id": "p350",
+      "name": "荒﨑有紀江",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール決勝大会 出場"
+      ],
+      "school": "",
+      "profile": "「赤馬が関舟中の作」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「赤馬が関舟中の作」荒﨑有紀江（YouTube）",
+          "url": "https://www.youtube.com/watch?v=mGcqub8cSmY"
+        }
+      ]
+    },
+    {
+      "id": "p351",
+      "name": "荒瀬龍鳳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "徳島県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「早に白帝城を発す」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に徳島県吟剣詩舞道総連盟の副理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「早に白帝城を発す」荒瀬龍鳳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=cMq0Q_KBVlo"
+        }
+      ]
+    },
+    {
+      "id": "p352",
+      "name": "松岡萠洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "東京都",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「胡隠君を尋ぬ」・「涼州詞」・「山の夜」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に東京都吟剣詩舞道総連盟の役員として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「胡隠君を尋ぬ」松岡萠洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=62VawzgZCAg"
+        }
+      ]
+    },
+    {
+      "id": "p353",
+      "name": "宮本浩風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "香川県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「夜墨水を下る」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に香川県吟剣詩舞道総連盟の事務局次長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「夜墨水を下る」宮本浩風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=J-86CfnFNSM"
+        }
+      ]
+    },
+    {
+      "id": "p354",
+      "name": "染田璋洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「事に感ず」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「事に感ず」染田璋洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=FVf3Ufwu67E"
+        }
+      ]
+    },
+    {
+      "id": "p355",
+      "name": "上林菖公",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "奈良県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「桂林荘雑詠諸生に示す」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に奈良県吟剣詩舞道総連盟の事務局次長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「桂林荘雑詠諸生に示す」上林菖公（YouTube）",
+          "url": "https://www.youtube.com/watch?v=-axe8UcsLDU"
+        }
+      ]
+    },
+    {
+      "id": "p356",
+      "name": "中谷将鳳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「寒梅」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「寒梅」中谷将鳳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=P6FqiST4ZCU"
+        }
+      ]
+    },
+    {
+      "id": "p357",
+      "name": "植松摂志",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「舟中子規を聞く」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「舟中子規を聞く」植松摂志（YouTube）",
+          "url": "https://www.youtube.com/watch?v=-JRd2p4m6MI"
+        }
+      ]
+    },
+    {
+      "id": "p358",
+      "name": "久保田信風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "岐阜県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「養老瀑泉」・「立山を望む」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に岐阜県吟剣詩舞道総連盟の理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「養老瀑泉」久保田信風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=CCqPHbmy5Ek"
+        }
+      ]
+    },
+    {
+      "id": "p359",
+      "name": "志塚心彰",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "心彰流 二代目宗家（2003年襲名）"
+      ],
+      "school": "心彰流",
+      "profile": "「時に憩う」・「寒梅」などの吟詠が公開されている。金井心彰初代宗家のあとを継ぎ、志塚心鵬から改名して二代目宗家となったことが月刊『吟剣詩舞』2003年の記事で紹介された。",
+      "links": [
+        {
+          "label": "「時に憩う」志塚心彰（YouTube）",
+          "url": "https://www.youtube.com/watch?v=hRXl400DZBo"
+        }
+      ]
+    },
+    {
+      "id": "p360",
+      "name": "小松大獅",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "山梨県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「時に憩う」・「甲斐の客中」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に山梨県吟剣詩舞道総連盟の理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「時に憩う」小松大獅（YouTube）",
+          "url": "https://www.youtube.com/watch?v=bDTWEJBtR_Q"
+        }
+      ]
+    },
+    {
+      "id": "p361",
+      "name": "平形鴻成",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "吟道鴻成流 宗家（2001年時点）"
+      ],
+      "school": "吟道鴻成流",
+      "profile": "「獄中の作」・「漫述」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「獄中の作」平形鴻成（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Un5Epj-AjYo"
+        }
+      ]
+    },
+    {
+      "id": "p362",
+      "name": "野中秀鳳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "高知県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「酔うて祝融峰を下る」・「獄中の作」・「黄鶴楼にて孟浩然の広陵に之くを送る」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に高知県吟剣詩舞道総連盟の副理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「酔うて祝融峰を下る」野中秀鳳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ZiCDOT2uXQY"
+        }
+      ]
+    },
+    {
+      "id": "p363",
+      "name": "神薗岳心",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「偶感」・「胡隠君を尋ぬ」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「偶感」神薗岳心（YouTube）",
+          "url": "https://www.youtube.com/watch?v=MSvl4YZ1ODc"
+        }
+      ]
+    },
+    {
+      "id": "p364",
+      "name": "松岡吟琇",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「絶句」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「絶句」松岡吟琇（YouTube）",
+          "url": "https://www.youtube.com/watch?v=7TdlGpAvX98"
+        }
+      ]
+    },
+    {
+      "id": "p365",
+      "name": "八代光霊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「桂林荘雑詠諸生に示す」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「桂林荘雑詠諸生に示す」八代光霊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Ke8JcTfQoj0"
+        }
+      ]
+    },
+    {
+      "id": "p366",
+      "name": "森川精修",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "岳精流日本吟院 副幹事長（2001年時点）"
+      ],
+      "school": "岳精流日本吟院",
+      "profile": "「胡隠君を尋ぬ」・「春夜」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「胡隠君を尋ぬ」森川精修（YouTube）",
+          "url": "https://www.youtube.com/watch?v=8Pu0BwRENv8"
+        }
+      ]
+    },
+    {
+      "id": "p367",
+      "name": "武田禧洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "愛知県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「楠公子に訣るるの図に題す」・「春日山懐古」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に愛知県吟剣詩舞道総連盟の副理事長・事務局長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「楠公子に訣るるの図に題す」武田禧洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Fu-zKl0vd4s"
+        }
+      ]
+    },
+    {
+      "id": "p368",
+      "name": "廣重光風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "山口県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「辞世」・「壇の浦夜泊」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に山口県吟剣詩舞道総連盟の常任理事として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「辞世」廣重光風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=JdWuX6QqGew"
+        }
+      ]
+    },
+    {
+      "id": "p369",
+      "name": "益中鵬山",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "熊本県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「汪倫に贈る」・「楠公を詠ず」・「九月十日」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に熊本県吟剣詩舞道総連盟の役員として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「汪倫に贈る」益中鵬山（YouTube）",
+          "url": "https://www.youtube.com/watch?v=OTrdMiaaY9o"
+        }
+      ]
+    },
+    {
+      "id": "p370",
+      "name": "井上游洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "岡山県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「弘道館に梅花を賞す」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に岡山県吟剣詩舞道総連盟の常任理事として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「弘道館に梅花を賞す」井上游洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=MBYSK9b68sc"
+        }
+      ]
+    },
+    {
+      "id": "p371",
+      "name": "高谷光風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「子規を聞く」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「子規を聞く」高谷光風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=6jO5vxPug8g"
+        }
+      ]
+    },
+    {
+      "id": "p372",
+      "name": "伊藤晃績",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "福岡県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「鹿柴」・「舟中子規を聞く」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に福岡県吟剣詩舞道総連盟の理事として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「鹿柴」伊藤晃績（YouTube）",
+          "url": "https://www.youtube.com/watch?v=P58s7C7b8f8"
+        }
+      ]
+    },
+    {
+      "id": "p373",
+      "name": "為広泰鈴",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「山行」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山行」為広泰鈴（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Vuq947OE0JE"
+        }
+      ]
+    },
+    {
+      "id": "p374",
+      "name": "甲斐光櫻子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「山行同志に示す」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山行同志に示す」甲斐光櫻子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=MKLaLNr5558"
+        }
+      ]
+    },
+    {
+      "id": "p375",
+      "name": "古賀鶯凰",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「漢江」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「漢江」古賀鶯凰（YouTube）",
+          "url": "https://www.youtube.com/watch?v=1VfWK5DYLE8"
+        }
+      ]
+    },
+    {
+      "id": "p376",
+      "name": "粥川翔風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「花を惜しむ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「花を惜しむ」粥川翔風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=2xy9NFukfiQ"
+        }
+      ]
+    },
+    {
+      "id": "p377",
+      "name": "坪内浤洲",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「雁を聞く」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「雁を聞く」坪内浤洲（YouTube）",
+          "url": "https://www.youtube.com/watch?v=wX6atvtRnvk"
+        }
+      ]
+    },
+    {
+      "id": "p378",
+      "name": "吉見芳蘭",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "東京都",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「和歌 家ごとに」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に東京都吟剣詩舞道総連盟の副理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「和歌 家ごとに」吉見芳蘭（YouTube）",
+          "url": "https://www.youtube.com/watch?v=nY3VRx5HvDY"
+        }
+      ]
+    },
+    {
+      "id": "p379",
+      "name": "梶凰映",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「蝦夷竹枝その一」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「蝦夷竹枝その一」梶凰映（YouTube）",
+          "url": "https://www.youtube.com/watch?v=RH6kEh4pPLk"
+        }
+      ]
+    },
+    {
+      "id": "p380",
+      "name": "日枝師鵬",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "朝翠流朝翠会 副理事長（2001年時点）"
+      ],
+      "school": "朝翠流朝翠会",
+      "profile": "「楠公子に訣るるの図に題す」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「楠公子に訣るるの図に題す」日枝師鵬（YouTube）",
+          "url": "https://www.youtube.com/watch?v=dhapA2pMXGw"
+        }
+      ]
+    },
+    {
+      "id": "p381",
+      "name": "中山賢風",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「中庸」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「中庸」中山賢風（YouTube）",
+          "url": "https://www.youtube.com/watch?v=My0FKRw_a5I"
+        }
+      ]
+    },
+    {
+      "id": "p382",
+      "name": "松岡吟秀",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「花に対して月を見る」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「花に対して月を見る」松岡吟秀（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Rr0zLfMl3PU"
+        }
+      ]
+    },
+    {
+      "id": "p383",
+      "name": "大場岳正",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "奈良県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「桜祠に遊ぶ」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に奈良県吟剣詩舞道総連盟の企画部長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「桜祠に遊ぶ」大場岳正（YouTube）",
+          "url": "https://www.youtube.com/watch?v=boJMLZUyuY8"
+        }
+      ]
+    },
+    {
+      "id": "p384",
+      "name": "山口岳政",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「中庸」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「中庸」山口岳政（YouTube）",
+          "url": "https://www.youtube.com/watch?v=wtvs78qSCJk"
+        }
+      ]
+    },
+    {
+      "id": "p385",
+      "name": "尾池國都",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「千島慕情」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「千島慕情」尾池國都（YouTube）",
+          "url": "https://www.youtube.com/watch?v=kdQMnLErLI8"
+        }
+      ]
+    },
+    {
+      "id": "p386",
+      "name": "伊東鶯伸",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「河内路上」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「河内路上」伊東鶯伸（YouTube）",
+          "url": "https://www.youtube.com/watch?v=j_bKXPJ6uhQ"
+        }
+      ]
+    },
+    {
+      "id": "p387",
+      "name": "大村堤岳",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「芳野に遊ぶ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「芳野に遊ぶ」大村堤岳（YouTube）",
+          "url": "https://www.youtube.com/watch?v=fl1o9h4qLMI"
+        }
+      ]
+    },
+    {
+      "id": "p388",
+      "name": "足立育城",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "滋賀県",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「諸生と月を見る」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に滋賀県吟剣詩舞道総連盟の事務局次長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「諸生と月を見る」足立育城（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ViJ9GV2hxMQ"
+        }
+      ]
+    },
+    {
+      "id": "p389",
+      "name": "佐藤岳稜",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「黒田武士」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「黒田武士」佐藤岳稜（YouTube）",
+          "url": "https://www.youtube.com/watch?v=JG3XdsjnxfY"
+        }
+      ]
+    },
+    {
+      "id": "p390",
+      "name": "岡内嶺蒼",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「芳野懐古」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「芳野懐古」岡内嶺蒼（YouTube）",
+          "url": "https://www.youtube.com/watch?v=BwCiLX7LLEs"
+        }
+      ]
+    },
+    {
+      "id": "p391",
+      "name": "阿部錦蒼",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「春夜」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春夜」阿部錦蒼（YouTube）",
+          "url": "https://www.youtube.com/watch?v=jX97JAmY7sM"
+        }
+      ]
+    },
+    {
+      "id": "p392",
+      "name": "渡辺秀翔",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「汪倫に贈る」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「汪倫に贈る」渡辺秀翔（YouTube）",
+          "url": "https://www.youtube.com/watch?v=pff9aWNuDqM"
+        }
+      ]
+    },
+    {
+      "id": "p393",
+      "name": "田中水緑",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「金剛山」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「金剛山」田中水緑（YouTube）",
+          "url": "https://www.youtube.com/watch?v=qyEjUAZ4r_g"
+        }
+      ]
+    },
+    {
+      "id": "p394",
+      "name": "米田紫潤",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「長城」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「長城」米田紫潤（YouTube）",
+          "url": "https://www.youtube.com/watch?v=P6BXyfCupr4"
+        }
+      ]
+    },
+    {
+      "id": "p395",
+      "name": "梶原志麗",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 入選"
+      ],
+      "school": "",
+      "profile": "全国少壮吟詠家審査コンクール決選大会の入選者として、全国名流吟剣詩舞道大会に出場した。「月夜三叉口に舟を泛ぶ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「月夜三叉口に舟を泛ぶ」梶原志麗（YouTube）",
+          "url": "https://www.youtube.com/watch?v=khINSe5_SkY"
+        }
+      ]
+    },
+    {
+      "id": "p396",
+      "name": "大木岳扇",
+      "kana": "",
+      "shosoTerm": 24,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士（第二十四期）"
+      ],
+      "school": "",
+      "profile": "日本吟剣詩舞振興会認定の第二十四期少壮吟士。「新正口号」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「新正口号」大木岳扇（YouTube）",
+          "url": "https://www.youtube.com/watch?v=AaCRmZGna1w"
+        }
+      ]
+    },
+    {
+      "id": "p397",
+      "name": "工藤信霊",
+      "kana": "",
+      "shosoTerm": 11,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士（第十一期）"
+      ],
+      "school": "",
+      "profile": "日本吟剣詩舞振興会認定の第十一期少壮吟士。「烏帽子」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「烏帽子」工藤信霊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=m0V0Dnyfl7o"
+        }
+      ]
+    },
+    {
+      "id": "p398",
+      "name": "山本賀陽",
+      "kana": "",
+      "shosoTerm": 10,
+      "prefecture": "広島県",
+      "titles": [
+        "少壮吟士（第十期）"
+      ],
+      "school": "",
+      "profile": "日本吟剣詩舞振興会認定の第十期少壮吟士。「音戸瀬戸公園」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に広島県吟剣詩舞道総連盟の常任理事として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「音戸瀬戸公園」山本賀陽（YouTube）",
+          "url": "https://www.youtube.com/watch?v=23pMFjbVUsA"
+        }
+      ]
+    },
+    {
+      "id": "p399",
+      "name": "幡地滄月",
+      "kana": "",
+      "shosoTerm": 7,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士（第七期）"
+      ],
+      "school": "関西吟詩文化協会",
+      "profile": "日本吟剣詩舞振興会認定の第七期少壮吟士。「俊寛慟哭」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「俊寛慟哭」幡地滄月（YouTube）",
+          "url": "https://www.youtube.com/watch?v=oD0A4IJafLg"
+        }
+      ]
+    },
+    {
+      "id": "p400",
+      "name": "丸山隆楓",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本詩吟隆楓流隆楓会 二代宗家・会長（2001年時点）"
+      ],
+      "school": "日本詩吟隆楓流隆楓会",
+      "profile": "「まさに小梅に徒らんとし吾妻橋畔を過ぎ感有り」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「まさに小梅に徒らんとし吾妻橋畔を過ぎ感有り」丸山隆楓（YouTube）",
+          "url": "https://www.youtube.com/watch?v=GBucuX4gY5Q"
+        }
+      ]
+    },
+    {
+      "id": "p401",
+      "name": "河野鶴馨",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「秋思」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「秋思」河野鶴馨（YouTube）",
+          "url": "https://www.youtube.com/watch?v=U-q51IH7PYE"
+        }
+      ]
+    },
+    {
+      "id": "p402",
+      "name": "菊池吟正",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "東京都",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「半夜」の吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に東京都吟剣詩舞道総連盟の副理事長として掲載されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「半夜」菊池吟正（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Lrt4dnpnQ_I"
+        }
+      ]
+    },
+    {
+      "id": "p403",
+      "name": "清水照鵬",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "朝翠流照鵬吟詠会 会長（2001年時点）"
+      ],
+      "school": "朝翠流照鵬吟詠会",
+      "profile": "「春風」・「絵の島」などの吟詠が公開されている。月刊『吟剣詩舞』2001年1月号に掲載。",
+      "links": [
+        {
+          "label": "「春風」清水照鵬（YouTube）",
+          "url": "https://www.youtube.com/watch?v=jVFkPOYA5Fk"
+        }
+      ]
+    },
+    {
+      "id": "p404",
+      "name": "林鳳俊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「勧学」・「将に東遊せんとして壁に題す」・「甲斐の客中」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「勧学」林鳳俊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Xg_TNcruEqw"
+        }
+      ]
+    },
+    {
+      "id": "p405",
+      "name": "長岡吟峰",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「山中問答」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「山中問答」長岡吟峰（YouTube）",
+          "url": "https://www.youtube.com/watch?v=nyAUiUlo4Qo"
+        }
+      ]
+    },
+    {
+      "id": "p406",
+      "name": "牧野笙山",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "日本吟剣詩舞振興会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「時に憩う」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「時に憩う」牧野笙山（YouTube）",
+          "url": "https://www.youtube.com/watch?v=QCPI4suNk0I"
+        }
+      ]
+    },
+    {
+      "id": "p407",
+      "name": "奥山久美子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「述懐」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「述懐」奥山久美子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=w5raZj0Nzjo"
+        }
+      ]
+    },
+    {
+      "id": "p408",
+      "name": "山本和彦",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「大楠公」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「大楠公」山本和彦（YouTube）",
+          "url": "https://www.youtube.com/watch?v=z7k890Yz6r8"
+        }
+      ]
+    },
+    {
+      "id": "p409",
+      "name": "奥山瑛雅",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「城山」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「城山」奥山瑛雅（YouTube）",
+          "url": "https://www.youtube.com/watch?v=xE1N0L8jbz4"
+        }
+      ]
+    },
+    {
+      "id": "p410",
+      "name": "月足成月",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「川中島（不識庵機山を撃つの図に題す）」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「川中島（不識庵機山を撃つの図に題す）」月足成月（YouTube）",
+          "url": "https://www.youtube.com/watch?v=cK2YF65W3aQ"
+        }
+      ]
+    },
+    {
+      "id": "p411",
+      "name": "嶋﨑瑛簫",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「清平調詞その一」・「松」・「和歌 いにしへの」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「清平調詞その一」嶋﨑瑛簫（YouTube）",
+          "url": "https://www.youtube.com/watch?v=SziPTXKkymU"
+        }
+      ]
+    },
+    {
+      "id": "p412",
+      "name": "奥山夕雅",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「坂本龍馬を思う」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「坂本龍馬を思う」奥山夕雅（YouTube）",
+          "url": "https://www.youtube.com/watch?v=keLk2ZEmFTk"
+        }
+      ]
+    },
+    {
+      "id": "p413",
+      "name": "鷲見峰兎",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「貧交行」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「貧交行」鷲見峰兎（YouTube）",
+          "url": "https://www.youtube.com/watch?v=eoRiRPKZReI"
+        }
+      ]
+    },
+    {
+      "id": "p414",
+      "name": "吉村勝弘",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国吟詠コンクール 優勝"
+      ],
+      "school": "",
+      "profile": "「貧交行」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「貧交行」吉村勝弘（YouTube）",
+          "url": "https://www.youtube.com/watch?v=yg4wNY7JTwI"
+        }
+      ]
+    },
+    {
+      "id": "p415",
+      "name": "堀彩剡",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「楠河州の墳に謁して作有り」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「楠河州の墳に謁して作有り」堀彩剡（YouTube）",
+          "url": "https://www.youtube.com/watch?v=H5pIrnlPPx0"
+        }
+      ]
+    },
+    {
+      "id": "p416",
+      "name": "川田麻衣子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「和歌 ひさかたの」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「和歌 ひさかたの」川田麻衣子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Sh6Tqb4eWdw"
+        }
+      ]
+    },
+    {
+      "id": "p417",
+      "name": "源知菖",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「和歌 天の原」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「和歌 天の原」源知菖（YouTube）",
+          "url": "https://www.youtube.com/watch?v=G83IfpMWMpU"
+        }
+      ]
+    },
+    {
+      "id": "p418",
+      "name": "秋月奎翁",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「洞庭湖に遊ぶ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「洞庭湖に遊ぶ」秋月奎翁（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ovETA313hTw"
+        }
+      ]
+    },
+    {
+      "id": "p419",
+      "name": "加納奎穣",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「垓下の歌」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「垓下の歌」加納奎穣（YouTube）",
+          "url": "https://www.youtube.com/watch?v=NOoQuSFbnm8"
+        }
+      ]
+    },
+    {
+      "id": "p420",
+      "name": "奥山紅雅",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「壇の浦を過ぐ」・「中庸」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「壇の浦を過ぐ」奥山紅雅（YouTube）",
+          "url": "https://www.youtube.com/watch?v=spUlU7hOyEg"
+        }
+      ]
+    },
+    {
+      "id": "p421",
+      "name": "上野釣恵",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「弘道館に梅花を賞す」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「弘道館に梅花を賞す」上野釣恵（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Cn51zQgVJec"
+        }
+      ]
+    },
+    {
+      "id": "p422",
+      "name": "川田紅月",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「絶句」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「絶句」川田紅月（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Cp8YudFPvhM"
+        }
+      ]
+    },
+    {
+      "id": "p423",
+      "name": "高橋箏瑛",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「富士山」・「菊花」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「富士山」高橋箏瑛（YouTube）",
+          "url": "https://www.youtube.com/watch?v=GsG1ORQ5pZk"
+        }
+      ]
+    },
+    {
+      "id": "p424",
+      "name": "飯田快正",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「出塞行」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「出塞行」飯田快正（YouTube）",
+          "url": "https://www.youtube.com/watch?v=CGvXP7PBnFc"
+        }
+      ]
+    },
+    {
+      "id": "p425",
+      "name": "北尾慶萌",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「絶句」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「絶句」北尾慶萌（YouTube）",
+          "url": "https://www.youtube.com/watch?v=2YXwqzZ8v6s"
+        }
+      ]
+    },
+    {
+      "id": "p426",
+      "name": "衣松盛蕾",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「壇の浦を過ぐ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「壇の浦を過ぐ」衣松盛蕾（YouTube）",
+          "url": "https://www.youtube.com/watch?v=5scmD9AgbWQ"
+        }
+      ]
+    },
+    {
+      "id": "p427",
+      "name": "岡島彩鼓",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「京都東山」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「京都東山」岡島彩鼓（YouTube）",
+          "url": "https://www.youtube.com/watch?v=6BWnB7rr9J8"
+        }
+      ]
+    },
+    {
+      "id": "p428",
+      "name": "政安惠豊",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「舟中子規を聞く」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「舟中子規を聞く」政安惠豊（YouTube）",
+          "url": "https://www.youtube.com/watch?v=6WjS5ElJw3o"
+        }
+      ]
+    },
+    {
+      "id": "p429",
+      "name": "藤原兗晟",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「海を望む」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「海を望む」藤原兗晟（YouTube）",
+          "url": "https://www.youtube.com/watch?v=2wm2XeibNIU"
+        }
+      ]
+    },
+    {
+      "id": "p430",
+      "name": "中村尚瑛",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「壇の浦を過ぐ」・「嵐山に遊ぶ」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「壇の浦を過ぐ」中村尚瑛（YouTube）",
+          "url": "https://www.youtube.com/watch?v=JLkeceLS0wU"
+        }
+      ]
+    },
+    {
+      "id": "p431",
+      "name": "吉田鳳襄",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「出郷の作」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「出郷の作」吉田鳳襄（YouTube）",
+          "url": "https://www.youtube.com/watch?v=yW8hW356tos"
+        }
+      ]
+    },
+    {
+      "id": "p432",
+      "name": "小寺竜鵬",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「廬山の瀑布を望む」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「廬山の瀑布を望む」小寺竜鵬（YouTube）",
+          "url": "https://www.youtube.com/watch?v=RrK8Ul_Y6oo"
+        }
+      ]
+    },
+    {
+      "id": "p433",
+      "name": "箱田儒海",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「和歌 親思ふ」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「和歌 親思ふ」箱田儒海（YouTube）",
+          "url": "https://www.youtube.com/watch?v=JT8xIFpLUNg"
+        }
+      ]
+    },
+    {
+      "id": "p434",
+      "name": "古比谷唽子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「春日山懐古」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春日山懐古」古比谷唽子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=1jXWM_Dysic"
+        }
+      ]
+    },
+    {
+      "id": "p435",
+      "name": "中村尚儒",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "華洲会 公式チャンネル出演"
+      ],
+      "school": "",
+      "profile": "「磧中の作」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「磧中の作」中村尚儒（YouTube）",
+          "url": "https://www.youtube.com/watch?v=8et9PS0my4w"
+        }
+      ]
+    },
+    {
+      "id": "p436",
+      "name": "田村勇樹",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「近江八景」・「山行」・「夏日悟空上人の院に題するの詩」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「近江八景」田村勇樹（YouTube）",
+          "url": "https://www.youtube.com/watch?v=apeAzBikMbI"
+        }
+      ]
+    },
+    {
+      "id": "p437",
+      "name": "竹内彩",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「焦心録後に題す」・「奥羽道中」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「焦心録後に題す」竹内彩（YouTube）",
+          "url": "https://www.youtube.com/watch?v=FtnT6TZxUZU"
+        }
+      ]
+    },
+    {
+      "id": "p438",
+      "name": "赤松由紀",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「楠公を詠ず」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「楠公を詠ず」赤松由紀（YouTube）",
+          "url": "https://www.youtube.com/watch?v=rxS-Sf_K3bY"
+        }
+      ]
+    },
+    {
+      "id": "p439",
+      "name": "大山知己",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「夜墨水を下る」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「夜墨水を下る」大山知己（YouTube）",
+          "url": "https://www.youtube.com/watch?v=QJTDtXP-2cg"
+        }
+      ]
+    },
+    {
+      "id": "p440",
+      "name": "山中真理子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「前兵児の謡」・「楠公子に訣るるの図に題す」・「偶成」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「前兵児の謡」山中真理子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=BTV3ncneQpg"
+        }
+      ]
+    },
+    {
+      "id": "p441",
+      "name": "林明美",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「感懐」・「西宮秋怨」・「酒を勧む」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「感懐」林明美（YouTube）",
+          "url": "https://www.youtube.com/watch?v=5rarzuApEjQ"
+        }
+      ]
+    },
+    {
+      "id": "p442",
+      "name": "林綾香",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「生田に宿す」の吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「生田に宿す」林綾香（YouTube）",
+          "url": "https://www.youtube.com/watch?v=Y3X1WMZKqS4"
+        }
+      ]
+    },
+    {
+      "id": "p443",
+      "name": "今井美津子",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「奥羽道中」・「出郷の作」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「奥羽道中」今井美津子（YouTube）",
+          "url": "https://www.youtube.com/watch?v=ZoA37u9AlNw"
+        }
+      ]
+    },
+    {
+      "id": "p444",
+      "name": "石川和男",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「幽居即事」・「出郷の作」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「幽居即事」石川和男（YouTube）",
+          "url": "https://www.youtube.com/watch?v=_i0bSHZjak8"
+        }
+      ]
+    },
+    {
+      "id": "p445",
+      "name": "中野理恵",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "全国少壮吟詠家審査コンクール決選大会 出場"
+      ],
+      "school": "",
+      "profile": "「春風」・「初夏即事」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「春風」中野理恵（YouTube）",
+          "url": "https://www.youtube.com/watch?v=_CDz_DKV-N8"
+        }
+      ]
+    },
+    {
+      "id": "p446",
+      "name": "向山侑諒",
+      "kana": "",
+      "shosoTerm": null,
+      "prefecture": "",
+      "titles": [
+        "少壮吟士"
+      ],
+      "school": "",
+      "profile": "少壮吟士吟詠チャリティーリサイタルなど、少壮吟士の公演に出演している。「大楠公」・「偶成」などの吟詠が公開されている。（所属流派は未確認です）",
+      "links": [
+        {
+          "label": "「大楠公」向山侑諒（YouTube）",
+          "url": "https://www.youtube.com/watch?v=qLKMecTr-tE"
         }
       ]
     }
