@@ -57,7 +57,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ikitsugi",
     "gihou-tameru",
     "gihou-jigoe-uragoe",
-    "gihou-niku-sansoku"
+    "gihou-niku-sansoku",
+    "gihou-oukakumaku",
+    "gihou-aomuke"
   ],
   "sources": [
     {
@@ -130,6 +132,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "力みとの違い",
       "text": "肩、首、手に力が入っているなら、丹田ではなく全身で力んでいる。いったん息を吐き切ってやり直す。"
+    },
+    {
+      "heading": "入れるのは「力」ではなく「気」",
+      "text": "月刊「吟剣詩舞」の連載は、丹田に力を入れるという教え方は正確ではなく、意識を集めるのが正しいと説明している。力むと体が固まり、響かなくなる。"
+    },
+    {
+      "heading": "りんごを思い浮かべる",
+      "text": "下腹に大きなりんごを入れたつもりになり、それをだんだん小さくして、最後は一つの点にする。その点が土踏まずの真上に来るように立つ。踏ん張らなくても、押されて動かない立ち方になるという。"
     }
   ],
   "fields": {
@@ -151,7 +161,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-brake",
     "gihou-renzoku",
     "gihou-shijou-hyougen",
-    "gihou-ginjidashi"
+    "gihou-ginjidashi",
+    "gihou-rikimi",
+    "gihou-oukakumaku",
+    "gihou-isu-seiza"
   ],
   "sources": [
     {
@@ -177,12 +190,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/gftftnyw",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第7回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00560/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第5回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00558/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-jigoe-uragoe",
@@ -230,7 +255,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-koe-wo-haru",
     "gihou-kyoumei",
     "gihou-uragoe-naosu",
-    "gihou-shiginrashii-koe"
+    "gihou-shiginrashii-koe",
+    "gihou-uraomote"
   ],
   "sources": [
     {
@@ -296,6 +322,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "練習と本番を分ける",
       "text": "口を大きく開ける練習は、発声の土台づくりのため。本番では、詩に合う明るさや深さに調整する。"
+    },
+    {
+      "heading": "「ア」は開けすぎない",
+      "text": "はっきり言おうとして口を開けすぎると、のどが狭まり、かえって硬い声になる。月刊「吟剣詩舞」の連載は、あくびが出る一歩手前、穏やかな笑顔くらいの力加減をすすめている。"
     }
   ],
   "fields": {
@@ -318,7 +348,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-kuchi",
     "gihou-koe-komoru",
     "gihou-hagyou",
-    "gihou-bidakuon"
+    "gihou-bidakuon",
+    "gihou-boin-junban"
   ],
   "sources": [
     {
@@ -338,12 +369,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13997/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第19回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00720/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-kassetsu-renshu",
@@ -384,7 +421,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-boin-shiin-hatsuon",
     "gihou-junbi-undo",
     "gihou-kuchi",
-    "gihou-renshu-kumitate"
+    "gihou-renshu-kumitate",
+    "gihou-boin-junban",
+    "gihou-haretsuon"
   ],
   "sources": [
     {
@@ -438,6 +477,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "受診の目安",
       "text": "声のかすれが数週間続く、痛みがある、飲み込みにくい。そんなときは自分で判断せず、耳鼻咽喉科で診てもらう。"
+    },
+    {
+      "heading": "昔からの養生",
+      "text": "日本詩吟学院の「吟道奥義抄」に載る木村岳風の教えは、次のとおり。\n・毎日3〜5分でよいので、決まった発声をする\n・声帯を疲れさせない\n・うがいをする\n・声を使う前後は、酒、たばこ、辛い物、塩辛い物、熱い湯を避ける"
+    },
+    {
+      "heading": "食事の時間",
+      "text": "同じ教えでは、食後30分以内に大きな声で吟じるのは避け、少しおなかがすいたくらいがよいとされる。空腹で気分が悪くなる人は、軽く食べて時間を空ける。"
     }
   ],
   "fields": {
@@ -455,7 +502,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-koe-kasure",
     "gihou-straw",
     "gihou-koe-karei",
-    "gihou-renzoku"
+    "gihou-renzoku",
+    "gihou-koe-yasumu"
   ],
   "sources": [
     {
@@ -475,12 +523,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://note.com/shigispel/n/n8993058a9cd3",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-koe-wo-haru",
@@ -515,6 +569,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "息は足りているか",
       "text": "歌うことに気を取られると、吸うのを忘れやすい。声を出す前に、おなかへ息が入ったかを確かめる。"
+    },
+    {
+      "heading": "「おーい」と呼びかける",
+      "text": "ナチュラル詩吟教室は、遠くの人を呼び止めるつもりで、手を振りながら「おーい」と声を出す方法をすすめている。響かせ方を考えるより先に、届く声が出やすい。"
+    },
+    {
+      "heading": "前へ出すほど、体は後ろへ引かれる",
+      "text": "強い声を出すと、体は後ろへ押される。月刊「吟剣詩舞」の連載は、ひざにゆとりを持たせ、わずかに前へ構えて支えるよう説明している。"
     }
   ],
   "fields": {
@@ -536,7 +598,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-tameru",
     "gihou-jigoe-uragoe",
     "gihou-nodo-care",
-    "gihou-yokuaru-shippai"
+    "gihou-yokuaru-shippai",
+    "gihou-karada-kyoumei",
+    "gihou-tsuyoi-dedashi"
   ],
   "sources": [
     {
@@ -550,12 +614,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/bfkwowku",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "詩吟がうまくなるには〜『大声のすすめ』編（ナチュラル詩吟教室）",
+      "url": "https://natural-shigin.com/column/oogoenosusume/",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第11回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00564/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-yuri",
@@ -687,7 +763,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-yuri",
     "gihou-yoin",
     "gihou-hiki",
-    "gihou-kuchi"
+    "gihou-kuchi",
+    "gihou-boin-kuzure"
   ],
   "sources": [
     {
@@ -753,7 +830,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-massugu",
     "gihou-tome",
     "gihou-boin-shiin-hatsuon",
-    "gihou-fushimawashi"
+    "gihou-fushimawashi",
+    "gihou-hikioto"
   ],
   "sources": [
     {
@@ -842,7 +920,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-brake",
     "gihou-atamadashi",
     "gihou-bidakuon",
-    "gihou-ginjidashi"
+    "gihou-ginjidashi",
+    "gihou-namari",
+    "gihou-yokuyou"
   ],
   "sources": [
     {
@@ -920,6 +1000,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "間は休みではない",
       "text": "声が止まっている間も、次の言葉の口の形と気持ちを用意する。力が抜けると、聴く人にも「休んだ」と伝わる。"
+    },
+    {
+      "heading": "ふさわしい間は一つ",
+      "text": "日本詩吟学院の「吟道奥義抄」は、間は長すぎても短すぎてもいけず、その場にもっとも合う間は一つしかないと説く。頭で数えるのではなく、くり返して体に入れる。"
+    },
+    {
+      "heading": "声のない所も吟のうち",
+      "text": "同じ資料は、声を出していない時間は休みではないと戒めている。"
     }
   ],
   "fields": {
@@ -940,7 +1028,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-jiyuu-rhythm",
     "gihou-kotobahakobi",
     "gihou-iren",
-    "gihou-tehon"
+    "gihou-tehon",
+    "yougo-zanshin"
   ],
   "sources": [
     {
@@ -972,12 +1061,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/wp8dwprg",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-yoin",
@@ -1031,7 +1126,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-iren",
     "gihou-tome",
     "gihou-yuriotoshi",
-    "gihou-yuri"
+    "gihou-yuri",
+    "gihou-yoin-yonshu",
+    "yougo-zanshin"
   ],
   "sources": [
     {
@@ -1084,6 +1181,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "一つに決めきらない",
       "text": "最高の本数に加えて、1本下と2本下でも吟じられると、詩や体調に合わせられる。"
+    },
+    {
+      "heading": "低い声の人も気後れしなくてよい",
+      "text": "舩川利夫氏は、高い声が出なければ一流でない、という雰囲気に疑問を投げかけている。高い声は目立ちやすいが、よい吟は無理なく気持ちよく出る高さから生まれる、という考えである。"
     }
   ],
   "fields": {
@@ -1106,7 +1207,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-koe-karei",
     "gihou-conductor-nashi",
     "taikai-gougin-honsu",
-    "gihou-yokuaru-shippai"
+    "gihou-yokuaru-shippai",
+    "gihou-hikui-oto"
   ],
   "sources": [
     {
@@ -1144,12 +1246,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2884/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第44回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00661/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-conductor",
@@ -1301,6 +1409,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "声を出せない日にも",
       "text": "小さな声でもできる。のどを休めたい日や、夜の練習にも向いている。"
+    },
+    {
+      "heading": "素読百回",
+      "text": "岳精流の吟者は、ブログで「素読100回」をすすめている。回数だけを追わず、詩の意味を思い浮かべ、アクセントに気をつけ、吟じるときと同じ区切りで読むのがこつだという。"
     }
   ],
   "fields": {
@@ -1320,7 +1432,11 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-nionsetsu-ippaku",
     "gihou-renshu-kumitate",
     "gihou-brake",
-    "taikai-toujitsu"
+    "taikai-toujitsu",
+    "gihou-kirikata",
+    "gihou-yokuyou",
+    "gihou-utau-ginjiru",
+    "yougo-katarimono"
   ],
   "sources": [
     {
@@ -1346,12 +1462,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13997/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "素読と鼻濁音（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2016/07/blog-post.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    },
+    {
+      "title": "絶句と素読（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2015/07/blog-post.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-ontei-renshu",
@@ -1407,7 +1535,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-honsu-zure",
     "gihou-onkan",
     "gihou-rokuon-jiko-bunseki",
-    "gihou-yokuaru-shippai"
+    "gihou-yokuaru-shippai",
+    "gihou-boin-junban"
   ],
   "sources": [
     {
@@ -1466,6 +1595,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "声の質は真似ない",
       "text": "真似たいのは節と間であって、先生の声そのものではない。のどを作って似せると、癖だけが残りやすい。"
+    },
+    {
+      "heading": "言葉より先に、語尾の長さをまねる",
+      "text": "ナチュラル詩吟教室のコラムは、耳が言葉に向きがちなので、まず語尾の節をよく聴くようすすめている。\n・一節だけを選び、のばす長さと揺らす長さを数える\n・手本と一緒に吟じる\n・手本を消して吟じ、終わる時を比べる\n長さがぴったり合うまでくり返すと、詩吟の間合いが身につくという。"
     }
   ],
   "fields": {
@@ -1484,7 +1617,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-nhk-housou",
     "gihou-tehon",
     "gihou-onkan",
-    "gihou-hiki"
+    "gihou-hiki",
+    "gihou-shoso-renshu"
   ],
   "sources": [
     {
@@ -1498,12 +1632,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-1869/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "詩吟が上手くなる練習方法〜耳コピ編（ナチュラル詩吟教室）",
+      "url": "https://natural-shigin.com/column/mimikopi/",
+      "accessed": "2026-12-23",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-rokuon-jiko-bunseki",
@@ -1539,6 +1679,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "動画も合わせる",
       "text": "口の開き方や姿勢は、録音では分からない。"
+    },
+    {
+      "heading": "自分の声が違って聞こえるわけ",
+      "text": "自分の声は、骨を伝わる音も一緒に聞こえる。胸やのどに響かせた声は大きく、頭に響かせた声は弱く感じやすい。月刊「吟剣詩舞」の連載は、だからこそ録音や鏡で確かめるようすすめている。"
     }
   ],
   "fields": {
@@ -1559,7 +1703,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-honsu-zure",
     "gihou-nobinayami",
     "gihou-renshu-kumitate",
-    "gihou-mimikopi"
+    "gihou-mimikopi",
+    "gihou-shoso-renshu",
+    "gihou-namari",
+    "taikai-shinsain"
   ],
   "sources": [
     {
@@ -1579,12 +1726,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/jvpnft2g",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第11回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00564/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-shoshinsha-saisho",
@@ -1626,7 +1779,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "kyoshitsu-nyukai-mae-chishiki",
     "kyoshitsu-checklist",
     "gihou-honegumi",
-    "gihou-sodoku"
+    "gihou-sodoku",
+    "gihou-tameiki",
+    "yougo-issei-nisetsu"
   ],
   "sources": [
     {
@@ -1682,6 +1837,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "自分の言葉になるまで",
       "text": "詩の背景を調べ、何度も素読する。作者になったつもりで言えるようになると、作り物めいた表現が減っていく。"
+    },
+    {
+      "heading": "没頭しすぎない",
+      "text": "舩川利夫氏は、感情が激しい詩でも、吟じる人は力まず、聴く人にどう聞こえるかを冷静に考えるほうがよいと話している。泣くのは吟じる人ではなく、聴く人のほうである。"
     }
   ],
   "fields": {
@@ -1704,7 +1863,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-tanchou",
     "bansou-kyoku-erabi",
     "gihou-ginjidashi",
-    "gihou-jugin-gougin"
+    "gihou-jugin-gougin",
+    "gihou-koe-no-iro",
+    "gihou-yokuyou"
   ],
   "sources": [
     {
@@ -1736,12 +1897,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13997/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第28回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00729/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第12回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00565/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-yokuaru-shippai",
@@ -1851,7 +2024,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-kobushi",
     "gihou-vibrato",
     "gihou-jiyuu-rhythm",
-    "gihou-shiginrashii-koe"
+    "gihou-shiginrashii-koe",
+    "gihou-utau-ginjiru",
+    "yougo-katarimono"
   ],
   "sources": [
     {
@@ -1914,7 +2089,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-shijou-hyougen",
     "yougo-gincho-no-shurui",
     "gihou-koe-mae",
-    "gihou-kankyuu"
+    "gihou-kankyuu",
+    "gihou-rikimi",
+    "gihou-kyougin-jakugin"
   ],
   "sources": [
     {
@@ -1975,6 +2152,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "今に生かすなら",
       "text": "回数よりも、「二句を一つのまとまりとして聴かせる」という考え方が大切。途中で息を盗んでも、意味と気持ちをつないでおけば、二句は一つに聞こえる。"
+    },
+    {
+      "heading": "なぜ四つではなく三つなのか",
+      "text": "日本詩吟学院の「吟道奥義抄」は、一句ごとに大きく切ると詩がこま切れになること、二句ずつ意味が続いていることが多いことなどを理由に挙げている。転句で息と調子を新しくするので、そこが自然に強くなる。"
+    },
+    {
+      "heading": "前半と後半の間は長めに",
+      "text": "六つの息を同じ間隔で並べるのではない。起承と転結の間は、ほかの切れ目より長く空ける。"
     }
   ],
   "fields": {
@@ -1990,7 +2175,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-fukushiki-kokyu",
     "gihou-ginpou-gincho",
     "gihou-iren",
-    "gihou-ikitsugi"
+    "gihou-ikitsugi",
+    "gihou-kirikata"
   ],
   "sources": [
     {
@@ -2010,12 +2196,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-14087/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-ginpou-gincho",
@@ -2051,7 +2243,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-fukushiki-kokyu",
     "yougo-setchou",
     "yougo-gincho-no-shurui",
-    "gihou-fushimawashi"
+    "gihou-fushimawashi",
+    "gihou-futsume-fuen",
+    "yougo-issei-nisetsu"
   ],
   "sources": [
     {
@@ -2168,6 +2362,18 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "人によって合う形は違う",
       "text": "手を前で組む、扇を持つなど、会や大会の決まりがある場合はそれに従う。腰やひざに不安がある人は、無理をしない。"
+    },
+    {
+      "heading": "よい姿勢の四つの条件",
+      "text": "月刊「吟剣詩舞」の連載は、次の四つを挙げている。\n・響く声を出しやすい\n・息を思うように使える\n・安定して、見た目も美しい\n・体に負担をかけない"
+    },
+    {
+      "heading": "わきに卵をはさむ",
+      "text": "両わきに卵を一つずつ、つぶさず落とさずはさむつもりで腕を下ろす。胸を押さえつけない、ほどよいゆとりができる。"
+    },
+    {
+      "heading": "前かがみは全員向きではない",
+      "text": "舩川利夫氏は、以前「逆くの字」と教えた形が広まりすぎたとして、ふつうの体つきの人は自然に立つほうがよいと話している。"
     }
   ],
   "fields": {
@@ -2186,7 +2392,12 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-mic",
     "gihou-koe-jushin",
     "gihou-douga",
-    "gihou-fukushiki-kokyu"
+    "gihou-fukushiki-kokyu",
+    "gihou-koshi",
+    "gihou-isu-seiza",
+    "gihou-shosa",
+    "gihou-mesen",
+    "taikai-te"
   ],
   "sources": [
     {
@@ -2206,12 +2417,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/p6sk2vwg",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第6回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00559/contents/006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第52回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00398/contents/00007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-junbi-undo",
@@ -2244,6 +2467,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "やりすぎない",
       "text": "大会の日などは、声ならしで疲れてしまわないよう、量を決めておく。"
+    },
+    {
+      "heading": "続けるなら家で少しずつ",
+      "text": "舩川利夫氏は、稽古の前に皆でストレッチをすると、余分な力が抜けて声が出やすくなるとすすめている。ただし週に一度では足りないので、家での習慣にするのがよいという。"
+    },
+    {
+      "heading": "疲れるまでやらない",
+      "text": "真面目にやりすぎて、稽古の前にくたびれてしまったという声もあったそうだ。強く少しより、弱めを回数多く。"
     }
   ],
   "fields": {
@@ -2259,7 +2490,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-shisei",
     "gihou-kassetsu-renshu",
     "gihou-straw",
-    "taikai-toujitsu"
+    "taikai-toujitsu",
+    "gihou-aomuke"
   ],
   "sources": [
     {
@@ -2279,12 +2511,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/qytaxdz6",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第39回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00656/contents/009.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第40回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00657/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-fushimawashi",
@@ -2399,6 +2643,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "最初の音の選び方",
       "text": "前奏がどの音で終わるかによって、なじむ出だしが変わる。講座は、伴奏の和音に合いにくい「ド・ファ」の動きに注意を促している。決まった節があるときは、先生の指示に従う。"
+    },
+    {
+      "heading": "飲み込んで、落ち着かせる",
+      "text": "日本詩吟学院の「吟道奥義抄」では、吸った息をすぐ出さず、飲み込むようにして下腹へ落ち着かせてから声にする。題と作者を言った後にも、残った息を一度吐いてから吸い直す。"
     }
   ],
   "fields": {
@@ -2418,7 +2666,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-waon",
     "taikai-butaisode",
     "gihou-tameru",
-    "gihou-atamadashi"
+    "gihou-atamadashi",
+    "gihou-shiki-hosoku",
+    "gihou-tsuyoi-dedashi",
+    "gihou-mittsu-kion"
   ],
   "sources": [
     {
@@ -2450,12 +2701,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/th5zsg6m",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-fukushiki-kenko",
@@ -2874,7 +3131,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ma",
     "gihou-jiyuu-rhythm",
     "gihou-kotobahakobi",
-    "gihou-brake"
+    "gihou-brake",
+    "gihou-youon",
+    "gihou-tsu",
+    "gihou-futsume-fuen"
   ],
   "sources": [
     {
@@ -2945,7 +3205,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-yoin",
     "gihou-n-hatsuon",
     "gihou-hiki",
-    "gihou-hagyou"
+    "gihou-hagyou",
+    "gihou-tsu"
   ],
   "sources": [
     {
@@ -2989,6 +3250,22 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "詰める「ん」と詰めない「ん」",
       "text": "「古今の」「他人の」の「ん」は、前の音と組にして短く読むと自然に聞こえる。「期せん」「知らん」の「ん」は、それ自体に意味がある言葉なので、詰めずに読む。"
+    },
+    {
+      "heading": "「ン」は三種類ある",
+      "text": "月刊「吟剣詩舞」の連載は、息を止める場所で三つに分けている。\n・舌の奥と上あごの奥：「千古」「山岳」など、カ行・ガ行の前\n・舌の先と上の歯の付け根：「吟断」「院内」など、タ・ダ・ナ行の前\n・上下の唇：「連綿」「三宝」など、マ・バ・パ行の前"
+    },
+    {
+      "heading": "句の終わりの「ン」は閉じる",
+      "text": "読み下しの最後に来る「ン」（「拾わん」など）は唇を閉じるのが、当時の振興会の共通の見解とされている。それ以外は、前後の言葉に合う自然な形でよい。"
+    },
+    {
+      "heading": "気持ちで使い分ける",
+      "text": "唇だけ閉じて口の中をゆるめると、やわらかく響き、合吟でもなじみやすい。舌の奥で止めると、硬く強い感じになる。"
+    },
+    {
+      "heading": "「ウ」にならないように",
+      "text": "息はすべて鼻へ通す。強くしようとして口からもれると「ウ」に聞こえる。上の「口からも声を出す裏技」とは考え方が違うので、先生の教えに合わせて選ぶ。"
     }
   ],
   "fields": {
@@ -3004,7 +3281,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-boin-shiin-hatsuon",
     "gihou-kyoumei",
     "gihou-museika",
-    "gihou-bidakuon"
+    "gihou-bidakuon",
+    "gihou-hana-hibiki"
   ],
   "sources": [
     {
@@ -3018,12 +3296,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-11678/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第27回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00728/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "母音「ん」について（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2012/11/004.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-kyoumei",
@@ -3076,7 +3366,12 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-nodo-care",
     "gihou-tanden",
     "gihou-tanchou",
-    "gihou-straw"
+    "gihou-straw",
+    "gihou-tameiki",
+    "gihou-nodo-hiroku",
+    "gihou-karada-kyoumei",
+    "gihou-hana-hibiki",
+    "gihou-boin-basho"
   ],
   "sources": [
     {
@@ -3165,7 +3460,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-tameru",
     "gihou-iren",
     "gihou-koe-tsumaru",
-    "gihou-niku-sansoku"
+    "gihou-niku-sansoku",
+    "gihou-oukakumaku",
+    "gihou-kirikata"
   ],
   "sources": [
     {
@@ -3608,7 +3905,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-in-onkai",
     "gihou-honsu-piano",
     "gihou-ontei-renshu",
-    "gihou-shuon"
+    "gihou-shuon",
+    "gihou-mittsu-kion"
   ],
   "sources": [
     {
@@ -3744,6 +4042,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "まずは生の声で",
       "text": "マイクに頼らず届く声を作っておくと、マイクの前でも余裕ができる。ときどき広い所で、マイクなしで吟じてみるとよい。"
+    },
+    {
+      "heading": "声はマイクの真ん中へ",
+      "text": "岳精流の吟者のブログは、都の大会の講評として、マイクの頭の中心に声を当てるよう紹介している。息が当たって雑音になるときは、少しだけずらす。"
+    },
+    {
+      "heading": "かぶさらない",
+      "text": "顔や上半身をマイクへ近づけると、姿勢が崩れ、声も出しにくくなる。マイクのほうを自分の高さに合わせる。"
     }
   ],
   "fields": {
@@ -3759,7 +4065,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "dougu-butai-mic",
     "gihou-rokuon-jiko-bunseki",
     "gihou-shisei",
-    "gihou-hagyou"
+    "gihou-hagyou",
+    "gihou-haretsuon"
   ],
   "sources": [
     {
@@ -3773,12 +4080,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12042/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "都大会の講評（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2014/05/blog-post.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第7回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00560/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
 );
 
@@ -3966,7 +4285,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ooyuri",
     "gihou-yuri",
     "gihou-massugu",
-    "gihou-tome"
+    "gihou-tome",
+    "gihou-yoin-yonshu"
   ],
   "sources": [
     {
@@ -4023,7 +4343,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ooyuri",
     "gihou-yuri",
     "gihou-nakamawashi",
-    "gihou-yoin"
+    "gihou-yoin",
+    "gihou-yoin-yonshu"
   ],
   "sources": [
     {
@@ -4080,7 +4401,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   "related_ids": [
     "gihou-yuri",
     "gihou-fushimawashi",
-    "gihou-sanshu-honsu"
+    "gihou-sanshu-honsu",
+    "gihou-kyougin-jakugin"
   ],
   "sources": [
     {
@@ -4146,7 +4468,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-tanchou",
     "gihou-yuriage",
     "gihou-koe-mae",
-    "gihou-kobushi"
+    "gihou-kobushi",
+    "gihou-yoin-yonshu"
   ],
   "sources": [
     {
@@ -4228,7 +4551,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-yoin",
     "gihou-honsu-zure",
     "gihou-yuriage",
-    "gihou-hiki"
+    "gihou-hiki",
+    "yougo-zanshin"
   ],
   "sources": [
     {
@@ -4294,7 +4618,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-accent",
     "gihou-ginjidashi",
     "gihou-kobushi",
-    "gihou-hagyou"
+    "gihou-hagyou",
+    "gihou-tsuyoi-dedashi",
+    "gihou-shiin-taisetsu"
   ],
   "sources": [
     {
@@ -4358,7 +4684,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-sodoku",
     "gihou-shiginrashii-koe",
     "gihou-kotobahakobi",
-    "gihou-watari"
+    "gihou-watari",
+    "gihou-futsume-fuen"
   ],
   "sources": [
     {
@@ -4428,7 +4755,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-shoshinsha-saisho",
     "gihou-shijou-hyougen",
     "gihou-kankyuu",
-    "gihou-nobinayami"
+    "gihou-nobinayami",
+    "gihou-yoin-yonshu",
+    "yougo-issei-nisetsu"
   ],
   "sources": [
     {
@@ -4499,7 +4828,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ikitsugi",
     "gihou-niku-sansoku",
     "gihou-ma",
-    "gihou-yoin"
+    "gihou-yoin",
+    "gihou-kirikata"
   ],
   "sources": [
     {
@@ -4578,7 +4908,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-koe-jushin",
     "gihou-massugu",
     "gihou-koe-komoru",
-    "gihou-jugin-gougin"
+    "gihou-jugin-gougin",
+    "gihou-mesen",
+    "gihou-hikioto"
   ],
   "sources": [
     {
@@ -4651,7 +4983,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-shisei",
     "gihou-kouon",
     "gihou-koe-tsumaru",
-    "gihou-koe-mae"
+    "gihou-koe-mae",
+    "gihou-rikimi",
+    "gihou-karada-kyoumei",
+    "gihou-hikui-oto"
   ],
   "sources": [
     {
@@ -4739,7 +5074,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-koe-tsumaru",
     "gihou-kouon",
     "taikai-kinchou",
-    "gihou-koe-wo-haru"
+    "gihou-koe-wo-haru",
+    "gihou-aomuke",
+    "gihou-shiki-hosoku"
   ],
   "sources": [
     {
@@ -4817,7 +5154,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-ikitsugi",
     "gihou-koe-jushin",
     "gihou-yokuaru-shippai",
-    "gihou-renzoku"
+    "gihou-renzoku",
+    "gihou-shiki-hosoku"
   ],
   "sources": [
     {
@@ -4883,7 +5221,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-kuchi",
     "gihou-koe-mae",
     "gihou-koe-kasure",
-    "gihou-yokuaru-shippai"
+    "gihou-yokuaru-shippai",
+    "gihou-nodo-hiroku",
+    "gihou-hana-hibiki",
+    "gihou-hikioto"
   ],
   "sources": [
     {
@@ -4961,7 +5302,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-nodo-care",
     "gihou-tameru",
     "gihou-koe-komoru",
-    "taikai-toujitsu"
+    "taikai-toujitsu",
+    "gihou-koe-yasumu"
   ],
   "sources": [
     {
@@ -5042,7 +5384,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-uragoe-naosu",
     "gihou-koe-jushin",
     "gihou-tameru",
-    "gihou-yokuaru-shippai"
+    "gihou-yokuaru-shippai",
+    "gihou-rikimi",
+    "gihou-uraomote"
   ],
   "sources": [
     {
@@ -5120,7 +5464,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-kouon",
     "gihou-honsu",
     "gihou-shiginrashii-koe",
-    "gihou-sanshu-honsu"
+    "gihou-sanshu-honsu",
+    "gihou-uraomote"
   ],
   "sources": [
     {
@@ -5194,7 +5539,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-jigoe-uragoe",
     "gihou-karaoke-chigai",
     "gihou-uragoe-naosu",
-    "gihou-brake"
+    "gihou-brake",
+    "gihou-utau-ginjiru"
   ],
   "sources": [
     {
@@ -5242,6 +5588,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "動画で見る",
       "text": "詩吟ちゃんねるの解説は、顔を大きく写した動画をすすめている。声だけでは気づけない、口の小ささが分かる。"
+    },
+    {
+      "heading": "大きさより柔らかさ",
+      "text": "口は大きく使うよう教わることが多い。一方で月刊「吟剣詩舞」の連載は、口を大げさに動かすと舌とのどが固まると注意している。練習では大きく、ただし顔に力は入れない、と考えると両立できる。"
     }
   ],
   "fields": {
@@ -5259,7 +5609,11 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-koe-komoru",
     "gihou-douga",
     "gihou-kassetsu-renshu",
-    "gihou-umiji"
+    "gihou-umiji",
+    "gihou-nodo-hiroku",
+    "gihou-boin-basho",
+    "gihou-boin-kuzure",
+    "gihou-hanboin"
   ],
   "sources": [
     {
@@ -5279,12 +5633,30 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/gftftnyw",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第17回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00718/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "母音「あ」について（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2012/11/005.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-hagyou",
@@ -5332,7 +5704,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-boin-shiin-hatsuon",
     "gihou-museika",
     "gihou-mic",
-    "gihou-atamadashi"
+    "gihou-atamadashi",
+    "gihou-shiin-taisetsu"
   ],
   "sources": [
     {
@@ -5393,7 +5766,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-nodo-care",
     "gihou-junbi-undo",
     "gihou-koe-karei",
-    "gihou-kyoumei"
+    "gihou-kyoumei",
+    "gihou-tameiki",
+    "gihou-uraomote"
   ],
   "sources": [
     {
@@ -5442,6 +5817,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "受診の目安",
       "text": "声の変化が長く続くときや、飲み込みにくさ、痛みがあるときは、年のせいと決めつけず耳鼻咽喉科へ。"
+    },
+    {
+      "heading": "本数を下げる勇気",
+      "text": "舩川利夫氏は、若いころの高さが苦しくなった人に、1本下げるよう助言している。昔の高さは昔のことと割り切るほうが、よい吟になる。首、肩、胸の力を抜くだけで、高い音が戻る場合もあるという。"
     }
   ],
   "fields": {
@@ -5457,7 +5836,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-nodo-care",
     "gihou-honsu",
     "gihou-straw",
-    "gihou-sanshu-honsu"
+    "gihou-sanshu-honsu",
+    "gihou-uraomote"
   ],
   "sources": [
     {
@@ -5483,12 +5863,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-2884/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第44回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00661/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第51回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00397/contents/00007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-renzoku",
@@ -5520,6 +5912,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "無理は遠回り",
       "text": "のどが痛い日、寝不足の日、風邪気味の日は、素読や聴く練習に切り替える。"
+    },
+    {
+      "heading": "背中と下腹を育てる",
+      "text": "舩川利夫氏は、体づくりの目的として、安定した姿勢、呼吸を支える筋力、響く体の三つを挙げている。背中の筋肉も、姿勢を保ち、声を響かせるのに役立つという。"
+    },
+    {
+      "heading": "声帯にも休みを",
+      "text": "使えば育つが、使いすぎは痛める。声帯は続けて2時間ほどが限度、というのが氏の目安である。"
     }
   ],
   "fields": {
@@ -5536,7 +5936,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-tanden",
     "gihou-koe-tsumaru",
     "gihou-nodo-care",
-    "gihou-renshu-kumitate"
+    "gihou-renshu-kumitate",
+    "gihou-koe-yasumu"
   ],
   "sources": [
     {
@@ -5556,12 +5957,30 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://note.com/shigispel/n/n485e5bd4e267",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第39回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00656/contents/009.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第40回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00657/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第41回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00658/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-shuon",
@@ -5611,7 +6030,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-conductor-nashi",
     "gihou-kaimei",
     "gihou-ooyuri",
-    "taikai-honban-ontei"
+    "taikai-honban-ontei",
+    "gihou-mittsu-kion"
   ],
   "sources": [
     {
@@ -5808,6 +6228,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "何歳からでも",
       "text": "大人になってからでも、訓練は有効だとされている。"
+    },
+    {
+      "heading": "五つの音を体に入れる",
+      "text": "月刊「吟剣詩舞」の連載は、詩吟で使う「ミ・ファ・ラ・シ・ド・ミ」を、音の確かな楽器に合わせて上り下りする練習をすすめている。言葉をつけず「ア」だけで行うと、音に集中できる。"
     }
   ],
   "fields": {
@@ -5841,12 +6265,18 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-12239/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第10回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00563/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-harmony",
@@ -5960,7 +6390,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "bansou-kyoku-erabi",
     "gihou-uragoe-naosu",
     "gihou-ginkawari",
-    "taikai-gougin-honsu"
+    "taikai-gougin-honsu",
+    "gihou-hikui-oto"
   ],
   "sources": [
     {
@@ -6021,6 +6452,18 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "同じ節を続けない",
       "text": "揺り落としが二度出てくるなら、一度目は短く、二度目は長く、というように変えるだけでも動きが出る。"
+    },
+    {
+      "heading": "強弱で物語を組み立てる",
+      "text": "舩川利夫氏は、初めに詩全体の山場を決め、次に一句の中の強弱、最後に言葉一つずつ、と大きい所から決めるようすすめている。"
+    },
+    {
+      "heading": "小さい声にも芯を",
+      "text": "弱い声も、腹筋で支えて芯を残す。支えのない小声は、後ろの席まで届かない。"
+    },
+    {
+      "heading": "役者の朗読を手本に",
+      "text": "同氏は、俳優や声優の語り口が詩吟に合うと話している。ゆっくり朗々と読むうちに、強くする所が見えてくる。"
     }
   ],
   "fields": {
@@ -6040,7 +6483,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-tanchou",
     "gihou-honegumi",
     "gihou-nakamawashi",
-    "gihou-jugin-gougin"
+    "gihou-jugin-gougin",
+    "gihou-yokuyou",
+    "gihou-kyougin-jakugin",
+    "gihou-koe-no-iro"
   ],
   "sources": [
     {
@@ -6060,12 +6506,24 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://listen.style/p/0bvrfuuk/hzpsit8a",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第43回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00660/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第28回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00729/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "gihou-kotobahakobi",
@@ -6119,7 +6577,11 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-nionsetsu-ippaku",
     "gihou-shijou-hyougen",
     "gihou-brake",
-    "gihou-jiyuu-rhythm"
+    "gihou-jiyuu-rhythm",
+    "gihou-tsu",
+    "gihou-onaji-boin",
+    "gihou-futsume-fuen",
+    "gihou-utau-ginjiru"
   ],
   "sources": [
     {
@@ -6191,7 +6653,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-nobinayami",
     "gihou-shijou-hyougen",
     "gihou-yokuaru-shippai",
-    "gihou-kyoumei"
+    "gihou-kyoumei",
+    "gihou-koe-no-iro",
+    "gihou-yokuyou"
   ],
   "sources": [
     {
@@ -6257,7 +6721,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-honegumi",
     "gihou-rokuon-jiko-bunseki",
     "gihou-douga",
-    "gihou-renshu-kumitate"
+    "gihou-renshu-kumitate",
+    "gihou-shoso-renshu",
+    "yougo-issei-nisetsu"
   ],
   "sources": [
     {
@@ -6322,7 +6788,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-rokuon-jiko-bunseki",
     "gihou-kuchi",
     "gihou-shisei",
-    "gihou-nobinayami"
+    "gihou-nobinayami",
+    "gihou-shosa",
+    "taikai-te"
   ],
   "sources": [
     {
@@ -6393,7 +6861,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-kassetsu-renshu",
     "gihou-rokuon-jiko-bunseki",
     "gihou-renzoku",
-    "gihou-nobinayami"
+    "gihou-nobinayami",
+    "gihou-boin-junban",
+    "taikai-kadaigin"
   ],
   "sources": [
     {
@@ -6458,7 +6928,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-mimikopi",
     "gihou-ma",
     "gihou-onkan",
-    "kyoshitsu-checklist"
+    "kyoshitsu-checklist",
+    "gihou-shoso-renshu"
   ],
   "sources": [
     {
@@ -6505,6 +6976,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "使わない地域もある",
       "text": "もともと鼻濁音を使わない地域もあり、日常会話では減っている。できなくても日本語として間違いではない。"
+    },
+    {
+      "heading": "出し方",
+      "text": "舌の奥を上あごにつけ、「ん」と鼻へ息を通してから、力まずに静かに離す。「吟詠」のギははじけさせ、「連吟」のギはやわらかく離す。二つを交互に言うと違いが分かる。"
+    },
+    {
+      "heading": "「如し」も鼻濁音",
+      "text": "詩によく出る「〜の如し」のゴは、句の途中にあるので鼻濁音で読む、と振興会の講義録で示されている。"
     }
   ],
   "fields": {
@@ -6521,7 +7000,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-n-hatsuon",
     "gihou-accent",
     "gihou-boin-shiin-hatsuon",
-    "taikai-accent-shinsa"
+    "taikai-accent-shinsa",
+    "gihou-hana-hibiki",
+    "gihou-haretsuon"
   ],
   "sources": [
     {
@@ -6535,11 +7016,2738 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://aiueo.cc/pages_v2/ja/pronounce/web/pw304.php",
       "accessed": "2026-12-22",
       "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第25回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00726/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "素読と鼻濁音（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2016/07/blog-post.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
+}
+);
+
+// ----- 2026-12-23 追加分（先人・各流派のノウハウ編） -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "gihou-isu-seiza",
+  "category": "gihou",
+  "title": "椅子・正座で吟じる姿勢",
+  "reading": "いす・せいざでぎんじるしせい",
+  "aliases": [
+    "座って吟じる",
+    "座吟"
+  ],
+  "tags": [
+    "姿勢",
+    "健康"
+  ],
+  "summary": "座っていても、上体の伸びと足もとの安定があれば吟じられる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "稽古では座って吟じることも多い。楽をする姿勢ではなく、「立っているときの上半身を椅子の上に移す」と考えると崩れにくい。"
+    },
+    {
+      "heading": "椅子の場合",
+      "text": "月刊「吟剣詩舞」の発声の連載（監修・舩川利夫氏）は、次の形をすすめている。\n・椅子の高さは、ひざが直角か、ひざ頭が少し下がるくらい\n・背もたれに寄りかからない\n・頭のてっぺんを糸でつられているように、上体を伸ばす\n・足の裏を床にしっかりつける\n低すぎる椅子は胸とおなかを圧迫するので向かない。"
+    },
+    {
+      "heading": "正座の場合",
+      "text": "日本詩吟学院の「吟道奥義抄」では、ひざを少し開き、お尻を両足の真ん中に落ち着ける。手はひざの上に軽く置き、胸を押さえつけないようにする。"
+    },
+    {
+      "heading": "足もとの力",
+      "text": "同じ資料は、椅子では浅めに腰かけ、足もとの力が抜けないようにと注意している。足が浮くと、息の支えも抜けやすい。"
+    },
+    {
+      "heading": "無理をしない",
+      "text": "ひざや腰に痛みがある人は正座にこだわらない。体に合う座り方で、上体だけ伸ばせばよい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "呼吸",
+    "practice_steps": [
+      "ひざが直角になる高さの椅子に浅く座る",
+      "足の裏を床につけ、頭の上から糸で引かれるつもりで伸びる",
+      "肩を一度上げて、すとんと落とす",
+      "おなかの前後の動きを手で確かめながら、一句だけ吟じる"
+    ]
+  },
+  "related_ids": [
+    "gihou-shisei",
+    "gihou-koshi",
+    "gihou-shosa",
+    "gihou-tanden"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第6回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00559/contents/006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-shosa",
+  "category": "gihou",
+  "title": "吟じるときの所作と避けたい動き",
+  "reading": "ぎんじるときのしょさ",
+  "aliases": [
+    "立ち居振る舞い",
+    "舞台マナー",
+    "礼法"
+  ],
+  "tags": [
+    "姿勢",
+    "本番",
+    "作法"
+  ],
+  "summary": "席を立ってから戻るまでが吟。声以外の動きも聴き手は見ている。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本詩吟学院の「吟道奥義抄」には、初代宗範の木村岳風が奉納の吟者に配った心得が載っている。自分の席を立った時から、吟じ終えて席に戻るまでのすべてが吟のうち、という考え方である。"
+    },
+    {
+      "heading": "手と肩",
+      "text": "手は自然に下ろし、軽く握る。肩は怒らせない。あごは軽く引く。あごが出ると、見た目が崩れるだけでなく声も上ずりやすい。"
+    },
+    {
+      "heading": "避けたい動き",
+      "text": "同じ資料は、次のような動きを挙げている。\n・体を揺らす\n・手や足で拍子をとる\n・節に合わせて指で譜をなぞる、首を回す\n・演台に手をつく、手を後ろで組む\n・目をきょろきょろさせる"
+    },
+    {
+      "heading": "なぜ動いてしまうのか",
+      "text": "節を体で数えていると、手や首が一緒に動く。まだ節に頼っているしるしでもあるので、動きを止めて吟じられるかどうかは、覚え具合の目安になる。"
+    },
+    {
+      "heading": "会による違い",
+      "text": "手の位置や礼の順番は、会や大会によって決まりが違う。所属の先生の教えを優先する。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "全身が写るように動画を撮る",
+      "音を消して見て、動いている所を探す",
+      "動く所を一つだけ決め、止めたまま一吟する",
+      "礼から礼までを通して練習する"
+    ]
+  },
+  "related_ids": [
+    "gihou-shisei",
+    "gihou-mesen",
+    "gihou-douga",
+    "yougo-zanshin",
+    "taikai-te",
+    "gihou-isu-seiza"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-mesen",
+  "category": "gihou",
+  "title": "目線",
+  "reading": "めせん",
+  "aliases": [
+    "視線",
+    "目の置き所"
+  ],
+  "tags": [
+    "姿勢",
+    "本番"
+  ],
+  "summary": "遠くを見ると声も遠くへ向かう。にらみつけると首が固まる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "目をどこに置くかで、首の角度、のどの楽さ、声の向きまで変わる。"
+    },
+    {
+      "heading": "遠くを、ぼんやりと",
+      "text": "作曲家の舩川利夫氏は、遠くの人に話しかけるつもりになると自然に通る声になると話している。一点をにらみ続けると目や首の筋肉が張り、声にはよくないという。"
+    },
+    {
+      "heading": "一点に定める、という教えも",
+      "text": "日本詩吟学院の「吟道奥義抄」は、目を一点に集め、水平よりやや高めを見るようすすめている。伏し目や、目を閉じて吟じるのは迫力に欠けるとする。"
+    },
+    {
+      "heading": "二つをどう生かすか",
+      "text": "どちらも「下を向かない」「きょろきょろしない」という点は同じ。見る場所は決めておき、目に力は入れない、と考えると両方を生かせる。"
+    },
+    {
+      "heading": "詩文を見るとき",
+      "text": "紙を低く持つと、目線も声も落ちる。ナチュラル詩吟教室の著書の目次にも、声は目線の向きにしか飛ばない、という趣旨の項目がある。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "部屋の一番遠い壁の、目より少し高い所に印を決める",
+      "足もとを見て一節、印を見て一節吟じ、響きを比べる",
+      "まばたきをして、目の力が抜けているか確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-shisei",
+    "gihou-shosa",
+    "gihou-koe-mae",
+    "taikai-kinchou"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第52回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00398/contents/00007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "詩吟がうまくなるには〜『大声のすすめ』編（ナチュラル詩吟教室）",
+      "url": "https://natural-shigin.com/column/oogoenosusume/",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-koshi",
+  "category": "gihou",
+  "title": "腰にやさしい立ち方",
+  "reading": "こしにやさしいたちかた",
+  "aliases": [
+    "骨盤の向き",
+    "反り腰",
+    "腰痛と吟"
+  ],
+  "tags": [
+    "姿勢",
+    "健康"
+  ],
+  "summary": "おなかを突き出す「気をつけ」をやめ、骨盤を少し起こして立つ。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "立って吟じるとき、もっとも負担がかかるのは腰。月刊「吟剣詩舞」の発声の連載は、声のためにも腰のためにも、背骨の反りを強めない立ち方をすすめている。"
+    },
+    {
+      "heading": "避けたい形",
+      "text": "お尻を引いておなかを前へ出す、いわゆる「気をつけ」。腰の骨の反りが強くなり、負担が集まりやすいという。"
+    },
+    {
+      "heading": "直し方",
+      "text": "柱を背にして立ち、腰のすぐ上にすき間があるかを見る。すき間が大きければ、下腹を少し引き締め、骨盤の下側を前へ送るように少しだけ回す。ひざは突っ張らず、ゆとりを残す。"
+    },
+    {
+      "heading": "声にもよい",
+      "text": "この形は重心が低くなり、息の支えも作りやすい。低い音や、張った高い音のときにも役立つと説明されている。"
+    },
+    {
+      "heading": "痛みがあるとき",
+      "text": "ここで紹介したのは吟の指導としての立ち方で、治療ではない。痛みやしびれがある人は、先に医療機関で相談する。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "呼吸",
+    "practice_steps": [
+      "柱や壁に背中をつけて立つ",
+      "腰の後ろのすき間を手で確かめる",
+      "下腹を軽く締め、骨盤を少し起こしてすき間を小さくする",
+      "その形のまま一歩前へ出て、一節吟じる"
+    ]
+  },
+  "related_ids": [
+    "gihou-shisei",
+    "gihou-isu-seiza",
+    "gihou-hikui-oto",
+    "gihou-tanden"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第7回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00560/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第5回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00558/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-oukakumaku",
+  "category": "gihou",
+  "title": "横隔膜と腹筋の働き",
+  "reading": "おうかくまくとふっきんのはたらき",
+  "aliases": [
+    "腹式呼吸の仕組み",
+    "横隔膜"
+  ],
+  "tags": [
+    "呼吸",
+    "仕組み"
+  ],
+  "summary": "吸うのは横隔膜、吐くのは腹筋。役割を知ると腹式呼吸が分かりやすい。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "肺は自分ではふくらまない。まわりの筋肉が動くことで空気が出入りする。その主役が横隔膜と腹筋である。"
+    },
+    {
+      "heading": "横隔膜はどこにあるか",
+      "text": "胸とおなかの境にある、ドームのような形の筋肉。前は胸の骨の下の端、後ろは腰の骨のあたりまで広がり、息を吐いたときの天井は乳首の高さまで上がる。思うより大きく、高い所にある。"
+    },
+    {
+      "heading": "吸うとき",
+      "text": "横隔膜が縮んで下がり、肺が広がる。内臓が押されるので、おなかが前へ出る。「おなかに空気が入る」のではなく、横隔膜が下がった結果としてふくらむ。"
+    },
+    {
+      "heading": "吐くとき",
+      "text": "横隔膜には、息を強く押し出す力はない。声を支えるのは、おなかをぐるりと囲む腹筋の仕事である。"
+    },
+    {
+      "heading": "知っておくとよいこと",
+      "text": "みぞおちがふくらんだら横隔膜が下がった合図。月刊「吟剣詩舞」の連載は、この動きは練習で速くなると説明している。すばやい息継ぎも、この動きの練習で身につく。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "呼吸",
+    "practice_steps": [
+      "みぞおちと下腹に手を当てる",
+      "息を吐き切り、力をゆるめて、みぞおちがふくらむのを感じる",
+      "下腹を少しずつ締めながら「フー」と細く吐く",
+      "みぞおちをすばやくふくらませて吸う練習を五回"
+    ]
+  },
+  "related_ids": [
+    "gihou-fukushiki-kokyu",
+    "gihou-shiki-hosoku",
+    "gihou-aomuke",
+    "gihou-ikitsugi",
+    "gihou-tanden"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第8回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00561/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第56回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00402/contents/00006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第40回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00657/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-aomuke",
+  "category": "gihou",
+  "title": "仰向けの呼吸練習（調息）",
+  "reading": "あおむけのこきゅうれんしゅう",
+  "aliases": [
+    "調息",
+    "寝て行う腹式呼吸"
+  ],
+  "tags": [
+    "呼吸",
+    "練習法",
+    "健康"
+  ],
+  "summary": "ひざを立てて寝ると、肩が動かず、おなかの動きだけを感じられる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "腹式呼吸がつかみにくい人に、振興会の機関誌の連載と日本詩吟学院の「吟道奥義抄」が、そろってすすめている練習。"
+    },
+    {
+      "heading": "なぜ寝て行うのか",
+      "text": "背中が床につくので肩を上下させにくい。ひざを立てるとおなかがゆるみ、吐くときには重さも手伝ってへこみやすい。"
+    },
+    {
+      "heading": "やり方",
+      "text": "両手を下腹に当て、まずゆっくり吐きながらへこませる。次に、やや早く吸いながらふくらませる。みぞおちのあたりが固くならないように行う。"
+    },
+    {
+      "heading": "出る息は長く、入る息は短く",
+      "text": "「吟道奥義抄」は、吐く息を線香の煙にたとえ、静かに細く出すよう説いている。吐くほうを先に、長く。"
+    },
+    {
+      "heading": "立って吟じるときへ",
+      "text": "感じがつかめたら、椅子、立ち姿勢の順に移す。寝たままできるだけでは、吟には生かせない。気分が悪くなったら、すぐに休む。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "呼吸",
+    "practice_steps": [
+      "仰向けに寝てひざを立て、両手を下腹に置く",
+      "ゆっくり吐いて下腹をへこませる",
+      "やや早く吸って下腹をふくらませる",
+      "五回ほどくり返し、同じ感じを立って確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-fukushiki-kokyu",
+    "gihou-oukakumaku",
+    "gihou-shiki-hosoku",
+    "gihou-tameru",
+    "gihou-junbi-undo"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第9回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00562/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-shiki-hosoku",
+  "category": "gihou",
+  "title": "止気と保息",
+  "reading": "しきとほそく",
+  "aliases": [
+    "息を止める",
+    "息を保つ",
+    "止気",
+    "保息"
+  ],
+  "tags": [
+    "呼吸",
+    "上達"
+  ],
+  "summary": "吸ってから出すまでの一瞬の「止め」と、出した息を細く保つ技。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "月刊「吟剣詩舞」の発声の連載で説明されている、腹式呼吸の一歩先。吸ってから声になるまでの間と、声を出している間の息の扱い方である。"
+    },
+    {
+      "heading": "止気（しき）",
+      "text": "吸い終えた瞬間は、みぞおちに力が集まり、重心が上がっている。そこで一瞬だけ息を止め、力を下腹へ下ろす。時間は1秒もない。\nのどを閉じて止めるのではなく、おなかの力の釣り合いで止める。"
+    },
+    {
+      "heading": "止気の効き目",
+      "text": "出だしの音の高さと発音を、声にする前に用意できる。強く入る準備にもなる。"
+    },
+    {
+      "heading": "保息（ほそく）",
+      "text": "細く、一定の息を長く保つこと。下腹の下のほうから少しずつ絞り上げるように使う。先に胸やみぞおちをへこませると、息は続かない。"
+    },
+    {
+      "heading": "歯みがきのチューブ",
+      "text": "連載は、チューブを端から押し出すたとえで説明している。真ん中を押すと途中でむらになるが、端から押せば均一に出る。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "呼吸",
+    "practice_steps": [
+      "みぞおちをふくらませて吸う",
+      "のどを閉めずに一瞬止め、力を下腹へ下ろす",
+      "唇を細くして「フー」と、同じ強さで吐く",
+      "「フー」を「ア」に変え、音の揺れがないか録音する"
+    ]
+  },
+  "related_ids": [
+    "gihou-tameru",
+    "gihou-oukakumaku",
+    "gihou-ginjidashi",
+    "gihou-tsuyoi-dedashi",
+    "gihou-koe-tsumaru",
+    "gihou-aomuke"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第9回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00562/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第11回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00564/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-tsuyoi-dedashi",
+  "category": "gihou",
+  "title": "強い出だし（硬起声）",
+  "reading": "つよいでだし",
+  "aliases": [
+    "アタック",
+    "硬起声",
+    "強い声の出し方"
+  ],
+  "tags": [
+    "発声",
+    "上達"
+  ],
+  "summary": "肩で押し出さず、腹筋を瞬間的に使って強く入る。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩吟は、読み下しの頭から強い声で入ることが多い。これを「硬起声」や「アタック」と呼ぶ。"
+    },
+    {
+      "heading": "よくある間違い",
+      "text": "肩を大きく上げて吸い、下ろす勢いで押し出す方法。舩川利夫氏は、上級者にも見られると指摘している。肩やのどに力が入り、本人には強く聞こえても響かない。"
+    },
+    {
+      "heading": "正しい入り方",
+      "text": "みぞおちをふくらませて吸い、下腹で支え、腹筋を瞬間的に縮めて「ポン」と出す。のどは吸ったときの開いた形のままにする。"
+    },
+    {
+      "heading": "息の量に頼らない",
+      "text": "声帯に急に多くの息を当てると、割れた声や震え声になりやすい。強さは、息の量と響きの両方で作る。"
+    },
+    {
+      "heading": "使いどころを選ぶ",
+      "text": "初めから終わりまで強く押すと、効果が薄れ、聴き手も疲れる。力強い詩でも、強く入る所を決めておく。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "肩に手を置き、上がらないように吸う",
+      "「フッ」と短く強い息を、おなかで三回出す",
+      "同じおなかの使い方で「ア」と短く声を出す",
+      "詩の一句目の頭だけを、同じ入り方で吟じる"
+    ]
+  },
+  "related_ids": [
+    "gihou-ginjidashi",
+    "gihou-shiki-hosoku",
+    "gihou-koe-wo-haru",
+    "gihou-rikimi",
+    "gihou-atamadashi"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第41回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00658/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第9回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00562/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第15回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00568/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-tameiki",
+  "category": "gihou",
+  "title": "ため息から声をつくる",
+  "reading": "ためいきからこえをつくる",
+  "aliases": [
+    "脱力の発声",
+    "楽な声の出し方"
+  ],
+  "tags": [
+    "発声",
+    "練習法",
+    "初心者"
+  ],
+  "summary": "「アーア」と気の抜けた声から始め、少しずつ吟の声へ育てる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "のどの力の抜き方が分からない人に向く練習。月刊「吟剣詩舞」の連載は、人がもっとも力を抜いている状態の一つとして、ため息を挙げている。"
+    },
+    {
+      "heading": "はじめは弱くてよい",
+      "text": "出てくるのは、半分が息のような頼りない声。それでも、のどがゆるんでいればよい。ここに少しずつ「音楽の部品」を足していく。"
+    },
+    {
+      "heading": "足していく順番",
+      "text": "・背筋を伸ばし、出しやすい高さで声にする\n・息を長めにのばす\n・上あごに当てるつもりで響かせる\n・息を増やして大きくする\n・「ミ・ファ・ラ・シ・ド」と音を上下させる"
+    },
+    {
+      "heading": "大声から始めない",
+      "text": "入門のとき大声を出させるのは、気持ちよさを知ってもらうため。響かせ方を覚える前に大声を続けると、力む癖がつきやすいという。"
+    },
+    {
+      "heading": "高い音でも、のどはため息のまま",
+      "text": "音が上がると首に力が入る。上がるたびに、ため息の感じへ戻って確かめる。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "椅子にもたれ、肩を落として「アーア」とため息をつく",
+      "背筋を伸ばし、同じのどの感じで「ア」をのばす",
+      "上あごに響かせるつもりで五秒のばす",
+      "「ミ・ファ・ラ・シ・ド」を上り下りし、苦しくなる音を覚えておく"
+    ]
+  },
+  "related_ids": [
+    "gihou-rikimi",
+    "gihou-kyoumei",
+    "gihou-shoshinsha-saisho",
+    "gihou-straw",
+    "gihou-nodo-hiroku"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第11回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00564/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第10回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00563/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-rikimi",
+  "category": "gihou",
+  "title": "力みを抜く",
+  "reading": "りきみをぬく",
+  "aliases": [
+    "のど締め",
+    "力が入る",
+    "脱力"
+  ],
+  "tags": [
+    "発声",
+    "悩み"
+  ],
+  "summary": "「高い」「大きい」と思っただけで体は固まる。力を入れる場所を選ぶ。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "力強い吟と、力んだ吟は違う。舩川利夫氏は、激しい心の動きを表す所では力みも要るが、一首すべてを強く吟じるとかえって効果が薄れると話している。"
+    },
+    {
+      "heading": "なぜ力むのか",
+      "text": "人は「高い声」「大きい声」と思っただけで、首やのどを固めてしまう。いつもより1本高い伴奏を、そうと知らずに吟じたら楽に出た、という話もあるという。"
+    },
+    {
+      "heading": "一か所に集めて、ほかを放す",
+      "text": "全身の力を抜こうとするより、意識を下腹に集めるほうがうまくいく。集める場所があると、ほかの力が抜ける。"
+    },
+    {
+      "heading": "胸声がうるさく聞こえるとき",
+      "text": "胸を張りすぎると背中が固まり、響きが硬くなる。反らせた肩を少し戻し、背中をゆるめると、丸みのある声になるという。"
+    },
+    {
+      "heading": "もう一人の自分",
+      "text": "感情が高ぶるほど体は固まる。詩に入り込みながらも、「演じている自分」を見ている、もう一人の自分を残しておく。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "両肩を耳に近づけてぐっと力を入れ、息を吐きながら落とす",
+      "下腹に意識を集めて立つ",
+      "苦手な高い音の一節を、半分の声量で吟じる",
+      "同じ力加減のまま、響きだけを増やしていく"
+    ]
+  },
+  "related_ids": [
+    "gihou-tameiki",
+    "gihou-koe-jushin",
+    "gihou-kouon",
+    "gihou-tsuyoi-dedashi",
+    "gihou-jugin-gougin",
+    "gihou-tanden",
+    "gihou-hikioto"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第51回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00397/contents/00007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第12回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00565/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第16回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00569/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "詩吟がうまくなるには〜『大声のすすめ』編（ナチュラル詩吟教室）",
+      "url": "https://natural-shigin.com/column/oogoenosusume/",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-nodo-hiroku",
+  "category": "gihou",
+  "title": "のどを広く保つ",
+  "reading": "のどをひろくたもつ",
+  "aliases": [
+    "喉を開く",
+    "あくびの形"
+  ],
+  "tags": [
+    "発声",
+    "口の形"
+  ],
+  "summary": "あくびの手前の形で、声の通り道を空けておく。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "声帯と口をつなぐ通り道が狭いと、声は細く硬くなる。のどの奥は放っておくと閉じやすいので、広く保つ練習が要る。"
+    },
+    {
+      "heading": "感じのつかみ方",
+      "text": "「太い棒を飲み込むつもり」「あくびをするとき」などと表される。あくびが本当に出てしまう一歩手前がちょうどよい。"
+    },
+    {
+      "heading": "口の開けすぎは逆効果",
+      "text": "大きく開けようとあごを引きすぎると、舌の付け根が上がり、かえってのどが狭まる。「ア」の歯のすき間は、指2本から2本半ほどが目安とされる。"
+    },
+    {
+      "heading": "息を吸った形のまま声にする",
+      "text": "吸うとき、のどは自然に開いている。その形を変えず、息を止めずに声へ移る。月刊「吟剣詩舞」の連載が、ほかの指導書から紹介している練習である。"
+    },
+    {
+      "heading": "個人差がある",
+      "text": "口やのどの形は人によって違う。自分に一番響く開き具合を、録音しながら探す。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "口を軽く閉じて「ンー」と声を出す",
+      "「ア」の口で息を吸い、のどの奥の形を覚える",
+      "息を止めずに、そのまま「アー」と出す",
+      "あごを少しずつ下げ、響きが急に硬くなる手前で止める"
+    ]
+  },
+  "related_ids": [
+    "gihou-kuchi",
+    "gihou-kyoumei",
+    "gihou-koe-komoru",
+    "gihou-tameiki"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第12回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00565/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第19回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00720/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-karada-kyoumei",
+  "category": "gihou",
+  "title": "体に響かせる（三つの共鳴）",
+  "reading": "からだにひびかせる",
+  "aliases": [
+    "第二の共鳴",
+    "胸に響かせる",
+    "重厚な声"
+  ],
+  "tags": [
+    "発声",
+    "共鳴",
+    "上達"
+  ],
+  "summary": "頭の響きを土台に、胸、おなか、腰へと響きを広げる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "舩川利夫氏が監修した連載は、響きを三段階に分けて説明している。声が太くならない人の手がかりになる。"
+    },
+    {
+      "heading": "三つの響き",
+      "text": "・第一：のど、口、鼻、頭\n・第二：胸と背中を通り、横隔膜へ伝わる響き\n・第三：横隔膜から、おなかや腰まで全身へ広がる響き\nまず第一を覚え、その後で広げるのがよいという。"
+    },
+    {
+      "heading": "重いかばんの実験",
+      "text": "ある講習会で、弱々しい声の人に重い旅行かばんを持って吟じてもらうと、見違えるほどどっしりした声になったという。重心が下がり、腹筋や腰、足が働いて響きを支えたためと説明されている。"
+    },
+    {
+      "heading": "家で試すなら",
+      "text": "軽めの荷物を両手に下げ、下腹に力が集まる感じを確かめる。次に荷物を置き、同じ感じで吟じる。腰に不安のある人は行わない。"
+    },
+    {
+      "heading": "頭の響きは消さない",
+      "text": "胸やおなかに響かせるときも、頭の響きは残しておく。これがなくなると、太いだけでこもった声になる。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "「ン」で鼻のあたりの響きを確かめる",
+      "胸に手を当て、低めの「ア」で震えを感じる",
+      "軽い荷物を両手に下げて一節吟じる",
+      "荷物を置き、同じ重心のまま吟じて録音を比べる"
+    ]
+  },
+  "related_ids": [
+    "gihou-kyoumei",
+    "gihou-hikui-oto",
+    "gihou-koe-jushin",
+    "gihou-hana-hibiki",
+    "gihou-koe-wo-haru",
+    "jinbutsu-funakawa-toshio"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第14回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00727/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第10回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00563/contents/004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第28回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00729/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-hikui-oto",
+  "category": "gihou",
+  "title": "低い音を響かせる",
+  "reading": "ひくいおとをひびかせる",
+  "aliases": [
+    "低音が出ない",
+    "乙の音"
+  ],
+  "tags": [
+    "発声",
+    "悩み"
+  ],
+  "summary": "のどでうならず、骨盤を少し前へ送って下半身をゆるめる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "低い音は、無理に大きくしようとすると、のどを締めたざらざらの声になりやすい。"
+    },
+    {
+      "heading": "低さの限界は人それぞれ",
+      "text": "月刊「吟剣詩舞」の連載によると、一番低い音は練習してもあまり広がらない。だからこそ、出る音を大事に響かせる。出ない高さなら、本数を見直す。"
+    },
+    {
+      "heading": "骨盤を少し前へ",
+      "text": "ある少壮吟士が低い音で苦しんだとき、ひざにゆとりを持たせ、腰をわずかに前へ送ると楽に響いたという。下半身のこわばりが取れ、低い響きが伝わりやすくなると説明されている。"
+    },
+    {
+      "heading": "大きくしようとしない",
+      "text": "響かないまま音量だけ上げると、声が割れる。小さくても響いていれば、遠くまで届く。"
+    },
+    {
+      "heading": "次の高い音のために",
+      "text": "低い所で支えが抜けると、次に上がる音が苦しくなる。低いときほど下腹を意識する。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "ひざをゆるめて立つ",
+      "低い「ラ」を小さな声でのばす",
+      "腰を少し前へ送り、響きが変わる位置を探す",
+      "「シ」へ上がり、同じ響きが続くか確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-karada-kyoumei",
+    "gihou-koshi",
+    "gihou-koe-jushin",
+    "gihou-honsu",
+    "gihou-sanshu-honsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第16回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00569/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-hana-hibiki",
+  "category": "gihou",
+  "title": "鼻の響きの使い方",
+  "reading": "はなのひびきのつかいかた",
+  "aliases": [
+    "鼻がかりの声",
+    "鼻腔共鳴"
+  ],
+  "tags": [
+    "発声",
+    "共鳴"
+  ],
+  "summary": "鼻は味つけ。口の響きを主にして、少しだけ混ぜる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "声のつやや潤いには鼻の響きが関わる。ただし、鼻に頼りすぎると声は前へ出にくくなる。"
+    },
+    {
+      "heading": "主役は口",
+      "text": "月刊「吟剣詩舞」の連載は、口の響きだけだと硬く、鼻が強すぎるとこもるとし、口を主にして鼻を自然に混ぜた声を理想としている。朗々と聴かせたい所では、口の響きを中心にする。"
+    },
+    {
+      "heading": "「鼻がかり」と「鼻の響き」は別",
+      "text": "舩川利夫氏は、のどを締めて鼻にかけた声は、頭の響きが伴わず固い声になると指摘している。"
+    },
+    {
+      "heading": "調節のしかた",
+      "text": "舌の真ん中を少し持ち上げると、息が鼻へ流れやすくなる。頭を前へ倒しても鼻の響きは増えるが、のどが狭まり声量が落ちるので、ほどほどにする。"
+    },
+    {
+      "heading": "確かめ方",
+      "text": "のばしている途中で鼻を軽くつまむ。「マ」「ナ」「ン」以外で声が大きく変わるなら、鼻に抜けすぎているかもしれない。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "「ン」で鼻の響きを感じる",
+      "そのまま「ア」へ移り、響きを少しだけ残す",
+      "鼻をつまんで「ア」をのばし、声が変わるか確かめる",
+      "一節を、口中心と鼻多めの二通りで録音して比べる"
+    ]
+  },
+  "related_ids": [
+    "gihou-kyoumei",
+    "gihou-karada-kyoumei",
+    "gihou-bidakuon",
+    "gihou-n-hatsuon",
+    "gihou-koe-komoru"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第13回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00566/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第55回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00401/contents/00006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-hikioto",
+  "category": "gihou",
+  "title": "引き音（後ろ向きの声）",
+  "reading": "ひきおと",
+  "aliases": [
+    "声が引っ込む",
+    "内向きの声"
+  ],
+  "tags": [
+    "発声",
+    "悩み"
+  ],
+  "summary": "声が背中のほうへ引っ込む癖。口もとをゆるめ、前へ送り出す。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "声が体の内側にこもり、前へ出てこない状態を「引き音」という。節をのばす「引き」とは別の言葉なので注意。"
+    },
+    {
+      "heading": "後ろのほうがよく聞こえる",
+      "text": "舩川利夫氏の講座では、引き音の人に後ろを向いて吟じてもらうと、かえってよく聞こえたという。声が背中へ向かっているためである。"
+    },
+    {
+      "heading": "原因の一つは力の入れすぎ",
+      "text": "おなかに力を入れるほど通る声になる、と思い込むと起こりやすい。力むほど、声は内にこもる。"
+    },
+    {
+      "heading": "ラクダの口、ウマの口",
+      "text": "氏は、上下の唇が歯にかぶさった口を「ラクダ」、歯がよく見える口を「ウマ」と呼び、「ア・エ・イ」ではウマの口をすすめた。口のまわりを力ませないことも大切だという。"
+    },
+    {
+      "heading": "のばす音で起こりやすい",
+      "text": "「さくら」の「さ」を言った後、のばした「ア」だけが引っ込むことが多い。別の流派の吟者も、のばす母音を口の前のほうへ送る意識を説いている。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "鏡の前で「ア・エ・イ」と言い、歯が見えるか確かめる",
+      "手のひらを口の前に出し、のばす間も息と声が届くか感じる",
+      "前向きと後ろ向きで録音し、前のほうがよく聞こえるか比べる"
+    ]
+  },
+  "related_ids": [
+    "gihou-koe-mae",
+    "gihou-koe-komoru",
+    "gihou-hiki",
+    "gihou-rikimi",
+    "gihou-shiin-taisetsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第55回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00401/contents/00006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第23回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00724/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "引き音について（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2014/08/blog-post.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-boin-basho",
+  "category": "gihou",
+  "title": "母音ごとに響かせる場所",
+  "reading": "ぼいんごとにひびかせるばしょ",
+  "aliases": [
+    "母音の支点",
+    "口の中の響き"
+  ],
+  "tags": [
+    "発音",
+    "共鳴",
+    "上達"
+  ],
+  "summary": "イは前の上、アは真ん中、オは後ろ。口の中の「当てる場所」を変える。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "口の形ができたら、次は声を口の中のどこに響かせるか。月刊「吟剣詩舞」の連載は、母音ごとの目安を示している。"
+    },
+    {
+      "heading": "五つの目安",
+      "text": "・イ：上半分の前寄り（鼻も少し意識）\n・エ：上半分のやや奥\n・ア：真ん中\n・オ：後ろ半分のやや下\n・ウ：前半分のやや下"
+    },
+    {
+      "heading": "高い音では",
+      "text": "五つとも、上あごの奥から鼻のほうへ移すつもりで出すと、のどに力が入りにくいという。"
+    },
+    {
+      "heading": "「ウ」は弱くなりやすい",
+      "text": "「ウ」は舌の奥が上がり、声の通り道が狭い。長く強くのばす所では、口の中を広めに保ち、唇のすぼめ方で「ウ」らしく聞かせる。やりすぎると「オ」に近くなる。"
+    },
+    {
+      "heading": "目標はそろえること",
+      "text": "一つの母音だけが明るすぎたり弱すぎたりすると、吟の味わいが崩れる。五つを同じ音色に近づける。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "同じ高さで「イ・エ・ア・オ・ウ」をゆっくりつなぐ",
+      "響く場所が前から後ろへ動くのを感じる",
+      "録音し、急に暗くなる母音、明るくなる母音を探す",
+      "目立った母音だけ、響かせる場所を直す"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-kuchi",
+    "gihou-kyoumei",
+    "gihou-boin-junban",
+    "gihou-koe-no-iro"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第21回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00722/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第20回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00721/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-boin-junban",
+  "category": "gihou",
+  "title": "母音の順番練習",
+  "reading": "ぼいんのじゅんばんれんしゅう",
+  "aliases": [
+    "アエイアオウ",
+    "発声練習の並び"
+  ],
+  "tags": [
+    "発音",
+    "練習法",
+    "初心者"
+  ],
+  "summary": "「ア・エ・イ」「ア・オ・ウ」と並べると、舌の動きが滑らかになる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "五十音順の「アイウエオ」は、舌や口の動きが飛び飛びになる。動きの近い順に並べると、響きをつなぎやすい。"
+    },
+    {
+      "heading": "基本の並び",
+      "text": "月刊「吟剣詩舞」の連載は「アーエーイー、アーオーウー」をすすめている。「ア」を真ん中に、舌の前が上がる組（エ・イ）と、舌の奥が上がる組（オ・ウ）に分けた並びである。"
+    },
+    {
+      "heading": "長くつなぐ並び",
+      "text": "岳精流の吟者のブログでは、「あー、えー、いー、うー、えー、おー、あー、おー、あー、おー、んー」とつなぐ発声を、低めの「ラ」から高い「ド」までの各音で行う方法が紹介されている。"
+    },
+    {
+      "heading": "気をつけること",
+      "text": "母音が変わっても、音の高さと響きを変えない。口を大げさに動かすより、舌の動きを感じる。"
+    },
+    {
+      "heading": "慣れたら忘れてよい",
+      "text": "舌の前か奥かを意識するのは、覚えるまで。体が覚えたら、意識せずに出せるほうがよい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "出しやすい高さで「アーエーイー」と一息でつなぐ",
+      "「ア」に戻り「アーオーウー」とつなぐ",
+      "半音ずつ上げ、楽に出る範囲でくり返す",
+      "最後に「ン」で終わり、響きが残るか確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-boin-basho",
+    "gihou-ontei-renshu",
+    "gihou-kassetsu-renshu",
+    "gihou-renshu-kumitate"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第20回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00721/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "発声練習（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2015/07/blog-post_13.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-boin-kuzure",
+  "category": "gihou",
+  "title": "のばす途中で母音が変わる",
+  "reading": "のばすとちゅうでぼいんがかわる",
+  "aliases": [
+    "母音が崩れる",
+    "アがオになる"
+  ],
+  "tags": [
+    "発音",
+    "悩み"
+  ],
+  "summary": "節を回すうちに「ア」が「オ」や「エ」に化ける。口とあごを固定する。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "のばし始めは「ア」でも、揺りや下がりに入ると別の母音に聞こえることがある。本人は気づきにくい。"
+    },
+    {
+      "heading": "なぜ起こるか",
+      "text": "音の高さを変えようとして、あごや口まで一緒に動くため。高さを変えるのはのどの仕事で、口の形は変えなくてよい。"
+    },
+    {
+      "heading": "直し方",
+      "text": "岳精流の吟者は、口の形を決めたらあごを動かさないこと、口を縦長の楕円に保つことを挙げている。あごに軽く指を添えると、動いたことが分かる。"
+    },
+    {
+      "heading": "地域の癖にも注意",
+      "text": "「テー」とのばすと「ティー」に近くなる例のように、土地の話し方が出ることもある。まわりも同じ発音だと、指摘されないまま残りやすい。"
+    },
+    {
+      "heading": "審査でも見られる",
+      "text": "全国大会の講評でも、母音をはっきり美しく出すことが、くり返し求められている。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "あごに軽く指を当て、「ア」を五秒のばす",
+      "あごを動かさず、高さだけを上げ下げする",
+      "揺りを入れ、録音の最初と最後が同じ母音か聴く",
+      "「イ・ウ・エ・オ」でも同じことをする"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-kuchi",
+    "gihou-umiji",
+    "gihou-yuri",
+    "gihou-namari",
+    "taikai-kouhyou"
+  ],
+  "sources": [
+    {
+      "title": "母音の口の形（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2012/11/003-2.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第19回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00720/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年4月号 少壮吟詠家審査コンクールの講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00558/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-koe-no-iro",
+  "category": "gihou",
+  "title": "声の明るさ・暗さ",
+  "reading": "こえのあかるさくらさ",
+  "aliases": [
+    "明るい声",
+    "暗い声",
+    "声の色"
+  ],
+  "tags": [
+    "表現",
+    "発音",
+    "上達"
+  ],
+  "summary": "母音を少しずらすと声の色が変わる。詩の気分に合わせて選ぶ。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "楽しい詩を暗い声で、悲しい詩を明るい声で吟じると、節が正しくても伝わらない。舩川利夫氏は、詩吟では声の質の変化が乏しいと指摘している。"
+    },
+    {
+      "heading": "となりの母音へ寄せる",
+      "text": "はっきりした母音は明るく響く。少しとなりの母音へ寄せると、落ち着いた色になる。「秋は」の「ア」を、わずかに「オ」や「エ」に近づけ、弱く入ると、秋の夜らしさが出るという。"
+    },
+    {
+      "heading": "問いかけの「か」「や」",
+      "text": "「誰が家の玉笛か」のような問いは、明るい「ア」で言い切ると不自然になる。少しぼかし、響きを鼻のほうへ抜くと、問う気持ちが出る。"
+    },
+    {
+      "heading": "明るすぎる母音を直す",
+      "text": "「ア」と「エ」だけが目立って明るくなりやすい。口の開きを少し抑え、歯の見え方を控えめにすると落ち着く。"
+    },
+    {
+      "heading": "基本ができてから",
+      "text": "はじめから母音をぼかすと、言葉が伝わらない。はっきり出せるようになってからの技である。"
+    }
+  ],
+  "fields": {
+    "difficulty": "上級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "詩の気分を一言で書く（明るい、寂しいなど）",
+      "「ア」を、明るい色と暗い色の二通りで出す",
+      "詩の頭の一音だけ、色を変えて三通り録音する",
+      "詩に合うものを選び、全体に広げる"
+    ]
+  },
+  "related_ids": [
+    "gihou-shijou-hyougen",
+    "gihou-boin-basho",
+    "gihou-kankyuu",
+    "gihou-tanchou",
+    "gihou-boin-shiin-hatsuon"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第45回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00662/contents/005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第21回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00722/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第22回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00723/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-shiin-taisetsu",
+  "category": "gihou",
+  "title": "子音を大切にする",
+  "reading": "しいんをたいせつにする",
+  "aliases": [
+    "父音",
+    "子音を長めに",
+    "言葉を立てる"
+  ],
+  "tags": [
+    "発音",
+    "上達"
+  ],
+  "summary": "言葉の意味は子音が運ぶ。はっきり出し、すぐ母音に返す。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "「サ」は、息だけの「s」と、声の「ア」でできている。前の部分を父音（ふいん）と呼ぶ。詩吟では、ここを話し言葉より丁寧に出す。"
+    },
+    {
+      "heading": "洋楽との違い",
+      "text": "洋楽は母音の美しさを聴かせ、子音を控えめにすることが多い。詩吟や義太夫、琵琶のような「語り」の芸では、子音に時間をかけて気持ちを込める。"
+    },
+    {
+      "heading": "出した後が大事",
+      "text": "子音の口の形のまま、のばさない。子音を出したら、すぐに母音の口へ戻す。戻しきれないと、息が余って声が濁る。"
+    },
+    {
+      "heading": "指導の現場でも",
+      "text": "舩川利夫氏は、少壮吟士へのアンケートを見て、子音の練習が大切だという意識が薄いことを一番の問題に挙げた。"
+    },
+    {
+      "heading": "やりすぎの見分け方",
+      "text": "子音を強めた結果、一語ずつぶつ切れになったら行きすぎ。言葉のまとまりは保つ。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "「サ」を「ス・ア」とゆっくり分けて言う",
+      "「s」を長めにしてから、すばやく「ア」へ移る",
+      "のばした「ア」が前へ出ているか、手のひらで確かめる",
+      "詩の一句を、子音だけ意識して素読する"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-hagyou",
+    "gihou-haretsuon",
+    "gihou-hikioto",
+    "yougo-katarimono",
+    "gihou-atamadashi",
+    "gihou-youon",
+    "gihou-hanboin",
+    "gihou-tsu",
+    "gihou-onaji-boin",
+    "jinbutsu-funakawa-toshio"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第23回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00724/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第17回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00718/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第52回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00398/contents/00007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-haretsuon",
+  "category": "gihou",
+  "title": "パ・バ・タ・カ行の発音",
+  "reading": "ぱばたかぎょうのはつおん",
+  "aliases": [
+    "破裂音",
+    "濁音が続く言葉"
+  ],
+  "tags": [
+    "発音"
+  ],
+  "summary": "一度止めた息をはじけさせる音。のどではなく、唇と舌で作る。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "口のどこかで息をいったん止め、それを破って出す音を「破裂音」という。力強い言葉に多く、詩吟では聞かせどころになる。"
+    },
+    {
+      "heading": "止める場所",
+      "text": "・パ行、バ行：上下の唇\n・タ、テ、ト、ダ、デ、ド：舌の先と歯ぐき\n・カ行、語の頭のガ行：舌の奥と上あごの奥"
+    },
+    {
+      "heading": "こつ",
+      "text": "出す前に、息の圧力を少しためておく。はじけさせたら、すぐに舌とのどの力を抜いて母音へ返す。「ピ・プ」「ビ・ブ」は、口の中が狭いままになりやすい。"
+    },
+    {
+      "heading": "濁る音が続く言葉",
+      "text": "「葡萄（ぶどう）」「画戟（がげき）」のような言葉は、最初の音がこもって聞き取りにくい。頭の音を少し強めに出すと、意味が伝わる。"
+    },
+    {
+      "heading": "マイクの前では",
+      "text": "パ行、バ行の息はマイクに当たると雑音になる。口の正面から少しずらす。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "唇を閉じて息をため、「パ」とはじけさせる",
+      "「パー」とのばし、口の中が狭くないか確かめる",
+      "「ぶどう」「がげき」を、頭を少し強めて言う",
+      "詩の中の破裂音に印をつけて素読する"
+    ]
+  },
+  "related_ids": [
+    "gihou-shiin-taisetsu",
+    "gihou-kassetsu-renshu",
+    "gihou-bidakuon",
+    "gihou-mic",
+    "gihou-youon"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第24回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00725/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第28回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00729/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-youon",
+  "category": "gihou",
+  "title": "「キョ」「シュ」などの拗音",
+  "reading": "ようおん",
+  "aliases": [
+    "小さいヤユヨ",
+    "拗音"
+  ],
+  "tags": [
+    "発音"
+  ],
+  "summary": "二文字でも一拍。頭の子音を立て、母音は押し出さない。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "「キャ・シュ・チョ」のように、小さい「ャ・ュ・ョ」がつく音を拗音という。二文字で書くが、一拍で吟じる。「去年の今夜」なら「キョ・ネ・ン・ノ・コ・ン・ヤ」と数える。"
+    },
+    {
+      "heading": "吟じ方",
+      "text": "ふだんの会話ではさらりと流すが、詩吟では頭の子音（「キョ」なら「k」）をはっきり出す。月刊「吟剣詩舞」の連載は、その後の「ョ」の母音は、ことさら前へ押し出さないほうがよいと説明している。"
+    },
+    {
+      "heading": "のばすのは語尾で",
+      "text": "「キョ」で響かせようとせず、「去年の」の最後の「ノ」で響かせて、節へつなぐ。"
+    },
+    {
+      "heading": "間のびに注意",
+      "text": "「キョーネン」のように途中をのばすと、言葉が崩れる。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "手で拍をとりながら「キョ・ネ・ン・ノ」と読む",
+      "「キョ」が二拍になっていないか確かめる",
+      "頭の「k」を立て、「ノ」で響かせて吟じる"
+    ]
+  },
+  "related_ids": [
+    "gihou-shiin-taisetsu",
+    "gihou-nionsetsu-ippaku",
+    "gihou-futsume-fuen",
+    "gihou-hanboin",
+    "gihou-haretsuon"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第25回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00726/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第24回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00725/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-hanboin",
+  "category": "gihou",
+  "title": "ヤ・ユ・ヨ・ワの発音",
+  "reading": "やゆよわのはつおん",
+  "aliases": [
+    "半母音"
+  ],
+  "tags": [
+    "発音"
+  ],
+  "summary": "ヤ行は「イ」、ワは「ウ」の口を一瞬通る。ここを省くと言葉がぼやける。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "ヤ・ユ・ヨ・ワは、母音と子音の間のような音で、半母音と呼ばれる。"
+    },
+    {
+      "heading": "ヤ・ユ・ヨ",
+      "text": "「イ」の舌の形から、すばやく「ア・ウ・オ」へ移る。「イ」を省きすぎると母音だけに聞こえ、強調しすぎると「イヤ」と二つの音になる。会話より少しだけ強めるのが目安。"
+    },
+    {
+      "heading": "「ユ」は要注意",
+      "text": "「イ」の狭い口のまま「ウ」へ移ると、口の中が狭く、のどに力が入りやすい。長くのばす「夢」「雪」などでは、移った後に口の中を広げる。"
+    },
+    {
+      "heading": "「ワ」",
+      "text": "唇を一度前へ出してすぼめ、息をやや強めに出しながら「ア」へ開く。すぼめ方が足りないと「ア」に聞こえる。「我」「渡る」など、頭に来る言葉でとくに意識する。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "「イ・ア」をだんだん速くつなぎ「ヤ」にする",
+      "「ウ・ア」をだんだん速くつなぎ「ワ」にする",
+      "「夢」「雪」を、ユをのばして口の中の広さを確かめる",
+      "「我」「私」を録音し、「ア」に聞こえないか確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-youon",
+    "gihou-kuchi",
+    "gihou-shiin-taisetsu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第22回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00723/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-tsu",
+  "category": "gihou",
+  "title": "「ツ」と小さい「ッ」",
+  "reading": "つとちいさいつ",
+  "aliases": [
+    "促音",
+    "ツの発音"
+  ],
+  "tags": [
+    "発音"
+  ],
+  "summary": "「月」のツは声にする。詰まる「ッ」は前後を力ませない。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "「ツ」には、声にする「ツ」と、詰まる小さな「ッ」がある。どちらも詩吟では一拍に数える。"
+    },
+    {
+      "heading": "声にする「ツ」",
+      "text": "「月落ちて」「築山」などのツ。話し言葉では、とくに関東で母音が消えやすいが、詩吟では「ウ」の音を入れて発音する。"
+    },
+    {
+      "heading": "のばしすぎない",
+      "text": "言葉の頭の「ツ」を強く押したり、一拍ぶんたっぷりのばしたりすると、間のびして聞こえることがある。詩に合う長さを探す。"
+    },
+    {
+      "heading": "詰まる「ッ」",
+      "text": "「一片（いっぺん）」「叱咤（しった）」など。息を止めているだけで音はない。前後の音まで力んでしまう癖が出やすいので、止めるだけと考える。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "「月」を、ツの「ウ」が聞こえるように読む",
+      "長さを三通り変えて録音し、自然なものを選ぶ",
+      "「いっぺん」を、「ッ」で一拍ぶん静かに待って読む"
+    ]
+  },
+  "related_ids": [
+    "gihou-museika",
+    "gihou-shiin-taisetsu",
+    "gihou-nionsetsu-ippaku",
+    "gihou-kotobahakobi"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第28回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00729/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-onaji-boin",
+  "category": "gihou",
+  "title": "同じ母音が続くとき",
+  "reading": "おなじぼいんがつづくとき",
+  "aliases": [
+    "母音の連続",
+    "言葉がつながる"
+  ],
+  "tags": [
+    "発音",
+    "大会"
+  ],
+  "summary": "二つ目をはっきり言い直さないと、一つの長い音に聞こえる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "たとえば「葉は」のように「ア」が続くと、つながって一つにのびた音に聞こえやすい。"
+    },
+    {
+      "heading": "二つ目をはっきり",
+      "text": "月刊「吟剣詩舞」の連載は、間に子音をはさんで同じ母音が続くときも、二つ目の母音をはっきり出すよう注意している。"
+    },
+    {
+      "heading": "講評でも指摘",
+      "text": "少壮吟士をめざすコンクールの講評で、「同じ母音が重なると続けてしまう人がいた」と指摘されたことがある。上級者でも出る癖といえる。"
+    },
+    {
+      "heading": "直し方",
+      "text": "二つ目の頭で、のどを詰めずに、おなかで軽く押し直す。区切りすぎると言葉が切れるので、息は止めない。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "詩文から、同じ母音が続く所を探して印をつける",
+      "そこだけをゆっくり読み、二つ目をおなかで押し直す",
+      "息を切らずに吟じ、録音で二つに聞こえるか確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-boin-shiin-hatsuon",
+    "gihou-kotobahakobi",
+    "gihou-shiin-taisetsu",
+    "taikai-kouhyou"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第4回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00407/contents/00004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2001年4月号 少壮吟詠家審査コンクールの講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00396/contents/00003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-namari",
+  "category": "gihou",
+  "title": "土地の発音の癖",
+  "reading": "とちのはつおんのくせ",
+  "aliases": [
+    "なまり",
+    "方言と詩吟"
+  ],
+  "tags": [
+    "発音",
+    "悩み"
+  ],
+  "summary": "「エ」が「イ」に寄るなど、自分もまわりも気づきにくい癖がある。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "話し言葉のなまりは、その土地の財産。ただ、標準の発音を基準にする大会では、減点の対象になることがある。"
+    },
+    {
+      "heading": "よくある例",
+      "text": "月刊「吟剣詩舞」の連載と舩川利夫氏の話には、次のような例が挙がっている。\n・「エ」が「イ」に近くなる（「テー」が「ティー」に）\n・「せかい」が「しぇかい」に近くなる"
+    },
+    {
+      "heading": "なぜ直りにくいか",
+      "text": "まわりの人も同じ発音なので、おかしいと気づけない。教える側も気づかないことがある。"
+    },
+    {
+      "heading": "直し方",
+      "text": "標準の発音の吟をくり返し聴き、耳から覚える。「エ」なら、上がりすぎた舌の先の力を抜き、下あごをほんの少し下げる。"
+    },
+    {
+      "heading": "消さなくてよい場面も",
+      "text": "地元の歌や民謡を吟じるときなど、土地の言葉が味になる場もある。大会用と使い分ければよい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "「せかい」「ていねい」「だれ」などを録音する",
+      "放送の読み方や手本の吟と聴き比べる",
+      "違う音だけを取り出し、舌とあごの位置を変えて試す",
+      "別の地域の人にも聴いてもらう"
+    ]
+  },
+  "related_ids": [
+    "gihou-accent",
+    "gihou-boin-kuzure",
+    "gihou-boin-shiin-hatsuon",
+    "taikai-accent-shinsa",
+    "gihou-rokuon-jiko-bunseki"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第19回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00720/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第4回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00407/contents/00004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第55回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00401/contents/00006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-kirikata",
+  "category": "gihou",
+  "title": "切ってよい所・いけない所",
+  "reading": "きってよいところいけないところ",
+  "aliases": [
+    "息の切り方",
+    "文節の切れ目"
+  ],
+  "tags": [
+    "呼吸",
+    "詩文",
+    "初心者"
+  ],
+  "summary": "息が足りなくても、言葉の途中では切らない。意味で判断する。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "息継ぎの場所を間違えると、意味まで変わる。日本詩吟学院の「吟道奥義抄」は、「声に出して読むとき切れる所なら、吟じるときも切ってよい」という目安を示している。"
+    },
+    {
+      "heading": "切ってはいけない所",
+      "text": "・一つの熟語の途中\n・名詞や動詞と、その後の「は」「を」「ば」などの間\n・「清き／心」のような、かかる言葉と受ける言葉の間\n・「余香を／拝す」のような、「何を」と「どうする」の間"
+    },
+    {
+      "heading": "切ってもよいことが多い所",
+      "text": "・主語の後で、「は」「が」が省かれている所\n・「豈（あに）」「将（まさ）に」など、強めたい副詞の後\n・七言の句で、意味がはっきり分かれる所"
+    },
+    {
+      "heading": "「弁慶がな、ぎなたを」にしない",
+      "text": "同じ資料は、切り方を誤って意味が崩れる例として、よく知られた「ぎなた読み」も挙げている。"
+    },
+    {
+      "heading": "最後は詩ごとに",
+      "text": "切れる場所は詩の意味で決まる。迷ったら、息を止めずに素読して、自然に間が空く所を探す。流派の譜に指示があれば、それに従う。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "書き下し文を、意味を考えながら声に出して読む",
+      "自然に切れる所に線を引く",
+      "上の「切ってはいけない所」に線がないか確かめる",
+      "線の所だけで息を吸い、吟じてみる"
+    ]
+  },
+  "related_ids": [
+    "gihou-ikitsugi",
+    "gihou-niku-sansoku",
+    "gihou-iren",
+    "gihou-sodoku",
+    "yougo-kakikudashibun",
+    "gihou-futsume-fuen"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-futsume-fuen",
+  "category": "gihou",
+  "title": "不詰不延（詰めず、のばさず）",
+  "reading": "ふつめふえん",
+  "aliases": [
+    "熟語の読み方",
+    "言葉の間のび"
+  ],
+  "tags": [
+    "発音",
+    "詩文"
+  ],
+  "summary": "熟語は途中でのばさず、詰めすぎず、ひとまとまりで読む。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本詩吟学院の吟法の一つ。熟語の途中をのばしたり、逆に急いで詰めたりしない、という決まりである。"
+    },
+    {
+      "heading": "悪い例",
+      "text": "「去年（きょねん）」を「キョネーン」、「詩篇（しへん）」を「シヘーン」とのばす読み方。節に引っ張られて、言葉が崩れてしまう。"
+    },
+    {
+      "heading": "のばすのは語尾で",
+      "text": "詩吟は、一つの言葉を言い切ってから、最後の音をのばす。月刊「吟剣詩舞」の連載も、言葉の途中に節をつけてのばさないことを、詩吟の大きな特徴としている。"
+    },
+    {
+      "heading": "詰めすぎも避ける",
+      "text": "早口になると、聴き手は漢字を思い浮かべられない。漢詩の熟語は耳慣れないものが多いので、一音ずつの長さをそろえる。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "詩文の熟語を丸で囲む",
+      "手で拍をとり、一音ずつ同じ長さで読む",
+      "吟じて録音し、丸の中でのびていないか確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-kotobahakobi",
+    "gihou-nionsetsu-ippaku",
+    "gihou-brake",
+    "gihou-youon",
+    "gihou-kirikata",
+    "gihou-ginpou-gincho",
+    "gihou-utau-ginjiru"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第3回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00406/contents/00005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-yoin-yonshu",
+  "category": "gihou",
+  "title": "余韻の四つの引き方",
+  "reading": "よいんのよっつのひきかた",
+  "aliases": [
+    "余韻の引き方",
+    "余韻の種類"
+  ],
+  "tags": [
+    "節回し",
+    "技法"
+  ],
+  "summary": "平らに引く、高から中へ落とす、低へ下げる、高へ揺り上げる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本詩吟学院の「吟道奥義抄」に収められた木村岳風の教えでは、余韻の引き方を四つに分けている。節を覚えるときの地図になる。"
+    },
+    {
+      "heading": "四つの形",
+      "text": "・平らに引く：句の始まりや、節の終わりに\n・高い音から中くらいの音へ：揺り落とす\n・中くらいの音から低い音へ：平らに引き、終わりだけ下げる\n・中くらいの音から高い音へ：終わりを揺り上げる"
+    },
+    {
+      "heading": "高い所からの二通り",
+      "text": "さらに声を張り上げてから落とす形と、張り上げずにすぐ落とす形がある。前者は山場で、後者は控えめにしたい所で使い分ける。"
+    },
+    {
+      "heading": "次の音の準備",
+      "text": "余韻はただの飾りではない。次の高さへ自然に移り、間を整え、詩の気分を伝える役目がある。"
+    },
+    {
+      "heading": "流派による違い",
+      "text": "呼び名も節の形も流派で違う。自分の譜の節が四つのどれに近いかを考えると、整理しやすい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": [
+      "譜を見て、語尾の動きを四つに分けて印をつける",
+      "まず「平らに引く」だけを、音を揺らさずに練習する",
+      "落とす、下げる、上げるを、一つずつ加える",
+      "次の音を思い浮かべながら引く"
+    ]
+  },
+  "related_ids": [
+    "gihou-yoin",
+    "gihou-massugu",
+    "gihou-yuriotoshi",
+    "gihou-yuriage",
+    "gihou-honegumi",
+    "gihou-fushimawashi",
+    "gihou-mittsu-kion"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-mittsu-kion",
+  "category": "gihou",
+  "title": "三つの落ち着く音",
+  "reading": "みっつのおちつくおと",
+  "aliases": [
+    "基音",
+    "終わりの音",
+    "ラ・ミ・シ"
+  ],
+  "tags": [
+    "音程",
+    "仕組み"
+  ],
+  "summary": "節の終わりは、高いラ・真ん中のミ・低いシのどれかに落ち着く。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩吟の節は複雑に見えるが、終わる音は限られている。日本詩吟学院の「吟道奥義抄」は、高音部のラ、中ほどのミ、低音部のシの三つを、落ち着く音として示している。"
+    },
+    {
+      "heading": "覚え方",
+      "text": "ほかの音は、この三つへ向かう通り道と考える。迷ったら「いま、どの音へ帰ろうとしているのか」を考える。"
+    },
+    {
+      "heading": "出だしはファからミへ",
+      "text": "同じ資料では、吟じ出しは主音のミより半音ほど高いファで入り、吟じるうちにミへ落ち着くとしている。ファには寂しさと不安定さがあり、ミに戻ると安心する。"
+    },
+    {
+      "heading": "練習への生かし方",
+      "text": "節の終わりだけを取り出して、伴奏器で三つの音と照らす。途中の揺れが多少ずれても、終わりが合えば崩れて聞こえにくい。"
+    },
+    {
+      "heading": "音は目安",
+      "text": "ドレミは、近い音を借りて表したもの。邦楽の音とは細かな高さが少し違う、とも注意されている。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": [
+      "伴奏器でラ・ミ・シを順に鳴らし、声で合わせる",
+      "譜の節の終わりに、三つのどれかを書き込む",
+      "終わりの音だけを、先に鳴らしてから吟じる",
+      "伴奏器なしで吟じ、最後の音だけ確かめる"
+    ]
+  },
+  "related_ids": [
+    "gihou-shuon",
+    "gihou-in-onkai",
+    "gihou-kaimei",
+    "gihou-ontei-renshu",
+    "gihou-yoin-yonshu",
+    "gihou-ginjidashi"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-yokuyou",
+  "category": "gihou",
+  "title": "抑揚（イントネーション）",
+  "reading": "よくよう",
+  "aliases": [
+    "イントネーション",
+    "文の高低"
+  ],
+  "tags": [
+    "表現",
+    "アクセント"
+  ],
+  "summary": "アクセントは言葉の正しさ、抑揚は文の美しさと気持ち。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "アクセントは単語ごとの高い低い。抑揚は、文全体の高い低いのこと。日本詩吟学院の「吟道奥義抄」は、この二つを分けて考えている。"
+    },
+    {
+      "heading": "役割の違い",
+      "text": "アクセントは意味を正しく伝えるため。抑揚は、文を美しくし、伝えたい部分を際立たせるためにある。"
+    },
+    {
+      "heading": "どこにつけるか",
+      "text": "意味の上で強めたい言葉につけるのが原則。全部につけると、どこも目立たなくなる。"
+    },
+    {
+      "heading": "アクセントだけに縛られない",
+      "text": "同じ資料は、アクセントにこだわりすぎて不自然な吟が増えたとも述べ、詩文が自然に流れる工夫を求めている。"
+    },
+    {
+      "heading": "見つけ方",
+      "text": "詩の意味を、ふだんの言葉で人に話してみる。自然に声が高くなった所が、抑揚をつける候補になる。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "詩の意味を自分の言葉で話し、録音する",
+      "声が高くなった言葉に印をつける",
+      "アクセントを守りながら、印の所を少し際立たせて素読する",
+      "同じ気持ちで吟じる"
+    ]
+  },
+  "related_ids": [
+    "gihou-accent",
+    "gihou-kankyuu",
+    "gihou-shijou-hyougen",
+    "gihou-sodoku",
+    "gihou-tanchou"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-kyougin-jakugin",
+  "category": "gihou",
+  "title": "強吟・弱吟、高吟調・低吟調",
+  "reading": "きょうぎんじゃくぎん",
+  "aliases": [
+    "強吟",
+    "弱吟",
+    "高吟",
+    "低吟"
+  ],
+  "tags": [
+    "表現",
+    "用語"
+  ],
+  "summary": "強い弱いは言葉の勢い、高い低いは声の高さ。二つの軸で考える。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本詩吟学院の「吟道奥義抄」にある、吟じ方の呼び分け。似た言葉の「剛吟・柔吟」とあわせて覚えると整理しやすい。"
+    },
+    {
+      "heading": "二つの軸",
+      "text": "・強吟：気持ちが高ぶり、発声が強くなる吟じ方\n・弱吟：落ち着いて、しんみり味わう吟じ方\n・高吟調：声を高く張り上げる調子\n・低吟調：低く静かに味わう調子"
+    },
+    {
+      "heading": "一つの詩で切り替える",
+      "text": "川中島の詩の例では、起句は敵に気づかれないように進む様子を弱吟でしんみりと、承句で少し強め、転句から結句は無念さを強吟で、と示されている。"
+    },
+    {
+      "heading": "最後の一音",
+      "text": "同じ解説は、結句の最後の一音で気を抜かず、しっかり押さえることを求めている。強く吟じ切った後ほど、ここが甘くなりやすい。"
+    },
+    {
+      "heading": "強吟だけにしない",
+      "text": "舩川利夫氏は、一首すべてを強吟にすると、効果が薄れるうえ、聴き手も疲れると話している。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "詩の四句に「強」「弱」を書き込む",
+      "なぜそうするのか、場面を一言で書く",
+      "弱の句を、小さくても言葉がはっきり届く声で吟じる",
+      "弱から強へ変わる所だけをくり返す"
+    ]
+  },
+  "related_ids": [
+    "gihou-jugin-gougin",
+    "gihou-kankyuu",
+    "gihou-ginkawari",
+    "gihou-shijou-hyougen",
+    "yougo-gincho-no-shurui"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第51回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00397/contents/00007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-uraomote",
+  "category": "gihou",
+  "title": "裏声と表声を分ける練習",
+  "reading": "うらごえとおもてごえをわけるれんしゅう",
+  "aliases": [
+    "YUBAメソッド",
+    "裏声の練習"
+  ],
+  "tags": [
+    "発声",
+    "練習法",
+    "健康"
+  ],
+  "summary": "本番では使わなくても、裏声の練習が声の自由さにつながるという考え方。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩吟では、裏声のまま音をのばさないのが原則とされる。一方で、練習に裏声を取り入れる考え方もある。"
+    },
+    {
+      "heading": "分けてから混ぜる",
+      "text": "月刊「吟剣詩舞」2004年8月号は、声楽家で大学教授の弓場徹氏が考えた「YUBAメソッド」を紹介している。裏声と表声をはっきり分けて出す練習から始め、ほどよく混ざった声をめざすという。"
+    },
+    {
+      "heading": "よい裏声、よくない裏声",
+      "text": "芯があって響く裏声と、息がもれてすかすかの裏声は別のもの、とされる。練習では前者をめざす。"
+    },
+    {
+      "heading": "詩吟での例",
+      "text": "同じ記事は、テレビで見た大学の詩吟研究会の稽古に、この練習が使われていたと伝えている。無理のない発声への道として、研究する値打ちがあると書いている。"
+    },
+    {
+      "heading": "吟では地声が基本",
+      "text": "これは声の準備運動としての話。吟じるときに裏声へ逃げてよい、という意味ではない。取り入れるかどうかは先生に相談を。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "発声",
+    "practice_steps": [
+      "楽な高さで、裏声の「ホー」を短く出す",
+      "低めの高さで、表声の「アー」を短く出す",
+      "二つを交互に、混ざらないように五回ずつ",
+      "のどが疲れる前にやめ、いつもの発声へ移る"
+    ]
+  },
+  "related_ids": [
+    "gihou-jigoe-uragoe",
+    "gihou-uragoe-naosu",
+    "gihou-koe-karei",
+    "gihou-straw",
+    "gihou-kouon"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」2004年8月号「こんなこと知ってる？」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2004/00688/contents/0006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第14回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00727/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-shoso-renshu",
+  "category": "gihou",
+  "title": "少壮吟士たちの練習法",
+  "reading": "しょうそうぎんしたちのれんしゅうほう",
+  "aliases": [
+    "上手な人の練習",
+    "上達した人の話"
+  ],
+  "tags": [
+    "練習法",
+    "上達",
+    "大会"
+  ],
+  "summary": "同じ手本を2年聴く、一日一回だけ録音する。合格者が語った工夫。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "月刊「吟剣詩舞」には、難関を越えて少壮吟士になった人たちの対談が載っている。2002〜2005年の記事から、練習の工夫をまとめた。"
+    },
+    {
+      "heading": "手本を徹底して聴く",
+      "text": "ある人は、一人の先生の吟を「なぜこんなに母音がきれいなのか」が分かるまで、2年ほど聴き続けた。朝と晩、毎日テープを聴いた人もいる。"
+    },
+    {
+      "heading": "録音は他人の耳で",
+      "text": "時間を決めて稽古し、夕方に一回だけ吟じて録音し、他人になったつもりで聴く。これをほぼ毎日続けた人がいた。"
+    },
+    {
+      "heading": "苦手な題を作らない",
+      "text": "どの題も同じ出来になるまでくり返す。先輩からそう助言されたという。"
+    },
+    {
+      "heading": "まず音程、次に母音",
+      "text": "「上手下手は別にして、まず音程を完全に合わせる」「美しい母音を出すことを目標に」という声もあった。順番を決めると、練習が散らばらない。"
+    },
+    {
+      "heading": "長くかかるのが普通",
+      "text": "合格まで足かけ11年かかった人、53歳で合格した人もいる。落ちた年の練習も、吟じられる題を増やした年と考えると気が楽になる、と話す人もいた。"
+    }
+  ],
+  "fields": {
+    "difficulty": "上級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "手本にする吟を一つだけ決める",
+      "「なぜよいのか」を一つずつ書き出す",
+      "一日一回だけ、本番のつもりで録音する",
+      "他人の吟だと思って聴き、直す点を一つに絞る"
+    ]
+  },
+  "related_ids": [
+    "taikai-shosoginshi",
+    "gihou-tehon",
+    "gihou-rokuon-jiko-bunseki",
+    "gihou-mimikopi",
+    "gihou-nobinayami",
+    "taikai-kadaigin",
+    "gihou-koe-yasumu"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」2005年7月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2005/00402/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年8月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00562/contents/003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2003年7月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00721/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2003年10月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00724/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年10月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00564/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-koe-yasumu",
+  "category": "gihou",
+  "title": "声の調子が悪いときの休み方",
+  "reading": "こえのちょうしがわるいときのやすみかた",
+  "aliases": [
+    "声が出ない日",
+    "練習を休む"
+  ],
+  "tags": [
+    "悩み",
+    "健康",
+    "練習法"
+  ],
+  "summary": "不調のときに練習を増やすと、さらに出なくなる。休む勇気も練習のうち。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "調子が悪いと、不安で練習を増やしたくなる。けれども、それで声を失った人の話が残っている。"
+    },
+    {
+      "heading": "合格者の体験",
+      "text": "月刊「吟剣詩舞」2004年の対談で、ある少壮吟士は、不調なのに普段より練習を重ね、大会の3日前に声がまったく出なくなったと語っている。頑張りすぎて声をだめにすることもあるので、休む勇気も必要だという。"
+    },
+    {
+      "heading": "一週間休んで本番へ",
+      "text": "別の人は、本番の一週間前に声の調子を崩し、一週間声を休ませて臨み、合格した。それまでの積み重ねがあったので、不安はなかったという。"
+    },
+    {
+      "heading": "休む間にできること",
+      "text": "・手本の吟を聴く\n・頭の中で吟じる\n・詩の意味を調べる\n・アクセントを確かめる\n声を使わなくても、吟は進められる。"
+    },
+    {
+      "heading": "受診の目安",
+      "text": "声がれが数週間続く、痛みがある、というときは、休むだけで済ませず耳鼻咽喉科へ。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "朝、小さな声で「ア」をのばし、いつもと比べる",
+      "かすれや痛みがあれば、その日は吟じないと決める",
+      "手本を聴きながら、頭の中で一緒に吟じる",
+      "翌日、軽い発声から様子を見る"
+    ]
+  },
+  "related_ids": [
+    "gihou-nodo-care",
+    "gihou-koe-kasure",
+    "taikai-toujitsu",
+    "gihou-shoso-renshu",
+    "gihou-renzoku"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」2004年9月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2004/00689/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2003年7月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00721/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-utau-ginjiru",
+  "category": "gihou",
+  "title": "「うたう」と「吟じる」の違い",
+  "reading": "うたうとぎんじるのちがい",
+  "aliases": [
+    "歌になってしまう",
+    "きれいなのに入賞しない"
+  ],
+  "tags": [
+    "表現",
+    "上達"
+  ],
+  "summary": "言葉を言い切ってから節が来る。言葉の中に節が入ると歌になる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "声も節もきれいなのに、詩吟らしく聞こえない。ある少壮吟士は、その理由を「吟じているのではなく、うたっているから」と説明している。"
+    },
+    {
+      "heading": "節の入る場所",
+      "text": "その人の考えでは、吟じるとは、言葉を言った後に節回しが出てくること。うたうとは、言葉の中にメロディーが入ってしまうこと。"
+    },
+    {
+      "heading": "「春雨」で比べる",
+      "text": "月刊「吟剣詩舞」の連載も同じことを述べている。歌なら「ハールーサーメー」と音の間をのばす。詩吟では「はるさめ」と言い切り、語尾だけをのばす。"
+    },
+    {
+      "heading": "直し方",
+      "text": "節を外して素読し、言葉のまとまりを確かめる。その読み方を変えずに、語尾にだけ節をのせる。"
+    },
+    {
+      "heading": "歌謡吟詠は別",
+      "text": "歌と組み合わせる吟詠歌謡などでは、歌の部分は歌らしくてよい。場面によって切り替える。"
+    }
+  ],
+  "fields": {
+    "difficulty": "中級",
+    "skill_type": "節回し",
+    "practice_steps": [
+      "一句を素読して録音する",
+      "節をつけて吟じ、録音する",
+      "二つを聴き比べ、言葉の途中がのびた所を探す",
+      "その所だけ、読みの速さに戻して吟じ直す"
+    ]
+  },
+  "related_ids": [
+    "gihou-karaoke-chigai",
+    "gihou-shiginrashii-koe",
+    "gihou-kotobahakobi",
+    "yougo-katarimono",
+    "gihou-futsume-fuen",
+    "gihou-sodoku"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」2003年10月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00724/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第3回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00406/contents/00005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "gihou-shi-erabi",
+  "category": "gihou",
+  "title": "詩の選び方（時・処・位）",
+  "reading": "しのえらびかた",
+  "aliases": [
+    "吟題の選び方",
+    "何を吟じるか"
+  ],
+  "tags": [
+    "詩文",
+    "本番",
+    "初心者"
+  ],
+  "summary": "いつ、どこで、誰に向けて。その場に合う詩を選ぶ。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本詩吟学院の「吟道奥義抄」には、明治から昭和の言論人・徳富蘇峰の「吟詠十則」から、詩の選び方が引かれている。"
+    },
+    {
+      "heading": "時・処・位",
+      "text": "詩を吟じるときは、時と場所と立場をわきまえ、それに合うものを選ぶ。祝いの席に別れの詩は合わず、春の会に秋の詩は落ち着かない。"
+    },
+    {
+      "heading": "大勢の前では分かりやすい詩を",
+      "text": "聴き手が多いときは、平易で親しみやすい詩を選ぶ。詩吟に詳しい人の集まりなら、別の選び方をしてよい、とされる。"
+    },
+    {
+      "heading": "声に合うかどうかも見る",
+      "text": "全国大会の年少の部で入賞した人の先生は、何曲か吟じさせて、声の出しやすい題を選んだと話している。"
+    },
+    {
+      "heading": "迷ったら",
+      "text": "・季節が合うか\n・自分の声で無理なく吟じられるか\n・意味を自分の言葉で話せるか\nこの三つで絞ると選びやすい。"
+    }
+  ],
+  "fields": {
+    "difficulty": "初級",
+    "skill_type": "練習法",
+    "practice_steps": [
+      "吟じる場の季節、場所、聴く人を書き出す",
+      "合いそうな詩を三つ選ぶ",
+      "三つとも一節ずつ吟じ、声の出しやすさを比べる",
+      "詩の意味を一分で話せるものに決める"
+    ]
+  },
+  "related_ids": [
+    "yougo-gindai",
+    "gihou-shijou-hyougen",
+    "gihou-honsu",
+    "taikai-kadaigin",
+    "bansou-kyoku-erabi"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2001年4月号「吟剣詩舞の若人に聞く」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00396/contents/00013.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
 }
 );

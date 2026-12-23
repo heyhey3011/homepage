@@ -454,6 +454,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "吟詠への貢献",
       "text": "日本吟剣詩舞振興会に招かれて吟詠の作曲・編曲を担当し、吟詠の音楽性を高めることに力を注いだ。発声や発音を音楽と日本語の両面から説明し、著書『吟詠の発声法と発音』にまとめている。振興会の月刊誌で続く音楽講座にも、その考え方が受け継がれている。"
+    },
+    {
+      "heading": "発声の方法をまとめる仕事",
+      "text": "月刊「吟剣詩舞」で「吟詠上達のアドバイス」を1997年から57回にわたって連載。続いて、少壮吟士たちの原案をもとにした「吟詠・発声の要点」（全28回、2001年12月号〜2004年3月号）を監修した。姿勢、呼吸、響き、発音を順に説明した、詩吟の発声の手引きである。"
+    },
+    {
+      "heading": "考え方",
+      "text": "大声や力みに頼らず、響きで聴かせること。言葉、とくに子音を大切にすること。詩吟を音楽として磨くこと。連載では、この三つがくり返し説かれている。"
     }
   ],
   "fields": {
@@ -466,7 +474,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-hougaku-bansou",
     "bansou-guide-kara-cd",
     "gihou-boin-shiin-hatsuon",
-    "bansou-tsukekata"
+    "bansou-tsukekata",
+    "gihou-karada-kyoumei",
+    "gihou-shiin-taisetsu"
   ],
   "sources": [
     {
@@ -486,12 +496,30 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-13928/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第1回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00404/contents/00007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第28回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00729/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第57回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00403/contents/00006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "jinbutsu-suzuhana-yuko",

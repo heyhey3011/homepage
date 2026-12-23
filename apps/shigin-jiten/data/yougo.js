@@ -424,7 +424,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-haikugin",
     "yougo-shintaishi",
     "yougo-toushisen",
-    "yougo-nihon-gaishi"
+    "yougo-nihon-gaishi",
+    "gihou-shi-erabi",
+    "taikai-kadaigin"
   ],
   "sources": [
     {
@@ -471,7 +473,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-hyousoku",
     "yougo-kintaishi",
     "yougo-gogon-shichigon",
-    "yougo-santaishi"
+    "yougo-santaishi",
+    "yougo-ippentai"
   ],
   "sources": [
     {
@@ -607,7 +610,8 @@ window.SHIGIN_DAIJITEN.entries.push(
   },
   "related_ids": [
     "yougo-kundokubun",
-    "yougo-gogon-shichigon"
+    "yougo-gogon-shichigon",
+    "gihou-kirikata"
   ],
   "sources": [
     {
@@ -862,7 +866,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-dokugin",
     "yougo-rengin",
     "yougo-kouseigin",
-    "taikai-gougin-soroi"
+    "taikai-gougin-soroi",
+    "yougo-ippentai"
   ],
   "sources": [
     {
@@ -902,7 +907,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-dokugin",
     "yougo-gougin",
     "yougo-kouseigin",
-    "yougo-koshi"
+    "yougo-koshi",
+    "yougo-ippentai"
   ],
   "sources": [
     {
@@ -2208,7 +2214,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-meiji-ryuko",
     "gihou-kobushi",
     "gihou-ginjidashi",
-    "yougo-gincho-no-shurui"
+    "yougo-gincho-no-shurui",
+    "yougo-katarimono"
   ],
   "sources": [
     {
@@ -2512,7 +2519,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "yougo-rengin",
     "yougo-gougin",
     "yougo-ginkenshibu",
-    "dougu-hatsu-soroeru"
+    "dougu-hatsu-soroeru",
+    "yougo-ippentai"
   ],
   "sources": [
     {
@@ -2570,7 +2578,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "gihou-jugin-gougin",
     "yougo-biwa-to-shigin",
     "yougo-hankou-shijuku-ginpu",
-    "jinbutsu-nagata-kinshin"
+    "jinbutsu-nagata-kinshin",
+    "gihou-kyougin-jakugin"
   ],
   "sources": [
     {
@@ -3320,5 +3329,247 @@ window.SHIGIN_DAIJITEN.entries.push(
   "video_ids": [],
   "performer_ids": [],
   "updated": "2026-12-22"
+}
+);
+
+// ----- 2026-12-23 追加分（先人・各流派のノウハウ編） -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "yougo-zanshin",
+  "category": "yougo",
+  "title": "残心",
+  "reading": "ざんしん",
+  "aliases": [
+    "吟じ終わり",
+    "終わり方"
+  ],
+  "tags": [
+    "作法",
+    "本番",
+    "用語"
+  ],
+  "summary": "最後の余韻を引き終え、息を整えるまで気を抜かないこと。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本詩吟学院の「吟道奥義抄」は、結句の余韻を引き終わり、呼吸を整えて吟じ終わりとすることを「残心」と呼んでいる。"
+    },
+    {
+      "heading": "もとは武道などの言葉",
+      "text": "剣道や弓道でも、技を終えた後の心構えを指して使われる。"
+    },
+    {
+      "heading": "なぜ大切か",
+      "text": "声が止まった瞬間に肩を落としたり歩き出したりすると、詩の世界がそこで切れてしまう。聴き手は、吟じる人が動くまで余韻の中にいる。"
+    },
+    {
+      "heading": "やり方",
+      "text": "最後の音を止める。そのまま動かず、静かに息を整える。それから礼に移る。礼の形は会の決まりに従う。"
+    }
+  ],
+  "fields": {
+    "term_type": "作法"
+  },
+  "related_ids": [
+    "gihou-yoin",
+    "gihou-shosa",
+    "gihou-tome",
+    "taikai-butaisode",
+    "gihou-ma"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "yougo-ippentai",
+  "category": "yougo",
+  "title": "一返体と重返体",
+  "reading": "いっぺんたいとじゅうへんたい",
+  "aliases": [
+    "重返体",
+    "くり返して吟じる",
+    "陽関三畳"
+  ],
+  "tags": [
+    "用語",
+    "歴史",
+    "合吟"
+  ],
+  "summary": "一度だけ吟じるのが一返体。くり返して吟じるのが重返体。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩を何回吟じるかによる分け方。いまの詩吟は、ほとんどが一度だけ吟じる一返体である。"
+    },
+    {
+      "heading": "重返体",
+      "text": "同じ詩を、形を変えながらくり返して吟じる。朗吟が盛んだった昔に行われたという。"
+    },
+    {
+      "heading": "いまに残る例",
+      "text": "王維の「元二の安西に使するを送る」は、結句をくり返す「陽関三畳」の吟じ方で知られる。重返体のなごりとされる。"
+    },
+    {
+      "heading": "合吟に向く",
+      "text": "日本詩吟学院の「吟道奥義抄」に載る木村岳風の解説は、合吟などで大いに使うべきもので、研究すれば面白いと述べている。くり返すたびに、人数や強さを変える工夫ができる。"
+    }
+  ],
+  "fields": {
+    "term_type": "吟じ方"
+  },
+  "related_ids": [
+    "yougo-gougin",
+    "yougo-kouseigin",
+    "yougo-rengin",
+    "yougo-zekku"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "yougo-issei-nisetsu",
+  "category": "yougo",
+  "title": "一声二節三品（修得の順番）",
+  "reading": "いっせいにせつさんぴん",
+  "aliases": [
+    "一節二声三品",
+    "一品二魄三節四声",
+    "声十年"
+  ],
+  "tags": [
+    "用語",
+    "上達"
+  ],
+  "summary": "声、節、品。詩吟を仕上げていく順番を表す古い言葉。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "詩吟の世界に伝わる、上達の順番と大切なものの順番を表す言葉。日本詩吟学院の「吟道奥義抄」に、いくつかの形が載っている。"
+    },
+    {
+      "heading": "仕上げる順番",
+      "text": "「一声、二節、三品」。まず声、次に節、そして品格。別の章では、昔から「一節、二声、三品」ともいうとあり、順番の伝わり方は一つではない。"
+    },
+    {
+      "heading": "大切なものの順番",
+      "text": "「一品、二魄（はく）、三節、四声」。品格がもっとも上で、次が気迫、節、声と続く。練習の順番とは逆になっているのが面白い。"
+    },
+    {
+      "heading": "声十年、間取り十年、節十年",
+      "text": "どれも身につくまでに長い年月がかかる、という意味を語呂よく言ったもの。本当に30年かかるという意味ではない。"
+    },
+    {
+      "heading": "いまの練習に生かすなら",
+      "text": "声が整わないうちに細かな節を追っても、身につきにくい。行き詰まったら、一つ前の段階に戻ってみる。"
+    }
+  ],
+  "fields": {
+    "term_type": "心得"
+  },
+  "related_ids": [
+    "gihou-honegumi",
+    "gihou-nobinayami",
+    "gihou-shoshinsha-saisho",
+    "gihou-ginpou-gincho"
+  ],
+  "sources": [
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "yougo-katarimono",
+  "category": "yougo",
+  "title": "語り物と歌い物",
+  "reading": "かたりものとうたいもの",
+  "aliases": [
+    "語り物",
+    "歌い物",
+    "言霊"
+  ],
+  "tags": [
+    "用語",
+    "邦楽",
+    "歴史"
+  ],
+  "summary": "言葉を大事にする「語り」の芸。詩吟はこちらに入るとされる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "日本の声の芸は、大きく「語り物」と「歌い物」に分けられる。"
+    },
+    {
+      "heading": "二つの違い",
+      "text": "・語り物：平家琵琶、浄瑠璃、義太夫など。物語を、言葉をはっきりさせて聴かせる\n・歌い物：長唄、端唄、小唄など。節回しの美しさを優先する"
+    },
+    {
+      "heading": "詩吟はどちらか",
+      "text": "月刊「吟剣詩舞」の連載は、詩吟は心や景色をうたった詩も扱うが、吟じ方からいえば語り物だとしている。言葉の途中に節をつけず、語尾だけをのばすからである。"
+    },
+    {
+      "heading": "言霊（ことだま）",
+      "text": "日本では古くから、言葉には不思議な力が宿ると考えられてきた。言葉を粗末にしないこの考えが、語り物に受け継がれたと説明されている。"
+    },
+    {
+      "heading": "知っていると役立つこと",
+      "text": "迷ったとき「これは語りだ」と思い出すと、節よりも言葉を優先できる。"
+    }
+  ],
+  "fields": {
+    "term_type": "分類"
+  },
+  "related_ids": [
+    "yougo-biwa-to-shigin",
+    "gihou-utau-ginjiru",
+    "gihou-shiin-taisetsu",
+    "gihou-sodoku",
+    "gihou-karaoke-chigai"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第3回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00406/contents/00005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠・発声の要点」第2回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00405/contents/00008.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
 }
 );

@@ -55,7 +55,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "dougu-goukin-soroi",
     "dougu-hatsu-soroeru",
     "dougu-kenbu-ishou",
-    "dougu-shibu-ishou"
+    "dougu-shibu-ishou",
+    "taikai-mochimono"
   ],
   "sources": [
     {
@@ -251,7 +252,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "dougu-butai-ishou",
     "bansou-onsource-nyushu",
     "gihou-conductor",
-    "yougo-kouseigin"
+    "yougo-kouseigin",
+    "taikai-mochimono"
   ],
   "sources": [
     {
