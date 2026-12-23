@@ -89,6 +89,6 @@
 
 ## 関連データベース・ポータル（詩吟の入口）
 - [詩吟の入口 トップページ](https://shigin-portal.com/): 全国5,000件の詩吟教室マップ・詩吟の始め方・学習ツール
-- [漢詩の図書館（450首データベース）](https://shigin-portal.com/apps/kanshi-jiten/): 中国・日本の漢詩450首の検索データベース
+- [漢詩の図書館（550首データベース）](https://shigin-portal.com/apps/kanshi-jiten/): 中国・日本の漢詩550首の検索データベース
 - [詩吟大辞典](https://shigin-portal.com/apps/shigin-jiten/): 詩吟の技法・流派・大会・用語・人物の解説辞典（1項目1ページ、出典つき）
 - [詩吟大辞典 五十音の索引](https://shigin-portal.com/apps/shigin-jiten/gojuon/): 全項目の一覧
