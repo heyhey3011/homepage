@@ -272,12 +272,14 @@ h2,
 </style>
     <style id="free-tools-style">
         /* 無料ツール欄（2026-11-29）：スマホでは2列の小さめカードにして縦の長さを抑える */
-        #free-tools h3 { font-size: 1.1rem; }
-        #free-tools .card__title { font-size: 1.05rem; margin-bottom: .3rem; }
+        /* 見出しは「やりたいこと」→「道具の名前」の順に目へ入るよう、色と大きさで差をつける（2026-12-23） */
+        #free-tools h3 { font-size: 1.6rem; line-height: 1.4; color: #fff; background: var(--color-deep-green-dark); border-radius: 10px; padding: .5rem 1.1rem; }
+        #free-tools .card__title { font-family: var(--font-body); font-size: 1.4rem; line-height: 1.4; color: var(--color-deep-green-dark); margin-bottom: .5rem; padding-left: .65rem; border-left: 6px solid var(--color-matcha); }
         @media (max-width: 640px) {
             #free-tools .grid { grid-template-columns: 1fr 1fr; gap: .6rem; }
             #free-tools .card__body { padding: .85rem .8rem; }
-            #free-tools .card__title { font-size: .95rem; }
+            #free-tools h3 { font-size: 1.25rem; padding: .45rem .8rem; }
+            #free-tools .card__title { font-size: 1.05rem; padding-left: .45rem; border-left-width: 4px; }
             #free-tools .card__text { font-size: .8rem; line-height: 1.55; }
             #free-tools .card__arrow { font-size: .8rem; }
         }
@@ -434,7 +436,7 @@ h2,
                     <a href="kanshi-kyoyo/" data-link="tools.kanshiKyoyo" class="card reveal">
                         <div class="card__body">
                             <h4 class="card__title">漢詩の教養</h4>
-                            <p class="card__text">春望や静夜思など、名詩を1首ずつ。書き下し文・現代語訳・背景をじっくり読めます。</p>
+                            <p class="card__text">3分の漢詩動画と「〇〇の生涯」を、書き下し文・現代語訳・解説つきで1首ずつ味わえます。</p>
                             <span class="card__arrow">読む →</span>
                         </div>
                     </a>

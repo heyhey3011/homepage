@@ -548,12 +548,7 @@ function bindEvents() {
   elements.tabList.addEventListener("click", () => switchView("list"));
   elements.tabMap.addEventListener("click", () => switchView("map"));
 
-  // モバイル用: 絞り込みの開閉
-  elements.filtersToggle.addEventListener("click", () => {
-    const open = elements.filtersBar.classList.toggle("open");
-    elements.filtersToggle.classList.toggle("open", open);
-    elements.filtersToggle.setAttribute("aria-expanded", String(open));
-  });
+  // 絞り込みの開閉と枠の並べ方は panel.js
 
   elements.detailClose.addEventListener("click", closeDetail);
   elements.detailOverlay.addEventListener("click", closeDetail);
@@ -839,6 +834,7 @@ function applyFilters() {
   renderMarkers();
   updateCount();
   updateHash();
+  if (window.MapPanel) window.MapPanel.showPicked();
 }
 
 // モバイルの「絞り込み」ボタンに選択中の条件数を表示する
