@@ -34,7 +34,9 @@ function setup(instant='2026-09-17T03:00:00Z',search='') {
 const today='2026-09-17';
 const ui=setup();
 assert.equal(ui.maps.length,47);
-assert.equal(ui.visible().length,expected(e=>e.scope==='national'&&e.date>=today));
+assert.equal(ui.visible().length,expected(e=>e.date>=today));
+// 初期表示は地域の催事も含む。?view=national で全国大会だけに絞れる。
+assert.equal(setup(undefined,'?view=national').visible().length,expected(e=>e.scope==='national'&&e.date>=today));
 assert.equal(ui.nodes.get('period-upcoming').attributes['aria-selected'],'true');
 assert.equal(ui.nodes.get('archive-notice').hidden,true);
 assert.deepEqual(ui.panels().map(p=>p.dataset.month),['2026-09','2026-10']);
@@ -83,7 +85,7 @@ dates.nodes.get('calendar-next').fire('click');dates.day('2026-11-03').children[
 dates.change('calendar-month','2026-12');assert.deepEqual(dates.panels().map(p=>p.dataset.month),['2026-12','2027-01']);
 assert.equal(dates.panels()[0].children.at(-1).disabled,expected(e=>e.date.startsWith('2026-12'))===0);
 const pastLink=setup(undefined,'?date=2026-09-12');assert.equal(pastLink.nodes.get('period-past').attributes['aria-selected'],'true');assert.equal(pastLink.visible().length,expected(e=>e.date==='2026-09-12'));
-for(const query of ['?date=2026-02-30','?date=9999-01-01','?view=bad&period=bad&prefecture=bad&region=bad','?month=2026-13'])assert.equal(setup(undefined,query).visible().length,expected(e=>e.scope==='national'&&e.date>=today));
+for(const query of ['?date=2026-02-30','?date=9999-01-01','?view=bad&period=bad&prefecture=bad&region=bad','?month=2026-13'])assert.equal(setup(undefined,query).visible().length,expected(e=>e.date>=today));
 const inconsistent=setup(undefined,'?region=tohoku&prefecture=東京都');assert.equal(inconsistent.nodes.get('event-region').value,'kanto');assert.ok(inconsistent.visible().every(c=>c.dataset.prefecture==='東京都'));
 ui.periodTabs[0].fire('keydown',{key:'End',preventDefault(){}});assert.equal(ui.periodTabs[1].attributes['aria-selected'],'true');assert.equal(ui.periodTabs[1].focused,true);
 const boundary=setup('2026-09-20T14:59:00Z'),first=boundary.panels()[0];boundary.timers[0]();assert.equal(boundary.panels()[0],first);

@@ -8,7 +8,7 @@
   const region = $('event-region'), prefecture = $('event-prefecture'), monthSelect = $('calendar-month');
   const prefectures=Array.from(prefecture.options).filter(o=>o.value).map(o=>({name:o.value,region:o.dataset.region}));
   const regions=Array.from(region.options).filter(o=>o.value).map(o=>({id:o.value,label:o.textContent}));
-  let scope='national', period='upcoming', dateFilter='', calendarMonth=todayInJapan().slice(0,7), lastToday='', mapGroups=[];
+  let scope='prefecture', period='upcoming', dateFilter='', calendarMonth=todayInJapan().slice(0,7), lastToday='', mapGroups=[];
   const pad=(n)=>String(n).padStart(2,'0');
   function todayInJapan() {
     const parts=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
@@ -169,7 +169,7 @@
     for(const tab of periodTabs){const selected=tab.dataset.period===period;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;}
     renderCalendar(today); renderMap(today);
     const params=new URLSearchParams();
-    if(scope!=='national')params.set('view',scope); if(past)params.set('period','past');
+    if(scope==='national')params.set('view',scope); if(past)params.set('period','past');
     if(region.value)params.set('region',region.value); if(prefecture.value)params.set('prefecture',prefecture.value);
     if(dateFilter)params.set('date',dateFilter); if(calendarMonth!==today.slice(0,7))params.set('month',calendarMonth);
     try{history.replaceState(null,'',location.pathname+(params.size?'?'+params.toString():'')+location.hash);}catch(_){/* ローカルファイル表示 */}
@@ -193,7 +193,7 @@
   function changeMonth(value){calendarMonth=value;if(dateFilter)dateFilter=value;filter();}
   function selectTab(value){scope=value;dateFilter='';filter();}
   const params=new URLSearchParams(location.search), currentMonth=calendarMonth;
-  if(params.get('view')==='prefecture')scope='prefecture';
+  if(params.get('view')==='national')scope='national';
   // 旧URLの period=all は予定表示へ移行。過去分を混ぜた状態を復元しない。
   if(params.get('period')==='past'){period='past';calendarMonth=shiftMonth(currentMonth,-1);}
   if(regions.some(r=>r.id===params.get('region')))region.value=params.get('region');

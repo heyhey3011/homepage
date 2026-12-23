@@ -37,16 +37,6 @@
       <p>全国大会・コンサート・発表会を、地図と日付から。気になる吟を、会場で楽しみませんか。</p>
     </div>
 
-    <aside class="visit-manners" aria-labelledby="manners-title">
-      <h2 id="manners-title">はじめての見学へ。大切にしたい4つのマナー</h2>
-      <ol>
-        <li><div><strong>受付で、ひとこと</strong><small>「詩吟に興味があって見に来ました」とお伝えください。</small></div></li>
-        <li><div><strong>入退場は、吟詠の合間に</strong><small>吟詠中は入場したり、席を立ったりしないようにしましょう。</small></div></li>
-        <li><div><strong>落ち着いた服装で</strong><small>スーツまでは不要です。会場に合った落ち着いた服装でお越しください。</small></div></li>
-        <li><div><strong>吟詠中の私語は厳禁</strong><small>おしゃべりを控え、舞台の声に耳を傾けましょう。</small></div></li>
-      </ol>
-    </aside>
-
     <div class="event-period-tabs" role="tablist" aria-label="開催時期">
       <button type="button" role="tab" id="period-upcoming" data-period="upcoming" aria-selected="true" aria-controls="event-browse" disabled>これからの予定</button>
       <button type="button" role="tab" id="period-past" data-period="past" aria-selected="false" aria-controls="event-browse" tabindex="-1" disabled>アーカイブス</button>
@@ -99,10 +89,10 @@
 
     <section id="event-search" aria-label="大会・公演を探す">
       <div class="event-tabs" role="tablist" aria-label="探し方">
-        <button type="button" role="tab" id="tab-national" aria-selected="true" aria-controls="event-panel" data-scope="national" disabled>全国大会・公演</button>
-        <button type="button" role="tab" id="tab-prefecture" aria-selected="false" aria-controls="event-panel" data-scope="prefecture" tabindex="-1" disabled>地域の催事も含める</button>
+        <button type="button" role="tab" id="tab-prefecture" aria-selected="true" aria-controls="event-panel" data-scope="prefecture" disabled>すべての大会・公演</button>
+        <button type="button" role="tab" id="tab-national" aria-selected="false" aria-controls="event-panel" data-scope="national" tabindex="-1" disabled>全国大会だけ</button>
       </div>
-      <div id="event-panel" role="tabpanel" aria-labelledby="tab-national">
+      <div id="event-panel" role="tabpanel" aria-labelledby="tab-prefecture">
         <div class="event-controls">
           <p class="event-period-status" id="event-period-status">これからの予定を表示中</p>
           <p class="event-update">情報確認日：<time datetime="{{UPDATED}}">{{UPDATED}}</time></p>
@@ -122,6 +112,22 @@
       </div>
     </section>
     </div>
+
+    <aside class="visit-manners" aria-labelledby="manners-title">
+      <h2 id="manners-title">はじめての見学へ。大切にしたい4つのマナー</h2>
+      <ol>
+        <li><div><strong>受付で、ひとこと</strong><small>「詩吟に興味があって見に来ました」とお伝えください。</small></div></li>
+        <li><div><strong>入退場は、吟詠の合間に</strong><small>吟詠中は入場したり、席を立ったりしないようにしましょう。</small></div></li>
+        <li><div><strong>落ち着いた服装で</strong><small>スーツまでは不要です。会場に合った落ち着いた服装でお越しください。</small></div></li>
+        <li><div><strong>吟詠中の私語は厳禁</strong><small>おしゃべりを控え、舞台の声に耳を傾けましょう。</small></div></li>
+      </ol>
+    </aside>
+
+    <section class="event-notes" aria-labelledby="event-next-title">
+      <h2 id="event-next-title">聴いてみて、自分でも吟じたくなったら</h2>
+      <p><a href="../apps/kyoshitsu-map/">近くの詩吟教室を探す</a>／<a href="../beginner/">詩吟の始め方を読む</a></p>
+      <p>大会や発表会に向けて練習中の方は、録音を送ると個別のアドバイスが届く<a href="../dojo-details.html">吟猫道場</a>もご利用いただけます。</p>
+    </section>
 
     <section class="event-notes" aria-labelledby="event-notes-title">
       <h2 id="event-notes-title">見学の前に、もうひとつ</h2>

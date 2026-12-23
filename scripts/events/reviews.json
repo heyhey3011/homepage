@@ -663,53 +663,55 @@
       }
     },
     "E081": {
-      "record_sha256": "343079c4f72f950c41566d2fb0a9357fd676b9ba528fbd99912b76e4e908c5c4",
-      "reviewed_at": "2026-10-05",
+      "record_sha256": "0340d67d4dc2f3519c71ea12a725aa04fcc88a3b031add52605a2ddaef6e00e7",
+      "reviewed_at": "2026-12-23",
       "decision": "verified",
-      "cross_check": "主催者の第38回応募要項PDFと2026年10月4日最新版のネット申込ページを再照合。PDFの日程表は画像で地区の列と日付・会場の行を確認。同一主催者の資料であり独立した会場予定表との照合は未実施。郵送締切とネット締切を区別した。",
+      "cross_check": "主催者サイトの申込終了告知と、参加団体の案内（1月22日・江東区文化センター）を照合。",
       "checks": {
         "identity": {
           "result": "verified",
           "urls": [
-            "https://nissikyo.jp/wp-content/uploads/2026/06/38ouboyoukounado_s.pdf"
+            "https://rokokai.sakura.ne.jp/event.html"
           ],
-          "note": "第38回日本詩吟選手権 東京東部地区予選として当該開催年の原文と照合。別年度・別地区・別部門の名称と区別。"
+          "note": "原文の催事名と主催を照合。第38回日本詩吟選手権 東京東部地区予選（日本詩吟協会）。"
         },
         "schedule": {
           "result": "verified",
           "urls": [
-            "https://nissikyo.jp/wp-content/uploads/2026/06/38ouboyoukounado_s.pdf"
+            "https://rokokai.sakura.ne.jp/event.html"
           ],
-          "note": "PDFの日程表画像の東京東部行、令和9年1月22日金曜日。令和8年と取り違えない。時刻未掲載。"
+          "note": "原文の開催日2027-01-22を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
         },
         "location": {
           "result": "verified",
           "urls": [
-            "https://nissikyo.jp/wp-content/uploads/2026/06/38ouboyoukounado_s.pdf"
+            "https://nissikyo.jp/wp-content/uploads/2026/06/38ouboyoukounado_s.pdf",
+            "https://nissikyo.jp/38moushikomi/",
+            "https://nissikyo.jp/",
+            "https://rokokai.sakura.ne.jp/event.html"
           ],
-          "note": "原文の会場は江東区文化センター。東京都・江東区の会場として、Googleマップ検索語の県・市・施設名と照合。"
+          "note": "原文の会場は江東区文化センター。番地は未確認のため住所はnull。"
         },
         "admission": {
           "result": "unknown",
           "urls": [
-            "https://nissikyo.jp/wp-content/uploads/2026/06/38ouboyoukounado_s.pdf"
+            "https://rokokai.sakura.ne.jp/event.html"
           ],
-          "note": "第38回の要項に記載された地区3,000円・首都圏4,000円・全国5,000円は出場参加費。観覧料は明記がなくunknown/nullを維持。"
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
         },
         "audience": {
           "result": "unknown",
           "urls": [
-            "https://nissikyo.jp/wp-content/uploads/2026/06/38ouboyoukounado_s.pdf"
+            "https://rokokai.sakura.ne.jp/event.html"
           ],
-          "note": "開催日・会場の案内には一般見学可否・観覧申込条件の明記なし。出場者・会員向け開催案内だけでは一般入場可と判断せずunknownを維持。"
+          "note": "一般観覧の可否の明記なし。"
         },
         "latest_notice": {
           "result": "verified",
           "urls": [
-            "https://nissikyo.jp/wp-content/uploads/2026/06/38ouboyoukounado_s.pdf",
-            "https://nissikyo.jp/38moushikomi/"
+            "https://nissikyo.jp/"
           ],
-          "note": "10月5日にPDF画像と10月4日版ネット申込案内を再照合。千葉北部のネット締切は10月7日正午。要項の郵送締切とは別条件で、当該回の日付・会場変更は確認範囲にない。一般観覧条件の明記はない。"
+          "note": "主催者サイトで首都圏6地区の申込受付終了（12月22日付）を確認。中止・延期の記載は見当たらない。"
         }
       }
     },
@@ -1690,106 +1692,106 @@
       }
     },
     "E103": {
-      "record_sha256": "a7375d8014ebdfee32206672367db80523c0fa42ce4ccb975c1813331995defa",
-      "reviewed_at": "2026-10-05",
+      "record_sha256": "0ac40ea0b3a594e039946b22b0d966b43921d45891512004d5d766fe3eee837c",
+      "reviewed_at": "2026-12-23",
       "decision": "verified",
-      "cross_check": "日程・大会名は主催者の6月18日告知一資料による。会場公式でエポックなかはらの所在地を独立照合。会場の2027年6月催事予定による日程確認は未実施。",
+      "cross_check": "主催者の告知一資料で再確認。別資料との照合はできていない。",
       "checks": {
         "identity": {
           "result": "verified",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "岳精流日本吟院 創流50周年記念全国吟道大会として当該開催年の原文と照合。別年度・別地区・別部門の名称と区別。"
+          "note": "原文の催事名と主催を照合。岳精流日本吟院 創流50周年記念全国吟道大会（岳精流日本吟院総本部）。"
         },
         "schedule": {
           "result": "verified",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "2026年6月18日告知の「令和9年」は2027年。創流50周年大会の6月19日土曜日を照合。時刻は未告知。"
+          "note": "原文の開催日2027-06-19を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
         },
         "location": {
           "result": "verified",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378",
-            "https://sfc-kawasaki.jp/"
+            "https://sfc-kawasaki.jp/",
+            "https://www.gakuseiryu-gin.jp/information"
           ],
-          "note": "原文の会場はエポックなかはら。神奈川県・川崎市の会場として、Googleマップ検索語の県・市・施設名と照合。所在地は川崎市中原区上小田中6-22-5。"
+          "note": "原文の会場はエポックなかはら。住所は会場の公式ページで照合。"
         },
         "admission": {
           "result": "unknown",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "開催日・会場の原文に観覧料の明記なし。出場者向け告知や恒例開催から推定せずunknown/nullを維持。"
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
         },
         "audience": {
           "result": "unknown",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "開催日・会場の案内には一般見学可否・観覧申込条件の明記なし。出場者・会員向け開催案内だけでは一般入場可と判断せずunknownを維持。"
+          "note": "一般観覧の可否の明記なし。"
         },
         "latest_notice": {
           "result": "verified",
           "urls": [
-            "https://www.gakuseiryu-gin.jp/information/378",
-            "https://www.gakuseiryu-gin.jp/information"
+            "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "10月5日に6月18日の2027年日程告知と主催者のお知らせ一覧を再閲覧。一覧の9月22日研修関連新着までの確認範囲に、当該日程変更・詳しい観覧案内は見当たらない。"
+          "note": "2026-12-23に主催者の告知を再読。開催日と会場は掲載どおりで、変更の記載は見当たらない。"
         }
       }
     },
     "E104": {
-      "record_sha256": "1b946b123ff93e3d542330cb0a22a6830b9cdf36736276bcc99b9c0cfd5db11d",
-      "reviewed_at": "2026-10-05",
+      "record_sha256": "79b862d2c2b958d7bbb1fb5b86ada97ea08b66eea1968ea9b7eea124f72e50c8",
+      "reviewed_at": "2026-12-23",
       "decision": "verified",
-      "cross_check": "日程・流統独吟コンクールの告知は主催者一資料による。品川区の施設案内で荏原文化センターの所在地のみ照合。プール利用料・利用条件を大会に転用していない。",
+      "cross_check": "主催者の告知一資料で再確認。別資料との照合はできていない。",
       "checks": {
         "identity": {
           "result": "verified",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "岳精流日本吟院 独吟コンクールとして当該開催年の原文と照合。別年度・別地区・別部門の名称と区別。"
+          "note": "原文の催事名と主催を照合。岳精流日本吟院 独吟コンクール（岳精流日本吟院総本部）。"
         },
         "schedule": {
           "result": "verified",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "2026年6月18日告知の「来年」は2027年。独吟コンクールは3月28日日曜日。研修会の前日3月27日と区別。時刻は未告知。"
+          "note": "原文の開催日2027-03-28を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
         },
         "location": {
           "result": "verified",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378",
-            "https://www.city.shinagawa.tokyo.jp/PC/shisetsu/shisetsu-bunka/shisetsu-bunka-pool/hpg000012789.html"
+            "https://www.city.shinagawa.tokyo.jp/PC/shisetsu/shisetsu-bunka/shisetsu-bunka-pool/hpg000012789.html",
+            "https://www.gakuseiryu-gin.jp/information"
           ],
-          "note": "原文の会場は荏原文化センター。東京都・品川区の会場として、Googleマップ検索語の県・市・施設名と照合。所在地は品川区中延1-9-15。"
+          "note": "原文の会場は荏原文化センター。住所は会場の公式ページで照合。"
         },
         "admission": {
           "result": "unknown",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "開催日・会場の原文に観覧料の明記なし。出場者向け告知や恒例開催から推定せずunknown/nullを維持。"
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
         },
         "audience": {
           "result": "unknown",
           "urls": [
             "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "開催日・会場の案内には一般見学可否・観覧申込条件の明記なし。出場者・会員向け開催案内だけでは一般入場可と判断せずunknownを維持。"
+          "note": "一般観覧の可否の明記なし。"
         },
         "latest_notice": {
           "result": "verified",
           "urls": [
-            "https://www.gakuseiryu-gin.jp/information/378",
-            "https://www.gakuseiryu-gin.jp/information"
+            "https://www.gakuseiryu-gin.jp/information/378"
           ],
-          "note": "10月5日に6月18日の2027年日程告知と主催者のお知らせ一覧を再閲覧。一覧の9月22日研修関連新着までの確認範囲に、当該日程変更・詳しい観覧案内は見当たらない。"
+          "note": "2026-12-23に主催者の告知を再読。開催日と会場は掲載どおりで、変更の記載は見当たらない。"
         }
       }
     },
@@ -2628,6 +2630,1215 @@
             "https://www.gakufukai.or.jp/wp-content/uploads/teikan/2024/05_r05_grepo.pdf"
           ],
           "note": "10月5日に当時の案内を再度開き、終了表示を確認。事業報告の該当部分を画像でも確認し、同日・同会場の開催記録と一致。現在の開催予定としては表示しない。"
+        }
+      }
+    },
+    "E120": {
+      "record_sha256": "67a187b353c996d57807509d2dc0eda862a0a7bc7073d287da4c312b8612221f",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ebina-bunka.jp/event/45482/"
+          ],
+          "note": "原文の催事名と主催を照合。第52回県民吟道大会（海老名市吟詠連盟（問い合わせ先））。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ebina-bunka.jp/event/45482/"
+          ],
+          "note": "原文の開催日2027-02-11を曜日の記載とあわせて照合。開場09:30・開演10:00・終演17:00。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ebina-bunka.jp/event/45482/"
+          ],
+          "note": "原文の会場は海老名市文化会館 小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "verified",
+          "urls": [
+            "https://www.ebina-bunka.jp/event/45482/"
+          ],
+          "note": "原文に「入場無料（全席自由）」の趣旨の記載あり。"
+        },
+        "audience": {
+          "result": "verified",
+          "urls": [
+            "https://www.ebina-bunka.jp/event/45482/"
+          ],
+          "note": "主催者または会場の一般向け案内で確認（出典参照）"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ebina-bunka.jp/event/45482/"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E121": {
+      "record_sha256": "9c7fa3875e41999b3dbbdd146203cca72cfebd1a82fc9ca47f5451a2d839d831",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.nasu-hh.com/event_202702ginnei.html"
+          ],
+          "note": "原文の催事名と主催を照合。吟詠剣詩舞のつどい（公益財団法人那須野が原文化振興財団）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.nasu-hh.com/event_202702ginnei.html"
+          ],
+          "note": "原文の開催日2027-02-13を曜日の記載とあわせて照合。開場13:00・開演13:30。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.nasu-hh.com/event_202702ginnei.html"
+          ],
+          "note": "原文の会場は那須野が原ハーモニーホール 小ホール。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "verified",
+          "urls": [
+            "https://www.nasu-hh.com/event_202702ginnei.html"
+          ],
+          "note": "原文に「200円・高校生以下無料（要入場券）」の趣旨の記載あり。"
+        },
+        "audience": {
+          "result": "verified",
+          "urls": [
+            "https://www.nasu-hh.com/event_202702ginnei.html"
+          ],
+          "note": "主催者または会場の一般向け案内で確認（出典参照）"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.nasu-hh.com/event_202702ginnei.html"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E122": {
+      "record_sha256": "3a1c52206c2daffa511c9e0c7bc00916636dee1f1f29ea25348626942de6bc40",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。LuckyFM杯吟詠コンクール 県北地区予選（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-02-07を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の会場は東海文化センター。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E123": {
+      "record_sha256": "e49a0cd869ba4c10d933b77b116cd5500d21b9e73a0b06314161a3a8abbf824a",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。LuckyFM杯吟詠コンクール 県央地区予選（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-02-23を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events",
+            "https://www.ibarakiken-bunkacenter.com/"
+          ],
+          "note": "原文の会場はザ・ヒロサワ・シティ会館 小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E124": {
+      "record_sha256": "522a18f1b5df19328f96571f09c58fd1b67dd613a2d379b3cd59ed1ab2f8d902",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。LuckyFM杯吟詠コンクール 県南地区予選（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-02-28を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の会場はふれあいの里石岡ひまわりの館。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E125": {
+      "record_sha256": "0dc47ab2965bb6e85be5d82850bba656345f7f611aa24342dc412ceff86c67e3",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。奉納「吟と舞」（2027年）（花の吟舞会）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-03-21を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の会場は常磐神社 能楽殿。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E126": {
+      "record_sha256": "c1521068bb143da058578ba477ea46ab74b0741e125a44dc26a802f63d9d8d59",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。LuckyFM杯吟詠コンクール 準決勝（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-03-27を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events",
+            "https://www.ibarakiken-bunkacenter.com/"
+          ],
+          "note": "原文の会場はザ・ヒロサワ・シティ会館 小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E127": {
+      "record_sha256": "544afc0bd9e444d3740e571753c5ea652910255f43d3aac37c15e670a1f2e55a",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。剣と扇の舞まつり大会・第47回吟道大学講座（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-04-18を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events",
+            "https://www.ibarakiken-bunkacenter.com/"
+          ],
+          "note": "原文の会場はザ・ヒロサワ・シティ会館 小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E128": {
+      "record_sha256": "7bbd97c2f8e9da2fb2e5684257cb256598aa656f18906480b77bc342a36e0379",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。LuckyFM杯吟詠コンクール 決勝大会（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-05-30を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events",
+            "https://www.ibarakiken-bunkacenter.com/"
+          ],
+          "note": "原文の会場はザ・ヒロサワ・シティ会館 大ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E129": {
+      "record_sha256": "32406a2a955f18a8c66ec8e84731af8628e4155f5cf26e1c2407749705da0281",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。吟士権コンクール 県央・県西地区予選（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-06-05を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events",
+            "https://www.ibarakiken-bunkacenter.com/"
+          ],
+          "note": "原文の会場はザ・ヒロサワ・シティ会館 小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E130": {
+      "record_sha256": "b5f3f3f8f6d9438f548d2b584c2b425fc9516505cee11ec6e9c9d67622474e71",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。鹿島神宮吟詠剣詩舞奉納（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-06-06を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の会場は鹿島神宮。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E131": {
+      "record_sha256": "bcdf165db87396f2d6d1776edbb09054e6d6ddf5719a74924a2fed8beb421b5f",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。吟士権コンクール 県北地区予選（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-06-27を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の会場は東海文化センター 大会議室。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E132": {
+      "record_sha256": "8769f5967fdd33eec7b20b3ffe5d4e57d8bfef6e7df9d3d9524cf53ee6f8e5ab",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。吟士権コンクール 決勝大会（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-07-18を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events",
+            "https://www.ibarakiken-bunkacenter.com/"
+          ],
+          "note": "原文の会場はザ・ヒロサワ・シティ会館 小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E133": {
+      "record_sha256": "65ecc4d9d4f1371077d2199d389d4fec25090da863936c716cde9388ed7da9d3",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。水戸市中央吟詠剣詩舞大会（2027年）（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-08-29を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events",
+            "https://www.mito-hall.jp/"
+          ],
+          "note": "原文の会場は水戸市民会館 グロービスホール（大ホール）。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E134": {
+      "record_sha256": "2db515aa6e78fd512e0e6af0346e376d3ead582614bcfa39e657cf1ebfbf858c",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の催事名と主催を照合。第58回茨城県芸術祭 吟詠剣詩舞道大会（茨城県吟詠剣詩舞総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の開催日2027-11-21を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "原文の会場は東海文化センター。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.ibaginren.jp/events"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E135": {
+      "record_sha256": "1fc1566a9e463d613ddb3cc3601065488671d5c798196072666cc263dd7a5a3f",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の催事名と主催を照合。吟道館 王道吟発表会（2027年）（吟道館本部）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の開催日2027-02-06を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の会場は日本橋社会教育会館 8階ホール。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E136": {
+      "record_sha256": "ab73f4010e9ff50dad844c6ca2f921229cf23fa0c33548badd778c57652c9cb2",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の催事名と主催を照合。吟道館 六行詩・和歌コンクール（2027年）（吟道館本部）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の開催日2027-03-21を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の会場は日本橋社会教育会館 8階ホール。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E137": {
+      "record_sha256": "35f02171b251179146097a8ba9c4deea470ad7406f61df006604f9164f7d9715",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の催事名と主催を照合。第64回石童丸大会 東京予選（吟道館本部）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の開催日2027-06-06を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf",
+            "https://www.towerhall.jp/"
+          ],
+          "note": "原文の会場はタワーホール船堀 5階小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E138": {
+      "record_sha256": "ad194fff2cdf4392686a918d30633717a7a8e056db30b5b532994e0a6fc21809",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の催事名と主催を照合。第64回石童丸大会 千葉予選（吟道館本部）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の開催日2027-06-20を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の会場は野田市欅のホール。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E139": {
+      "record_sha256": "12ed46185baf16eaf3695ae075b2fb6f6e68a8a499c0bc2beb1da204f864d978",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。所在地のみ会場公式サイトでも照合。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の催事名と主催を照合。第64回石童丸大会 決勝（吟道館本部）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "原文の開催日2027-08-11を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf",
+            "https://www.towerhall.jp/"
+          ],
+          "note": "原文の会場はタワーホール船堀 5階小ホール。住所は会場の公式ページで照合。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.gindoukan.com/_userdata/2611.pdf"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E140": {
+      "record_sha256": "2ea37b8f6fecb11e92cc83a15dbfa540dd9ccb4577ce1cf85b7baea8a0370c69",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://shigin.org/index.html"
+          ],
+          "note": "原文の催事名と主催を照合。詩吟神風流 吼風会 春季吟詠大会（2027年）（詩吟神風流 吼風会）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://shigin.org/index.html"
+          ],
+          "note": "原文の開催日2027-05-16を曜日の記載とあわせて照合。開演10:00。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://shigin.org/index.html"
+          ],
+          "note": "原文の会場は一笑（亀岡市並河）。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://shigin.org/index.html"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "verified",
+          "urls": [
+            "https://shigin.org/index.html"
+          ],
+          "note": "主催者または会場の一般向け案内で確認（出典参照）"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://shigin.org/index.html"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。個別の最新告知は開催前に再確認が必要。"
+        }
+      }
+    },
+    "E141": {
+      "record_sha256": "926040c4ae638af5b9672950f1e1c680872a45afc9d03e6cabb1cf69facd1664",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.tsuhisai-ars.jp/event/43179/"
+          ],
+          "note": "原文の催事名と主催を照合。第48回三重県吟剣詩舞道大会（三重県吟剣詩舞道総連盟）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.tsuhisai-ars.jp/event/43179/"
+          ],
+          "note": "原文の開催日2026-06-21を曜日の記載とあわせて照合。時刻の記載なし（null）。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.tsuhisai-ars.jp/event/43179/"
+          ],
+          "note": "原文の会場は津市久居アルスプラザ ときの風ホール。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "verified",
+          "urls": [
+            "https://www.tsuhisai-ars.jp/event/43179/"
+          ],
+          "note": "原文に「無料」の趣旨の記載あり。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.tsuhisai-ars.jp/event/43179/"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.tsuhisai-ars.jp/event/43179/"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。開催済みの記録。"
+        }
+      }
+    },
+    "E142": {
+      "record_sha256": "17248681c9d47456068d93a383dd98bf9b053d5632b486d1ec511d3f00755cda",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.center-mie.or.jp/event/detail/60302"
+          ],
+          "note": "原文の催事名と主催を照合。津岳風会 令和8年度吟詠発表大会・俳句競吟大会（公益社団法人日本詩吟学院認可 津岳風会）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.center-mie.or.jp/event/detail/60302"
+          ],
+          "note": "原文の開催日2026-09-21を曜日の記載とあわせて照合。開場09:30・開演10:00・終演16:20。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.center-mie.or.jp/event/detail/60302"
+          ],
+          "note": "原文の会場は三重県男女共同参画センター 多目的ホール。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "verified",
+          "urls": [
+            "https://www.center-mie.or.jp/event/detail/60302"
+          ],
+          "note": "原文に「入場無料」の趣旨の記載あり。"
+        },
+        "audience": {
+          "result": "verified",
+          "urls": [
+            "https://www.center-mie.or.jp/event/detail/60302"
+          ],
+          "note": "主催者または会場の一般向け案内で確認（出典参照）"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.center-mie.or.jp/event/detail/60302"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。開催済みの記録。"
+        }
+      }
+    },
+    "E143": {
+      "record_sha256": "9ff3384af12d82628d399ba1ec1b804288651344544e6843c7c4465d5c3aed21",
+      "reviewed_at": "2026-12-23",
+      "decision": "verified",
+      "cross_check": "催事の内容は主催者または会場の公式資料一つで確認。独立した別資料との照合はできていない。",
+      "checks": {
+        "identity": {
+          "result": "verified",
+          "urls": [
+            "https://www.horutohall-oita.jp/event/6384/"
+          ],
+          "note": "原文の催事名と主催を照合。大分光詩道会吟剣詩舞道20周年記念大会（淡窓伝光霊流 大分光詩道会）。"
+        },
+        "schedule": {
+          "result": "verified",
+          "urls": [
+            "https://www.horutohall-oita.jp/event/6384/"
+          ],
+          "note": "原文の開催日2026-05-03を曜日の記載とあわせて照合。開場09:00・開演09:30。原文にない時刻はnull。"
+        },
+        "location": {
+          "result": "verified",
+          "urls": [
+            "https://www.horutohall-oita.jp/event/6384/"
+          ],
+          "note": "原文の会場はJ:COM ホルトホール大分 小ホール。番地は未確認のため住所はnull。"
+        },
+        "admission": {
+          "result": "unknown",
+          "urls": [
+            "https://www.horutohall-oita.jp/event/6384/"
+          ],
+          "note": "観覧料の明記なし。出吟料などから推定せず未確認。"
+        },
+        "audience": {
+          "result": "unknown",
+          "urls": [
+            "https://www.horutohall-oita.jp/event/6384/"
+          ],
+          "note": "一般観覧の可否の明記なし。"
+        },
+        "latest_notice": {
+          "result": "verified",
+          "urls": [
+            "https://www.horutohall-oita.jp/event/6384/"
+          ],
+          "note": "2026-12-23に原文を閲覧し、その範囲に中止・延期の記載は見当たらない。開催済みの記録。"
         }
       }
     }
