@@ -102,7 +102,8 @@ const ANALYTICS_ID = "G-HFVMQXTYRY";
 
         // (1) メルマガ（登録リンク。2026-08-14にRondo登録ページ /newsletter/register/ へ統一。
         //     旧配信スタンド shigin.net の判定は移行期の保険として残しています）
-        if (href.indexOf("shigin.net") !== -1 || href.indexOf("/newsletter/register") !== -1) {
+        if (href.indexOf("shigin.net") !== -1 || href.indexOf("/newsletter/register") !== -1 ||
+            href.indexOf("rondo.chyoro213.workers.dev/s/") !== -1) {
             send("mailmag_click", { page_path: pagePath, link_text: linkText });
             return;
         }

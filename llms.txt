@@ -6,39 +6,89 @@
 一次史料（区分A）・学術通説（B）・文学的解釈（C）・後世の伝承（D）を明確に分けて解説する漢詩ポータルです。白文・ふりがな付き書き下し文（詩吟の読みと一般表記の対照つき）・現代語訳・年表・地図・図表・Q&A を収録しています。
 
 - [漢詩の教養 トップページ](https://shigin-portal.com/kanshi-kyoyo/): ポータル全体の入口・一覧・検索・よくある疑問
-- [はじめての漢詩入門](https://shigin-portal.com/kanshi-kyoyo/guide.html): 五言絶句・七言絶句・五言律詩・七言律詩・起承転結・押韻・対句・時代史の5分入門
+- [はじめての漢詩入門](https://shigin-portal.com/kanshi-kyoyo/guide): 五言絶句・七言絶句・五言律詩・七言律詩・起承転結・押韻・対句・時代史の5分入門
 
 ### 特別編「〇〇の生涯」完全図録
-- [杜甫の生涯と『春望』](https://shigin-portal.com/kanshi-kyoyo/life/dufu.html): 唐代科挙と行巻、九品三十階、安史の乱人口推移、『月夜』『登高』『旅夜書懐』全句、『春望』の完全解体、松尾芭蕉までの千年年表
-- [李白の生涯と『早に白帝城を発す』](https://shigin-portal.com/kanshi-kyoyo/life/libai.html): 出生地論争（砕葉城説 vs 綿州説）、『唐六典』と科挙0回、4度の結婚、『月下独酌』『黄鶴楼送孟浩然之広陵』全句、死因3説（腐脇疾・丹薬・溺死伝説）、李杜優劣論
-- [杜牧の生涯と『烏江亭に題す』](https://shigin-portal.com/kanshi-kyoyo/life/dumu.html): 『阿房宮賦』・『孫子』注釈・牛李の党争・弟の介護・臨終前の詩稿7〜8割焼却、『遣懐』『泊秦淮』『江南春』全句、『烏江亭に題す』2本文比較
+- [杜甫の生涯と『春望』](https://shigin-portal.com/kanshi-kyoyo/life/dufu): 唐代科挙と行巻、九品三十階、安史の乱人口推移、『月夜』『登高』『旅夜書懐』全句、『春望』の完全解体、松尾芭蕉までの千年年表
+- [李白の生涯と『早に白帝城を発す』](https://shigin-portal.com/kanshi-kyoyo/life/libai): 出生地論争（砕葉城説 vs 綿州説）、『唐六典』と科挙0回、4度の結婚、『月下独酌』『黄鶴楼送孟浩然之広陵』全句、死因3説（腐脇疾・丹薬・溺死伝説）、李杜優劣論
+- [杜牧の生涯と『烏江亭に題す』](https://shigin-portal.com/kanshi-kyoyo/life/dumu): 『阿房宮賦』・『孫子』注釈・牛李の党争・弟の介護・臨終前の詩稿7〜8割焼却、『遣懐』『泊秦淮』『江南春』全句、『烏江亭に題す』2本文比較
+- [頼山陽の生涯と『天草洋に泊す』](https://shigin-portal.com/kanshi-kyoyo/life/raisanyo): 21歳で脱藩し、約5年を座敷牢で過ごした頼山陽。藩に仕えず筆一本で暮らしを立て、歴史書『日本外史』で幕末の志士たちの心に火をつけました。39歳の九州の旅で生まれた『天草洋に泊す』全6句とともに、53年をたどります。
+- [良寛の生涯と『無欲』](https://shigin-portal.com/kanshi-kyoyo/life/ryokan): 子どもと手まりをつく、優しいお坊さん。その裏には、18歳の突然の出家、12年の修行、父の入水、実家の没落、そして自分の欠点を約90項目も書き出したメモ『戒語』がありました。代表作『無欲』全8句とともに、良寛の74年をたどります。
 
 ### 3分で学ぶ、漢詩の教養。（1首深掘り解説）
-- [天門山を望む（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s45-tenmonzan.html): 白文・書き下し文・現代語訳・承句異文比較（至北廻 vs 至此回）・視点移動解説
-- [春望（杜甫）](https://shigin-portal.com/kanshi-kyoyo/poem/s01-shunbo.html): 白文・書き下し文・現代語訳・「感時花濺淚」2大解釈・対句マトリクス・簪の解説
-- [静夜思（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s02-seiyashi.html): 日本詩吟版（看月光・山月）と中国現行版（明月）の2本文完全比較・「牀」の3説
-- [九月十三夜陣中の作（上杉謙信）](https://shigin-portal.com/kanshi-kyoyo/poem/s03-kugatsu.html): 書き下し文・現代語訳・「遮莫」の意味・落城2日前と仮託説の両論比較
-- [楓橋夜泊（張継）](https://shigin-portal.com/kanshi-kyoyo/poem/s16-fukyo.html): 書き下し文・現代語訳・五感マトリクス・753年科挙合格の史実と落第伝承の検証
-- [坂本龍馬を思う（河野天籟）](https://shigin-portal.com/kanshi-kyoyo/poem/s28-ryoma.html): 書き下し文・現代語訳・28文字の視点移動（臥龍→幹→君）・作者と語句解説
+- [天門山を望む（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s45-tenmonzan): 白文・書き下し文・現代語訳・承句異文比較（至北廻 vs 至此回）・視点移動解説
+- [春望（杜甫）](https://shigin-portal.com/kanshi-kyoyo/poem/s01-shunbo): 白文・書き下し文・現代語訳・「感時花濺淚」2大解釈・対句マトリクス・簪の解説
+- [静夜思（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s02-seiyashi): 日本詩吟版（看月光・山月）と中国現行版（明月）の2本文完全比較・「牀」の3説
+- [九月十三夜陣中の作（上杉謙信）](https://shigin-portal.com/kanshi-kyoyo/poem/s03-kugatsu): 書き下し文・現代語訳・「遮莫」の意味・落城2日前と仮託説の両論比較
+- [楓橋夜泊（張継）](https://shigin-portal.com/kanshi-kyoyo/poem/s16-fukyo): 書き下し文・現代語訳・五感マトリクス・753年科挙合格の史実と落第伝承の検証
+- [坂本龍馬を思う（河野天籟）](https://shigin-portal.com/kanshi-kyoyo/poem/s28-ryoma): 書き下し文・現代語訳・28文字の視点移動（臥龍→幹→君）・作者と語句解説
+- [中庸（元田東野）](https://shigin-portal.com/kanshi-kyoyo/poem/s55-chuyo): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「中庸」は、ほどほどの妥協ではなかった
+- [江月（亀田鵬斎）](https://shigin-portal.com/kanshi-kyoyo/poem/s53-kogetsu): 動画・書き下し文・ふりがな・現代語訳・解説の全文。1,000人の弟子を失った男の、静かな夜
+- [無心（良寛）](https://shigin-portal.com/kanshi-kyoyo/poem/s51-mushin): 動画・書き下し文・ふりがな・現代語訳・解説の全文。出世を2度捨てた僧の、35文字の「無心」
+- [四時（陶淵明）](https://shigin-portal.com/kanshi-kyoyo/poem/s50-shiji): 動画・書き下し文・ふりがな・現代語訳・解説の全文。感情を一文字も書かない、20文字の四季
+- [桑乾を渡る（賈島）](https://shigin-portal.com/kanshi-kyoyo/poem/s49-sokan): 動画・書き下し文・ふりがな・現代語訳・解説の全文。離れる日になって「故郷」に変わった町
+- [京都東山（徳富蘇峰）](https://shigin-portal.com/kanshi-kyoyo/poem/s48-higashiyama): 動画・書き下し文・ふりがな・現代語訳・解説の全文。無名の22歳が、雨の墓前で泣いた理由
+- [桜花の詞（作者不詳）](https://shigin-portal.com/kanshi-kyoyo/poem/s47-ouka): 動画・書き下し文・ふりがな・現代語訳・解説の全文。56文字に隠された、6つの桜の物語
+- [偶感（勝海舟）](https://shigin-portal.com/kanshi-kyoyo/poem/s46-gukan-katsu): 動画・書き下し文・ふりがな・現代語訳・解説の全文。ひとり残された勝海舟が詠んだ20文字
+- [出郷の作（佐野竹之助）](https://shigin-portal.com/kanshi-kyoyo/poem/s44-shukkyo): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「いつ帰ってくるの」に、兄は答えられなかった
+- [勧学（木戸孝允）](https://shigin-portal.com/kanshi-kyoyo/poem/s43-kangaku): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「逃げの小五郎」が、歩みを止めるなと説いた
+- [夜坐（藤田東湖）](https://shigin-portal.com/kanshi-kyoyo/poem/s42-yaza): 動画・書き下し文・ふりがな・現代語訳・解説の全文。閉じ込められた5年が、時代を動かす力になった
+- [失題（古荘嘉門）](https://shigin-portal.com/kanshi-kyoyo/poem/s41-shitsudai): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「議論は役に立たない」と書いた男
+- [焦心録後に題す（高杉晋作）](https://shigin-portal.com/kanshi-kyoyo/poem/s40-shoshin): 動画・書き下し文・ふりがな・現代語訳・解説の全文。動けない24歳が、焦りの中で決めたこと
+- [辞世（吉田松陰）](https://shigin-portal.com/kanshi-kyoyo/poem/s39-jisei-shoin): 動画・書き下し文・ふりがな・現代語訳・解説の全文。最期の日に「背いていない」と書いた20文字
+- [偶成（木戸孝允）](https://shigin-portal.com/kanshi-kyoyo/poem/s38-gusei-kido): 動画・書き下し文・ふりがな・現代語訳・解説の全文。才子は、なぜ「愚か者」に追い越されるのか
+- [偶感（西郷隆盛）](https://shigin-portal.com/kanshi-kyoyo/poem/s37-gukan-saigo): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「子孫に美田を買わず」に込めた家訓
+- [一声の仁（西郷隆盛）](https://shigin-portal.com/kanshi-kyoyo/poem/s36-isseinojin): 動画・書き下し文・ふりがな・現代語訳・解説の全文。百の意見が乱れても、動かないもの
+- [月照十七回忌（西郷隆盛）](https://shigin-portal.com/kanshi-kyoyo/poem/s35-gessho): 動画・書き下し文・ふりがな・現代語訳・解説の全文。一緒に死ぬはずだった友の墓の前で
+- [偶作（武田信玄）](https://shigin-portal.com/kanshi-kyoyo/poem/s34-gusaku): 動画・書き下し文・ふりがな・現代語訳・解説の全文。若い僧は、目の前の人が誰か知らなかった
+- [晩秋舟行（市河寛斎）](https://shigin-portal.com/kanshi-kyoyo/poem/s33-banshu): 動画・書き下し文・ふりがな・現代語訳・解説の全文。みんな帰った夕暮れに、舟に残った人
+- [富士山（柴野栗山）](https://shigin-portal.com/kanshi-kyoyo/poem/s32-fujisan-ritsuzan): 動画・書き下し文・ふりがな・現代語訳・解説の全文。誰が東海の水で、この山を洗ったのか
+- [富士山（石川丈山）](https://shigin-portal.com/kanshi-kyoyo/poem/s31-fujisan-jozan): 動画・書き下し文・ふりがな・現代語訳・解説の全文。富士山は、空にさかさまの白い扇
+- [富嶽（乃木希典）](https://shigin-portal.com/kanshi-kyoyo/poem/s30-fugaku): 動画・書き下し文・ふりがな・現代語訳・解説の全文。富士の美しさを「説くのをやめよ」と言った詩
+- [立山を望む（国分青厓）](https://shigin-portal.com/kanshi-kyoyo/poem/s29-tateyama): 動画・書き下し文・ふりがな・現代語訳・解説の全文。神の山、地獄の山。青厓には何に見えたか
+- [月下独酌（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s27-gekkadokushaku): 動画・書き下し文・ふりがな・現代語訳・解説の全文。ひとり酒なのに、三人になった夜
+- [山中問答（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s26-sanchumondo): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「なぜ山に住むの？」に、笑って答えない
+- [涼州詞（王之渙）](https://shigin-portal.com/kanshi-kyoyo/poem/s25-ryoshu-oshikan): 動画・書き下し文・ふりがな・現代語訳・解説の全文。春の光さえ届かない、西の果ての城
+- [涼州詞（王翰）](https://shigin-portal.com/kanshi-kyoyo/poem/s24-ryoshu-okan): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「笑うな」と言った兵士は、豪快か、悲しいか
+- [大風の歌（劉邦）](https://shigin-portal.com/kanshi-kyoyo/poem/s23-taifu): 動画・書き下し文・ふりがな・現代語訳・解説の全文。天下を取った男が、故郷で流した涙
+- [垓下の歌（項羽）](https://shigin-portal.com/kanshi-kyoyo/poem/s22-gaika): 動画・書き下し文・ふりがな・現代語訳・解説の全文。追いつめられた英雄が、最後に呼んだ名前
+- [家兄に寄せて志を言う（広瀬武夫）](https://shigin-portal.com/kanshi-kyoyo/poem/s21-kakei): 動画・書き下し文・ふりがな・現代語訳・解説の全文。兄にあてて「弟と兄と」と結んだ詩
+- [爾霊山（乃木希典）](https://shigin-portal.com/kanshi-kyoyo/poem/s20-nireizan): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「203」が「なんじの霊の山」になった
+- [凱旋（乃木希典）](https://shigin-portal.com/kanshi-kyoyo/poem/s19-gaisen): 動画・書き下し文・ふりがな・現代語訳・解説の全文。勝利の日に、「何人が還れたのか」と問う
+- [金州城下の作（乃木希典）](https://shigin-portal.com/kanshi-kyoyo/poem/s18-kinshu): 動画・書き下し文・ふりがな・現代語訳・解説の全文。馬は進まず、人は語らない
+- [九月十日（菅原道真）](https://shigin-portal.com/kanshi-kyoyo/poem/s17-kugatsutoka): 動画・書き下し文・ふりがな・現代語訳・解説の全文。同じ夜の一年後、道真に残ったもの
+- [山を看る（新島襄）](https://shigin-portal.com/kanshi-kyoyo/poem/s15-yamaomiru): 動画・書き下し文・ふりがな・現代語訳・解説の全文。大きな山と海の前で、小さな心がふるい立つ
+- [早に白帝城を発す（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s14-hakutei): 動画・書き下し文・ふりがな・現代語訳・解説の全文。千里の川を、一日で下った詩
+- [山中にて幽人と対酌す（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s13-yujin): 動画・書き下し文・ふりがな・現代語訳・解説の全文。「眠いから帰っていい」と言える友
+- [春夜洛城に笛を聞く（李白）](https://shigin-portal.com/kanshi-kyoyo/poem/s12-rakujo): 動画・書き下し文・ふりがな・現代語訳・解説の全文。一本の笛が、町じゅうを故郷へ向かせた
+- [春暁（孟浩然）](https://shigin-portal.com/kanshi-kyoyo/poem/s11-shungyo): 動画・書き下し文・ふりがな・現代語訳・解説の全文。花を見ずに、春を詠んだ詩
+- [絶句（杜甫）](https://shigin-portal.com/kanshi-kyoyo/poem/s10-zekku): 動画・書き下し文・ふりがな・現代語訳・解説の全文。美しい春だからこそ、帰れない時間が悲しい
+- [寒梅（新島襄）](https://shigin-portal.com/kanshi-kyoyo/poem/s09-kanbai): 動画・書き下し文・ふりがな・現代語訳・解説の全文。争わず、力まず。それでも一番に咲く
+- [弘道館にて梅花を賞す（徳川斉昭）](https://shigin-portal.com/kanshi-kyoyo/poem/s08-kodokan): 動画・書き下し文・ふりがな・現代語訳・解説の全文。藩校に、なぜ桜ではなく梅だったのか
+- [桜井の駅（西郷隆盛）](https://shigin-portal.com/kanshi-kyoyo/poem/s07-sakurai): 動画・書き下し文・ふりがな・現代語訳・解説の全文。涙の別れは、なぜ「花の香り」で終わるのか
+- [大楠公（徳川斉昭）](https://shigin-portal.com/kanshi-kyoyo/poem/s06-dainanko): 動画・書き下し文・ふりがな・現代語訳・解説の全文。負けた武将の名が、なぜ残ったのか
+- [赤馬が関を過ぐ（伊形霊雨）](https://shigin-portal.com/kanshi-kyoyo/poem/s05-akamagaseki): 動画・書き下し文・ふりがな・現代語訳・解説の全文。着く場面を描かない、帰郷の詩
+- [田原坂（佐々友房）](https://shigin-portal.com/kanshi-kyoyo/poem/s04-tabaruzaka): 動画・書き下し文・ふりがな・現代語訳・解説の全文。断たれた橋の前で、男は散る花を見た
 
 ### 漢詩の図書館（厳選100首・1首1ページ図録）
 中国57首・日本43首の計100首を収録。各ページに白文・書き下し文・現代語訳・時代背景・鑑賞ポイント・作者解説・豆知識・Q&Aを掲載しています（完全図録がある5首は既存の `/poem/` ページへ統一し、95首を `/library/` に展開）。
 - [漢詩の図書館（厳選100首・検索＆絞り込み一覧）](https://shigin-portal.com/kanshi-kyoyo/library/): 時代・地域・詩形・キーワードで探せる名詩データベース
 
 ### 主要詩人の作品一覧（詩人別の棚・11名）
-- [李白の漢詩一覧（全26首）](https://shigin-portal.com/kanshi-kyoyo/poet/li_bai.html)
-- [杜甫の漢詩一覧（全10首）](https://shigin-portal.com/kanshi-kyoyo/poet/du_fu.html)
-- [杜牧の漢詩一覧（全8首）](https://shigin-portal.com/kanshi-kyoyo/poet/du_mu.html)
-- [頼山陽の漢詩一覧（全5首）](https://shigin-portal.com/kanshi-kyoyo/poet/rai_sanyo.html)
-- [乃木希典の漢詩一覧（全4首）](https://shigin-portal.com/kanshi-kyoyo/poet/nogi_maresuke.html)
-- [西郷南洲（西郷隆盛）の漢詩一覧（全4首）](https://shigin-portal.com/kanshi-kyoyo/poet/saigo_takamori.html)
-- [勝海舟の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/katsu_kaishu.html)
-- [木戸孝允の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/kido_takayoshi.html)
-- [新島襄の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/niijima_jo.html)
-- [柴野栗山の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/shibano_ritsuzan.html)
-- [王維の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/wang_wei.html)
+- [李白の漢詩一覧（全26首）](https://shigin-portal.com/kanshi-kyoyo/poet/li_bai)
+- [杜甫の漢詩一覧（全10首）](https://shigin-portal.com/kanshi-kyoyo/poet/du_fu)
+- [杜牧の漢詩一覧（全8首）](https://shigin-portal.com/kanshi-kyoyo/poet/du_mu)
+- [頼山陽の漢詩一覧（全5首）](https://shigin-portal.com/kanshi-kyoyo/poet/rai_sanyo)
+- [乃木希典の漢詩一覧（全4首）](https://shigin-portal.com/kanshi-kyoyo/poet/nogi_maresuke)
+- [西郷南洲（西郷隆盛）の漢詩一覧（全4首）](https://shigin-portal.com/kanshi-kyoyo/poet/saigo_takamori)
+- [勝海舟の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/katsu_kaishu)
+- [木戸孝允の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/kido_takayoshi)
+- [新島襄の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/niijima_jo)
+- [柴野栗山の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/shibano_ritsuzan)
+- [王維の漢詩一覧（全2首）](https://shigin-portal.com/kanshi-kyoyo/poet/wang_wei)
 
 ## 関連データベース・ポータル（詩吟の入口）
 - [詩吟の入口 トップページ](https://shigin-portal.com/): 全国5,000件の詩吟教室マップ・詩吟の始め方・学習ツール
-- [漢詩の図書館（450首データベース）](https://shigin-portal.com/apps/kanshi-jiten/): 中国・日本の漢詩450首の検索データベース
-- [詩吟大辞典](https://shigin-portal.com/apps/shigin-jiten/): 詩吟用語の解説辞典
+- [漢詩の図書館（550首データベース）](https://shigin-portal.com/apps/kanshi-jiten/): 中国・日本の漢詩550首の検索データベース
+- [詩吟大辞典](https://shigin-portal.com/apps/shigin-jiten/): 詩吟の技法・流派・大会・用語・人物の解説辞典（1項目1ページ、出典つき）
+- [詩吟大辞典 五十音の索引](https://shigin-portal.com/apps/shigin-jiten/gojuon/): 全項目の一覧

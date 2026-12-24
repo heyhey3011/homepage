@@ -4,10 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>全国詩吟教室マップ | 詩吟の入口</title>
+<meta name="description" content="全国5,000件以上の詩吟教室を、地域・流派・曜日・時間帯で探せる地図です。現在地から近い教室も探せます。無料・登録なしで使えます。">
+<link rel="canonical" href="https://shigin-portal.com/apps/kyoshitsu-map/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="詩吟の入口">
+<meta property="og:title" content="全国詩吟教室マップ | 詩吟の入口">
+<meta property="og:description" content="全国5,000件以上の詩吟教室を、地域・流派・曜日・時間帯で探せる地図です。現在地から近い教室も探せます。無料・登録なしで使えます。">
+<meta property="og:url" content="https://shigin-portal.com/apps/kyoshitsu-map/">
+<meta property="og:image" content="https://shigin-portal.com/assets/img/ogp-v2.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
-  <link rel="stylesheet" href="./styles.css?v=20261108">
+  <link rel="stylesheet" href="./styles.css?v=20261224">
 </head>
 <body>
   <!-- ポータルへの戻り導線（控えめな細いバー） -->
@@ -49,66 +59,113 @@
   </div>
 
   <main class="app-main" data-view="map">
-    <!-- 細い情報バー: 件数＋（モバイルのみ）絞り込みトグル・表示切替 -->
-    <div class="count-bar">
-      <button id="filtersToggle" class="filters-toggle" type="button" aria-expanded="false" aria-controls="filtersBar">
-        <span aria-hidden="true">🔍</span>
-        <span>条件で絞り込む</span>
-        <span id="filterBadge" class="filter-badge" hidden>0</span>
-        <span class="filters-toggle-caret" aria-hidden="true">▾</span>
-      </button>
-      <strong id="resultLabel">0件</strong>
-      <div class="view-switch" role="tablist" aria-label="表示切り替え">
-        <button id="tabList" class="view-tab" type="button" role="tab" aria-selected="false">一覧</button>
-        <button id="tabMap" class="view-tab active" type="button" role="tab" aria-selected="true">地図</button>
+    <!-- 条件と一覧の枠。パソコンでは左右・切り離し・閉じる・大きさ変更ができる（panel.js）。
+         スマホでは枠を無いものとして扱い、今までどおり「一覧／地図」を切り替える -->
+    <div id="sidePanel" class="side-panel">
+      <div id="panelBar" class="panel-bar">
+        <span class="panel-bar-title">条件と一覧</span>
+        <button id="panelSide" class="panel-button" type="button">右へ移す</button>
+        <button id="panelFloat" class="panel-button" type="button">切り離す</button>
+        <button id="panelClose" class="panel-button" type="button">閉じる</button>
       </div>
-    </div>
 
-    <div id="filtersBar" class="filters-bar" aria-label="絞り込み">
-      <div class="filter-block">
-        <div class="filter-title">お住まいの地域</div>
-        <div id="regionFilters" class="chip-grid"></div>
-      </div>
-      <div id="prefBlock" class="filter-block" hidden>
-        <div class="filter-title">都道府県</div>
-        <div id="prefectureFilters" class="chip-grid compact"></div>
-      </div>
-      <div id="cityBlock" class="filter-block" hidden>
-        <div class="filter-title">市区町村</div>
-        <div id="cityFilters" class="chip-grid compact"></div>
-      </div>
-      <div class="filter-block">
-        <div class="filter-title">流派（複数えらべます）
-          <span class="filter-note">※数字は全国の教室数です</span>
+      <div id="filtersBar" class="filters-bar" aria-label="絞り込み">
+        <div class="filter-block">
+          <div class="filter-title">
+            <button class="filter-head" type="button" aria-expanded="true" aria-controls="regionFilters">
+              <span>地域</span><span class="filter-picked"></span><span class="filter-caret" aria-hidden="true">▾</span>
+            </button>
+          </div>
+          <div id="regionFilters" class="chip-grid"></div>
         </div>
-        <div id="styleFilters" class="chip-grid compact"></div>
-      </div>
-      <div class="filter-block">
-        <div class="filter-title">通える曜日（複数えらべます）
-          <span class="filter-note">※数字は全国の教室数です</span>
+        <div id="prefBlock" class="filter-block" hidden>
+          <div class="filter-title">
+            <button class="filter-head" type="button" aria-expanded="true" aria-controls="prefectureFilters">
+              <span>都道府県</span><span class="filter-picked"></span><span class="filter-caret" aria-hidden="true">▾</span>
+            </button>
+          </div>
+          <div id="prefectureFilters" class="chip-grid compact"></div>
         </div>
-        <div id="dayFilters" class="chip-grid compact"></div>
-      </div>
-      <div class="filter-block">
-        <div class="filter-title">通える時間帯（複数えらべます）
-          <span class="filter-note">※数字は全国の教室数です</span>
+        <div id="cityBlock" class="filter-block" hidden>
+          <div class="filter-title">
+            <button class="filter-head" type="button" aria-expanded="true" aria-controls="cityFilters">
+              <span>市区町村</span><span class="filter-picked"></span><span class="filter-caret" aria-hidden="true">▾</span>
+            </button>
+          </div>
+          <div id="cityFilters" class="chip-grid compact"></div>
         </div>
-        <div id="timeFilters" class="chip-grid compact"></div>
-      </div>
-      <div class="filter-block">
-        <div class="filter-title">ホームページ（複数えらべます）
-          <span class="filter-note">※数字は全国の教室数です</span>
+        <div class="filter-block">
+          <div class="filter-title">
+            <button class="filter-head" type="button" aria-expanded="true" aria-controls="styleFilters">
+              <span>流派</span><span class="filter-picked"></span><span class="filter-caret" aria-hidden="true">▾</span>
+            </button>
+            <span class="filter-note">複数えらべます・数字は全国の教室数</span>
+          </div>
+          <div id="styleFilters" class="chip-grid compact"></div>
         </div>
-        <div id="webFilters" class="chip-grid compact"></div>
+        <div class="filter-block">
+          <div class="filter-title">
+            <button class="filter-head" type="button" aria-expanded="true" aria-controls="dayFilters">
+              <span>曜日</span><span class="filter-picked"></span><span class="filter-caret" aria-hidden="true">▾</span>
+            </button>
+            <span class="filter-note">複数えらべます・数字は全国の教室数</span>
+          </div>
+          <div id="dayFilters" class="chip-grid compact"></div>
+        </div>
+        <div class="filter-block">
+          <div class="filter-title">
+            <button class="filter-head" type="button" aria-expanded="true" aria-controls="timeFilters">
+              <span>時間帯</span><span class="filter-picked"></span><span class="filter-caret" aria-hidden="true">▾</span>
+            </button>
+            <span class="filter-note">複数えらべます・数字は全国の教室数</span>
+          </div>
+          <div id="timeFilters" class="chip-grid compact"></div>
+        </div>
+        <div class="filter-block">
+          <div class="filter-title">
+            <button class="filter-head" type="button" aria-expanded="true" aria-controls="webFilters">
+              <span>ホームページ</span><span class="filter-picked"></span><span class="filter-caret" aria-hidden="true">▾</span>
+            </button>
+            <span class="filter-note">複数えらべます・数字は全国の教室数</span>
+          </div>
+          <div id="webFilters" class="chip-grid compact"></div>
+        </div>
       </div>
-    </div>
 
-    <section id="listPanel" class="list-panel" aria-label="教室一覧">
-      <div id="resultList" class="result-list"></div>
-    </section>
+      <div id="panelSplit" class="panel-split" role="separator" aria-orientation="horizontal" tabindex="0"
+        aria-label="条件と一覧の境目" title="上下に動かすと、条件と一覧の広さが変わります"></div>
+
+      <div class="count-bar">
+        <button id="filtersToggle" class="filters-toggle" type="button" aria-expanded="false" aria-controls="filtersBar">
+          <span aria-hidden="true">🔍</span>
+          <span class="toggle-mobile">条件で絞り込む</span>
+          <span class="toggle-open">条件をひらく</span>
+          <span class="toggle-close">条件をたたむ</span>
+          <span id="filterBadge" class="filter-badge" hidden>0</span>
+          <span class="filters-toggle-caret" aria-hidden="true">▾</span>
+        </button>
+        <strong id="resultLabel">0件</strong>
+        <div class="view-switch" role="tablist" aria-label="表示切り替え">
+          <button id="tabList" class="view-tab" type="button" role="tab" aria-selected="false">一覧</button>
+          <button id="tabMap" class="view-tab active" type="button" role="tab" aria-selected="true">地図</button>
+        </div>
+      </div>
+
+      <section id="listPanel" class="list-panel" aria-label="教室一覧">
+        <div id="resultList" class="result-list"></div>
+      </section>
+
+      <div id="panelWidth" class="panel-width" role="separator" aria-orientation="vertical" tabindex="0"
+        aria-label="枠の幅" title="左右に動かすと、枠の幅が変わります"></div>
+      <div id="panelSize" class="panel-size" role="separator" tabindex="0"
+        aria-label="枠の大きさ" title="動かすと、枠の大きさが変わります"></div>
+    </div>
 
     <section class="map-panel">
       <div id="map" aria-label="詩吟教室マップ"></div>
+      <button id="panelOpen" class="panel-open" type="button" hidden>
+        条件と一覧をひらく <span id="panelOpenCount"></span>
+      </button>
       <div id="mapNotice" class="map-notice"></div>
     </section>
   </main>
@@ -259,7 +316,8 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script src="./data.js?v=20261108"></script>
-  <script src="./app.js?v=20261108"></script>
+  <script src="./app.js?v=20261224"></script>
+  <script src="./panel.js?v=20261224"></script>
     <script src="../../assets/js/analytics.js" defer></script>
 </body>
 </html>

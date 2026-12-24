@@ -52,6 +52,8 @@ window.SITE_LINKS = {
             status: "growing",
             label: "随時追加中"
         },
+        // 漢詩の教養（1首ずつ読む解説ページ）
+        kanshiKyoyo: { url: "kanshi-kyoyo/", status: "live", label: "公開中" },
         keiko: { url: "apps/keiko/", status: "live", label: "公開中" },
         // 吟猫コンダクター
         // iOS版App Store公開済み(2026-07)。以前のWeb版(Netlify)から差し替え。

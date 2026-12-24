@@ -91,7 +91,7 @@ assert 'id="calendar-pair"' in html
 assert 'この月の一覧を見る' in (ROOT/'events/events.js').read_text(encoding='utf-8-sig')
 assert re.search(r'href="events\.[a-f0-9]{12}\.css"',html)
 assert re.search(r'src="events\.[a-f0-9]{12}\.js"',html)
-assert 'id="map-connectors"' in html and 'id="map-callouts-left"' in html
+assert all(f'id="{i}"' in html for i in ('event-bar','map-board','map-badges','map-months','calendar-today'))
 assert '地形を簡略化した地図' in html
 for e in events:
     if '第38回日本詩吟選手権' in e['name']: assert e['fee_status']=='unknown'

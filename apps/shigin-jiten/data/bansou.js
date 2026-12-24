@@ -653,6 +653,14 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "確かめること",
       "text": "大会によって、使える伴奏が決まっていることがある。要項を先に見ておく。"
+    },
+    {
+      "heading": "伴奏集は「既製服」",
+      "text": "全国大会で使われた伴奏集は、数百ある詩に対して曲は12ほど。もとは特定の吟のために作られた曲なので、ぴったり合うとは限らない。既製服に体を合わせるような面がある、と説明されている。"
+    },
+    {
+      "heading": "消していく選び方",
+      "text": "ある少壮吟士は、まず全部の曲を流してみて、合わないものを消し、残りから乗りやすいものを選んだという。解説の言葉より、自分の吟と響き合うかを大事にする。"
     }
   ],
   "fields": {},
@@ -660,7 +668,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "bansou-tsukekata",
     "bansou-taikai-bansou",
     "gihou-sanshu-honsu",
-    "gihou-shijou-hyougen"
+    "gihou-shijou-hyougen",
+    "gihou-shi-erabi"
   ],
   "sources": [
     {
@@ -668,11 +677,23 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-11735/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第53回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00399/contents/00004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年10月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00564/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
 );

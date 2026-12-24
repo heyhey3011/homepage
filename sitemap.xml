@@ -6,7 +6,7 @@
     </url>
     <url>
         <loc>https://shigin-portal.com/events/</loc>
-        <lastmod>2026-09-16</lastmod>
+        <lastmod>2026-12-23</lastmod>
     </url>
     <url>
         <loc>https://shigin-portal.com/beginner/</loc>
@@ -41,11 +41,11 @@
         <lastmod>2026-07-11</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/dojo-details.html</loc>
+        <loc>https://shigin-portal.com/dojo-details</loc>
         <lastmod>2026-07-11</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/how-to-record.html</loc>
+        <loc>https://shigin-portal.com/how-to-record</loc>
         <lastmod>2026-07-11</lastmod>
     </url>
     <url>
@@ -57,7 +57,7 @@
         <lastmod>2026-07-11</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/legal/hakkousha.html</loc>
+        <loc>https://shigin-portal.com/legal/hakkousha</loc>
         <lastmod>2026-08-10</lastmod>
     </url>
     <url>
@@ -70,7 +70,7 @@
     </url>
     <url>
         <loc>https://shigin-portal.com/apps/ginshi-archives/</loc>
-        <lastmod>2026-12-22</lastmod>
+        <lastmod>2026-12-23</lastmod>
     </url>
     <url>
         <loc>https://shigin-portal.com/apps/shigin-jiten/</loc>
@@ -90,106 +90,106 @@
     </url>
     <url>
         <loc>https://shigin-portal.com/kanshi-kyoyo/</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/guide</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/guide.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/life/dufu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/life/libai</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/life/dumu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s45-tenmonzan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s01-shunbo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s02-seiyashi</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s03-kugatsu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s16-fukyo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s28-ryoma</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/boshi_shosei</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/life/dufu.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/chikurikan_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/life/libai.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/dokuryu_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/life/dumu.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/doutei_ko_ni_asobu_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s45-tenmonzan.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/ecchuu_ranko_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s01-shunbo.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/fugaku_nogi_maresuke_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s02-seiyashi.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gaikanouta_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s03-kugatsu.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gekka_dokushaku</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s16-fukyo.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gessho_junanakaiki</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s28-ryoma.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gukan_saigo_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/boshi_shosei.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/guusaku_shingen_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/chikurikan_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/hachijin_no_zu_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/dokuryu_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/hana_wo_oshimu_fukuzawa_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/doutei_ko_ni_asobu_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/hitori_keiteizan_ni_zasu_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/ecchuu_ranko_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/fugaku_nogi_maresuke_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gaikanouta_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gekka_dokushaku.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gessho_junanakaiki.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/gukan_saigo_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/guusaku_shingen_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/hachijin_no_zu_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/hana_wo_oshimu_fukuzawa_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/hitori_keiteizan_ni_zasu_001.html</loc>
-        <lastmod>2026-12-03</lastmod>
-    </url>
-    <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/inchuuhassenka_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/inchuuhassenka_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
@@ -197,367 +197,1957 @@
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/issei_no_jin.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/issei_no_jin</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kakuchuu_no_saku_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kakuchuu_no_saku_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kawanakajima_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kawanakajima_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kinkokuen_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kinkokuen_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kinryou_no_hououdai_ni_noboru_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kinryou_no_hououdai_ni_noboru_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kinshuujoukanosaku_nogi_maresuke_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kinshuujoukanosaku_nogi_maresuke_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/koohan_dokuho_hana_wo_tazunu_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/koohan_dokuho_hana_wo_tazunu_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/koujougin_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/koujougin_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/koukakurou_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/koukakurou_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kugatsutooka_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/kugatsutooka_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/mizukara_yaru_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/mizukara_yaru_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/nochihonnouji_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/nochihonnouji_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/oumushuu_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/oumushuu_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/ourin_ni_okuru_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/ourin_ni_okuru_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_1136.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_1136</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_12723.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_12723</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_14747.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_14747</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_20957.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_20957</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_27630.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_27630</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_28799.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_28799</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_30286.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_30286</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_31898.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_31898</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_33268.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_33268</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_36340.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_36340</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_37581.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_37581</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_40258.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_40258</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_4185.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_4185</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_42568.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_42568</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_44052.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_44052</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_45526.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_45526</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_49929.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_49929</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_51423.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_51423</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_52452.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_52452</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_53965.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_53965</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_54645.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_54645</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_54693.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_54693</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_54759.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_54759</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_55216.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_55216</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_5634.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_5634</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_58111.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_58111</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_58768.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_58768</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_61388.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_61388</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_62051.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_62051</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_62690.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_62690</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_63198.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_63198</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_63453.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_63453</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_63491.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_63491</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_65973.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_65973</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_69070.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_69070</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_70389.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_70389</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_71675.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_71675</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_71876.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_71876</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_77100.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_77100</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_78180.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_78180</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_8969.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_8969</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_92740.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_92740</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_9406.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_9406</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_955.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_955</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_98087.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/poem_98087</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/sakurai_no_eki.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/sakurai_no_eki</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/sankou_doushi.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/sankou_doushi</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/seiheichouji_sono_ichi_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/seiheichouji_sono_ichi_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/seiheichouji_sono_ni_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/seiheichouji_sono_ni_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/seiheichouji_sono_san_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/seiheichouji_sono_san_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shinwainihakusu_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shinwainihakusu_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shitsudai_boshin_no_toshi.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shitsudai_boshin_no_toshi</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shitsudai_furusho.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shitsudai_furusho</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shitsudai_masanao.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shitsudai_masanao</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shokushou_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shokushou_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shoshinroku_go_ni_dai_su_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shoshinroku_go_ni_dai_su_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shukkyo_no_saku.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shukkyo_no_saku</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shuuho_no_uta_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/shuuho_no_uta_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/suiki_gusei.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/suiki_gusei</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/tabaruzaka.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/tabaruzaka</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/taifuunouta_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/taifuunouta_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/touko_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/touko_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/touro_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/touro_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/ukotei_ni_daisu.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/ukotei_ni_daisu</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/uyatei_001.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/uyatei_001</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/library/yaza.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/library/yaza</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/du_fu.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/du_fu</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/du_mu.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/du_mu</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/katsu_kaishu.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/katsu_kaishu</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/kido_takayoshi.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/kido_takayoshi</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/li_bai.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/li_bai</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/niijima_jo.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/niijima_jo</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/nogi_maresuke.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/nogi_maresuke</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/rai_sanyo.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/rai_sanyo</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/saigo_takamori.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/saigo_takamori</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/shibano_ritsuzan.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/shibano_ritsuzan</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
     <url>
-        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/wang_wei.html</loc>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poet/wang_wei</loc>
         <lastmod>2026-12-03</lastmod>
     </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/keiko/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/life/raisanyo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/life/ryokan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s55-chuyo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s53-kogetsu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s51-mushin</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s50-shiji</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s49-sokan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s48-higashiyama</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s47-ouka</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s46-gukan-katsu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s44-shukkyo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s43-kangaku</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s42-yaza</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s41-shitsudai</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s40-shoshin</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s39-jisei-shoin</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s38-gusei-kido</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s37-gukan-saigo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s36-isseinojin</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s35-gessho</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s34-gusaku</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s33-banshu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s32-fujisan-ritsuzan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s31-fujisan-jozan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s30-fugaku</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s29-tateyama</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s27-gekkadokushaku</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s26-sanchumondo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s25-ryoshu-oshikan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s24-ryoshu-okan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s23-taifu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s22-gaika</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s21-kakei</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s20-nireizan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s19-gaisen</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s18-kinshu</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s17-kugatsutoka</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s15-yamaomiru</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s14-hakutei</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s13-yujin</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s12-rakujo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s11-shungyo</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s10-zekku</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s09-kanbai</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s08-kodokan</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s07-sakurai</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s06-dainanko</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s05-akamagaseki</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/kanshi-kyoyo/poem/s04-tabaruzaka</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
+    <!-- 詩吟大辞典ここから（scripts/jiten/build.cjs が書き換えます） -->
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shoshinsha-saisho/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-karaoke-chigai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-utau-ginjiru/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ginpou-gincho/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ginpu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-niku-sansoku/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ginji-jikan/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shi-erabi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shisei/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-isu-seiza/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koshi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shosa/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-mesen/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-junbi-undo/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-renzoku/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tanden/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-fukushiki-kokyu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-oukakumaku/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-aomuke/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tameru/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shiki-hosoku/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ikitsugi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kirikata/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-iren/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-fukushiki-kenko/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kokyu-jiritsu/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tameiki/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-mae/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-wo-haru/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-jushin/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-rikimi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-nodo-hiroku/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kyoumei/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-karada-kyoumei/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-hana-hibiki/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-hikui-oto/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tsuyoi-dedashi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-jigoe-uragoe/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-uraomote/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-straw/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shiginrashii-koe/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-mic/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kouon/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-tsumaru/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-komoru/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-kasure/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-hikioto/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-uragoe-naosu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-nodo-care/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-yasumu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-karei/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-accent/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-boin-shiin-hatsuon/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kuchi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kassetsu-renshu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-boin-junban/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-boin-basho/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-boin-kuzure/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-onaji-boin/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shiin-taisetsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-haretsuon/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-hagyou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-youon/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-hanboin/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-n-hatsuon/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-bidakuon/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-museika/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-namari/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-nionsetsu-ippaku/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-futsume-fuen/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-brake/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-atamadashi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kotobahakobi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-fushimawashi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-honegumi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ginjidashi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-massugu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-umiji/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-hiki/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-yuri/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ooyuri/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-nakamawashi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-yuriage/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-yuriotoshi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kobushi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-vibrato/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-watari/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ginkawari/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-yoin/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-yoin-yonshu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tome/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ma/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-jiyuu-rhythm/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-waka-no-fushi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-honsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-honsu-piano/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-sanshu-honsu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-ontei-renshu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-conductor/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-conductor-nashi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shuon/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-mittsu-kion/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-onkan/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-honsu-zure/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-in-onkai/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-you-onkai/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kaimei/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-waon/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-harmony/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shijou-hyougen/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kankyuu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-yokuyou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-kyougin-jakugin/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-jugin-gougin/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-koe-no-iro/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tanchou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-renshu-kumitate/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-sodoku/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-mimikopi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-tehon/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-rokuon-jiko-bunseki/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-douga/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-yokuaru-shippai/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-nobinayami/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/gihou-shoso-renshu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-kimura-gakufu-kei/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-yamada-sekizen-kei/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-ginken-shinkokai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-gakufukai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-kansai-ginshi/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-nihon-kokufu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-kinjoryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-gindogakuin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-nissikyo/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-koreiryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-tetsuzanryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-gakuseiryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-tarumiryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-shinpuryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-kinouryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-reppuryu/</loc>
+        <lastmod>2026-08-21</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-gadoryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-shishuryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-ryushinryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-keishinryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-setsunanryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-gindokan/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-shofuryu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/ryuha-suzuhanaryu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-overview-kaisou-kouzou/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-shukketsu-yosen-nagare/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-todofuken-chiku-yosen-kaisou/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-bumon-nenrei-kubun/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-mochimono/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-toujitsu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-kinchou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-butaisode/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-te/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-honban-ontei/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-kadaigin/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-gougin-soroi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-gougin-honsu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-hakushu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-shinsa-kijun-gainen/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-shinsain/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-kouhyou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-accent-shinsa/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-chouwa-shinsa/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-zenkoku-ginei-concours/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-zenkoku-ginei-gogin-concours/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-zenkoku-kenshibu-concours/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-zenkoku-kenshibu-gunbu-concours/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-zenkoku-ginkenshibudo-taikai/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-nihon-columbia-zenkoku-ginei-concours/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-nissikyo-shigin-senshuken/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-zenkoku-yushu-ginsha-gindo-taikai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-gakufukai-zenkoku-gindo-taikai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-kangin-shidosha-ginshiken-taikai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-takamatsunomiyahi-kinenhai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-kokubunsai-ginkenshibu/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-soubunsai-ginei-kenshibu/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-shosoginshi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-zenkoku-shoso-gineika-senko-shinsakai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-gindogakuin-ginshikensha/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-danikyui-seido/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/taikai-shihan-menkyo-seido/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-yobikata-no-chigai/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-ginkenshibu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gindou/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gindai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-sodoku/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-honsu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-setchou/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-conductor/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-katarimono/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-issei-nisetsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-zanshin/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-dokugin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gougin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-rengin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kouseigin/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-ippentai/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-joei-honei/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gincho-no-shurui/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-insenpou-yousenpou/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-hougaku-bansou/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-rouei/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-imayou/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-tankagin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-haikugin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-shintaishi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gingin-kayou/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kenshibu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kenbu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-shibu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-zekku/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-risshi/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kishoutenketsu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gogon-shichigon/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kintaishi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-koshi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gafu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-hairitsu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-ouin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-hyousoku/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-tsuiku/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kakikudashibun/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kundokubun/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-wakan-roueishu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-toushisen/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-santaishi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kobun-shinpou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-nihon-gaishi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-ryuha/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kaiha/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-souke/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-iemoto/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-shihan/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-dan-i/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-shigin-no-kigen/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-shoheizaka-gakumonjo/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kangien/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-hankou-shijuku-ginpu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-jishukan-ryu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-matsushita-sonjuku/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-meiji-ryuko/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gekiken-kougyou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-biwa-to-shigin/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-ryuha-seiritsu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-zenkoku-shigin-taikai-1935/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-nhk-housou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-sengo-fukkou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-nihon-ginken-shibu-shinkoukai/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-ginken-kenshou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-zengaku-gakusei-renmei/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kaigai/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-gendai-jijou/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-fujiwara-kinto/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-rai-sanyo/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-sakakibara-kenkichi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-hibino-raifu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-watanabe-ryokuson/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-manako-seishu/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-nagata-kinshin/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-funakawa-toshio/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-suzuhana-yuko/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/jinbutsu-ishihara-junko/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-hirose-tanso/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-yoshida-shoin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-kimura-gakufu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-yamada-sekizen/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/yougo-sasakawa-ryoichi/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-butai-ishou/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-sensu/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-goukin-soroi/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-butai-mic/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-hatsu-soroeru/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-kenbu-ishou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-shibu-ishou/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dougu-maiougi/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-kihon/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-shakuhachi/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-koto/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-conductor-bansou/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-onsource-nyushu/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-taikai-bansou/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-guide-kara-cd/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-tsukekata/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-koto-chougen/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-juushichigen/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-synth-yougakki/</loc>
+        <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/bansou-kyoku-erabi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dani-shikaku-gaisetsu/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dani-kyui-dani/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dani-shoudan-shinsa/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dani-shougou/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dani-gagou/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/dani-menjo/</loc>
+        <lastmod>2026-07-12</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-sagashikata-ryuha/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-sagashikata-kensaku/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-culture-center/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-jichitai-koza/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-nihon-shigin-gakuin/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-kangin-bunka-kyokai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-ginken-shinkokai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-nihon-shigin-kyokai/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-online-manabu/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-checklist/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-gessha-sobane/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-dogu-kihon/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/k/kyoshitsu-nyukai-mae-chishiki/</loc>
+        <lastmod>2026-07-11</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-shihan-nensuu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-soshiki-touritsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-ginshikensha-seido/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-gagou-henka/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-gaibu-shougou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-setchou-manabikata/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-tajanru-yugo/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-tokui-bunya/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-kyouhon-kousei/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-bansou-gakki/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/hikaku/hikaku-bumon-kubun/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/gihou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/ryuha/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/taikai/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/yougo/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/jinbutsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/dougu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/bansou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/dani/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/kyoshitsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/c/hikaku/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/takai-koe/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/iki/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/kasure/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/komoru/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/ontei/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/fushi/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/kotoba/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/tanchou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/nobinayami/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/kinchou/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/taikai/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/kyoshitsu/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/michi/hajimete/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+        <loc>https://shigin-portal.com/apps/shigin-jiten/gojuon/</loc>
+        <lastmod>2026-12-23</lastmod>
+    </url>
+    <!-- 詩吟大辞典ここまで -->
 </urlset>

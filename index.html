@@ -272,12 +272,14 @@ h2,
 </style>
     <style id="free-tools-style">
         /* 無料ツール欄（2026-11-29）：スマホでは2列の小さめカードにして縦の長さを抑える */
-        #free-tools h3 { font-size: 1.1rem; }
-        #free-tools .card__title { font-size: 1.05rem; margin-bottom: .3rem; }
+        /* 見出しは「やりたいこと」→「道具の名前」の順に目へ入るよう、色と大きさで差をつける（2026-12-23） */
+        #free-tools h3 { font-size: 1.6rem; line-height: 1.4; color: #fff; background: var(--color-deep-green-dark); border-radius: 10px; padding: .5rem 1.1rem; }
+        #free-tools .card__title { font-family: var(--font-body); font-size: 1.4rem; line-height: 1.4; color: var(--color-deep-green-dark); margin-bottom: .5rem; padding-left: .65rem; border-left: 6px solid var(--color-matcha); }
         @media (max-width: 640px) {
             #free-tools .grid { grid-template-columns: 1fr 1fr; gap: .6rem; }
             #free-tools .card__body { padding: .85rem .8rem; }
-            #free-tools .card__title { font-size: .95rem; }
+            #free-tools h3 { font-size: 1.25rem; padding: .45rem .8rem; }
+            #free-tools .card__title { font-size: 1.05rem; padding-left: .45rem; border-left-width: 4px; }
             #free-tools .card__text { font-size: .8rem; line-height: 1.55; }
             #free-tools .card__arrow { font-size: .8rem; }
         }
@@ -335,7 +337,7 @@ h2,
         <section class="hero">
             <div class="hero__canvas" id="hero-canvas" aria-hidden="true"></div>
             <div class="container hero__inner">
-                <img src="assets/img/entrance-start-v2.webp" alt="羽織を着た吟ねこが一歩を踏み出すイラスト" class="hero__mascot" width="1024" height="1024" fetchpriority="high">
+                <img src="assets/img/ginneko-reading.webp" alt="羽織を着た吟ねこが漢詩の本を読むイラスト" class="hero__mascot" width="422" height="422" fetchpriority="high">
                 <h1 class="hero__title"><span class="hero__title-seg">詩吟を、</span><span class="hero__title-seg">もっと探しやすく、</span><span class="hero__title-seg">学びやすく、</span><span class="hero__title-seg">続けやすく。</span></h1>
                 <p class="hero__lead">全国5,000件の詩吟教室マップを中心に、詩吟を始めたい人・深く学びたい人のための学習ツールをまとめています。</p>
                 <div class="btn-group">
@@ -431,6 +433,13 @@ h2,
                             <span class="card__arrow">開く →</span>
                         </div>
                     </a>
+                    <a href="kanshi-kyoyo/" data-link="tools.kanshiKyoyo" class="card reveal">
+                        <div class="card__body">
+                            <h4 class="card__title">漢詩の教養</h4>
+                            <p class="card__text">3分の漢詩動画と「〇〇の生涯」を、書き下し文・現代語訳・解説つきで1首ずつ味わえます。</p>
+                            <span class="card__arrow">読む →</span>
+                        </div>
+                    </a>
                     <a href="apps/shigin-jiten/" data-link="tools.shiginDictionary" class="card reveal">
                         <div class="card__body">
                             <h4 class="card__title">詩吟大辞典</h4>
@@ -451,7 +460,7 @@ h2,
                 <div class="mailmag mailmag--feature reveal">
                     <span class="mailmag__eyebrow">無料メルマガ</span>
                     <h2 class="mailmag__title">無料で詩吟の始め方を7日間で学べます【詩吟メルマガ】</h2>
-                    <p class="mailmag__text">詩吟に興味はあるけれど、何から始めればいいかわからない方へ。発声、練習方法、吟じ方、学び方の順番を、7日間のメールでわかりやすくお届けします。動画や本を見る前に、まずは無料メルマガから始めてみてください。7日目以降は、週2〜3通ペースで、詩吟に関するコラムや、詩吟の入口の最新情報などをお送りします。（解約はいつでも可）</p>
+                    <p class="mailmag__text">詩吟に興味はあるけれど、何から始めればいいかわからない方へ。発声、練習方法、吟じ方、学び方の順番を、7日間のメールでわかりやすくお届けします。動画や本を見る前に、まずは無料メルマガから始めてみてください。7日目以降は、週1〜2通ペースで、詩吟に関するコラムや、詩吟の入口の最新情報などをお送りします。（解約はいつでも可）</p>
                     <div class="mailmag__actions">
                         <a data-link="newsletter.beginner" href="/newsletter/register/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn--large">無料メール講座を受け取る</a>
                         <a href="newsletter/" class="mailmag__more">7日間講座について詳しく見る</a>
@@ -668,6 +677,7 @@ h2,
                     <h2 class="site-footer__heading">学ぶ・楽しむ</h2>
                     <ul class="site-footer__list">
                         <li><a href="tools/">詩吟学習ツール</a></li>
+                        <li><a href="kanshi-kyoyo/">漢詩の教養</a></li>
                         <li><a href="index.html#videos">動画で学ぶ</a></li>
                         <li><a href="dojo-details.html">吟猫道場（オンライン教室）</a></li>
                         <li><a href="community/">コミュニティ</a></li>

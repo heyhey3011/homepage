@@ -476,7 +476,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-zenkoku-shoso-gineika-senko-shinsakai",
     "taikai-zenkoku-ginkenshibudo-taikai",
     "taikai-zenkoku-ginei-concours",
-    "yougo-nhk-housou"
+    "yougo-nhk-housou",
+    "gihou-shoso-renshu",
+    "taikai-kadaigin"
   ],
   "sources": [
     {
@@ -718,7 +720,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-bumon-nenrei-kubun",
     "gihou-ginji-jikan",
     "taikai-accent-shinsa",
-    "taikai-chouwa-shinsa"
+    "taikai-chouwa-shinsa",
+    "taikai-kouhyou",
+    "taikai-shinsain"
   ],
   "sources": [
     {
@@ -1256,7 +1260,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-shinsa-kijun-gainen",
     "taikai-zenkoku-ginei-concours",
     "taikai-chouwa-shinsa",
-    "gihou-bidakuon"
+    "gihou-bidakuon",
+    "gihou-namari",
+    "taikai-kouhyou"
   ],
   "sources": [
     {
@@ -1302,6 +1308,18 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "準備のこつ",
       "text": "本番と同じ伴奏で練習し、のばす音のところで伴奏をよく聴く。録音して、音が濁って聞こえる箇所を探すと直す場所が分かる。"
+    },
+    {
+      "heading": "合わせるより「乗る」",
+      "text": "全国大会の講評では、伴奏と出だしが合うだけでは足りず、曲にどれだけ乗っているかを見る、と説明されている。伴奏が次の音へ動いているのに、声だけ前の音でのばすと、乗っていないと見られることがある。"
+    },
+    {
+      "heading": "待ちすぎは減点",
+      "text": "節の頭を合わせようと、聴き手がはっとするほど待つと、減点の対象になる。前奏と間奏の長さを体で覚え、待たずに入れるようにする。"
+    },
+    {
+      "heading": "響きが合うということ",
+      "text": "舩川利夫氏は、調和とは時間が合うことではなく、声の響きと伴奏の響きが一つになることだと話している。"
     }
   ],
   "fields": {
@@ -1313,7 +1331,9 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-shinsa-kijun-gainen",
     "gihou-waon",
     "bansou-guide-kara-cd",
-    "gihou-harmony"
+    "gihou-harmony",
+    "taikai-kouhyou",
+    "taikai-shinsain"
   ],
   "sources": [
     {
@@ -1327,12 +1347,42 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://www.ginken.or.jp/index.php/reading_content/reading_content-11896/",
       "accessed": "2026-12-22",
       "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00565/contents/002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2003年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00725/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2005年 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2005/00406/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第53回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00399/contents/00004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "調和の採点について（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2015/05/blog-post.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "taikai-gougin-soroi",
@@ -1443,6 +1493,22 @@ window.SHIGIN_DAIJITEN.entries.push(
     {
       "heading": "舞台の上では",
       "text": "・足の裏で床を踏む\n・目線は一点に決める（客席後ろの非常灯など）\n・前のめりにならず、いつもよりゆっくり"
+    },
+    {
+      "heading": "不安の元を一つずつつぶす",
+      "text": "舩川利夫氏は、あがる一番の原因は不安だとし、詩文、アクセント、時間配分と、気がかりを一つずつ片づけるようすすめている。残る不安は、場数を踏んで慣らしていく。"
+    },
+    {
+      "heading": "自分だけの手順を決める",
+      "text": "手のひらに「人」と書いて飲む、深呼吸を5回する、など。決めた手順を行えば大丈夫、と自分に言い聞かせるのも、案外よい方法だという。"
+    },
+    {
+      "heading": "人の吟を聴きすぎない",
+      "text": "ある少壮吟士は、本番まではほかの人の吟を聴かず、自分のペースを守ったと話している。"
+    },
+    {
+      "heading": "人前で吟じること自体が練習",
+      "text": "ナチュラル詩吟教室のコラムには、詩吟の発表で緊張に慣れ、仕事で人前に立つのが楽になった人の話がある。個人の体験談だが、小さな発表の場を増やす励みになる。"
     }
   ],
   "fields": {
@@ -1457,7 +1523,8 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-toujitsu",
     "taikai-butaisode",
     "taikai-honban-ontei",
-    "gihou-tameru"
+    "gihou-tameru",
+    "gihou-mesen"
   ],
   "sources": [
     {
@@ -1483,12 +1550,30 @@ window.SHIGIN_DAIJITEN.entries.push(
       "url": "https://pubmed.ncbi.nlm.nih.gov/24364682/",
       "accessed": "2026-12-22",
       "reliability": "press"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第54回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00400/contents/00006.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2003年10月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00724/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "仕事で緊張しなくなった生徒さんの話（ナチュラル詩吟教室）",
+      "url": "https://natural-shigin.com/column/kincyo/",
+      "accessed": "2026-12-23",
+      "reliability": "community"
     }
   ],
   "poem_ids": [],
   "video_ids": [],
   "performer_ids": [],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 },
 {
   "id": "taikai-toujitsu",
@@ -1543,7 +1628,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-butaisode",
     "gihou-koe-kasure",
     "gihou-sodoku",
-    "gihou-junbi-undo"
+    "gihou-junbi-undo",
+    "gihou-koe-yasumu",
+    "taikai-kadaigin",
+    "taikai-mochimono"
   ],
   "sources": [
     {
@@ -1612,7 +1700,10 @@ window.SHIGIN_DAIJITEN.entries.push(
     "taikai-honban-ontei",
     "taikai-kinchou",
     "gihou-waon",
-    "taikai-toujitsu"
+    "taikai-toujitsu",
+    "taikai-hakushu",
+    "taikai-mochimono",
+    "yougo-zanshin"
   ],
   "sources": [
     {
@@ -1767,5 +1858,430 @@ window.SHIGIN_DAIJITEN.entries.push(
   "video_ids": [],
   "performer_ids": [],
   "updated": "2026-12-22"
+}
+);
+
+// ----- 2026-12-23 追加分（先人・各流派のノウハウ編） -----
+window.SHIGIN_DAIJITEN.entries.push(
+{
+  "id": "taikai-kouhyou",
+  "category": "taikai",
+  "title": "全国大会の講評でよく言われること",
+  "reading": "ぜんこくたいかいのこうひょう",
+  "aliases": [
+    "審査講評",
+    "減点されやすい点"
+  ],
+  "tags": [
+    "大会",
+    "本番",
+    "上達"
+  ],
+  "summary": "言葉の頭、母音、伴奏への乗り方。くり返し指摘されてきた点。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "2001〜2005年の月刊「吟剣詩舞」に載った、全国吟詠コンクールなどの講評をまとめた。年が違っても、指摘はよく似ている。"
+    },
+    {
+      "heading": "言葉",
+      "text": "・まず言葉をはっきり。次によい声、よい節\n・言葉の最初の音がはっきりしない人が多い\n・自信のある人ほど、発音が雑になりやすい\n・鼻濁音は年少の人にも教えてほしい\n・母音を美しく、正しく"
+    },
+    {
+      "heading": "伴奏",
+      "text": "・節の頭を合わせようとして待ちすぎると、不自然に聞こえ、減点になる\n・吟じ出しの音が伴奏と合っていない\n・後奏が鳴っているのに、先に終わってしまう\n・初めから終わりまで、音がずれたままの人もいる"
+    },
+    {
+      "heading": "姿と道具",
+      "text": "・手で調子をとって動く\n・マイクに近すぎて声が大きくなりすぎる"
+    },
+    {
+      "heading": "使い方",
+      "text": "自分の録音を聴きながら、この一覧に印をつける。印が多い所から直す。審査の決まりは年によって変わるので、出場前に最新の要項を確かめること。"
+    }
+  ],
+  "fields": {
+    "checklist": [
+      "言葉の最初の音が聞こえる",
+      "のばした母音が変わらない",
+      "鼻濁音ができている",
+      "待ちすぎず、伴奏に乗っている",
+      "手が動いていない",
+      "マイクに近すぎない"
+    ]
+  },
+  "related_ids": [
+    "taikai-shinsa-kijun-gainen",
+    "taikai-chouwa-shinsa",
+    "taikai-accent-shinsa",
+    "taikai-te",
+    "gihou-boin-kuzure",
+    "gihou-onaji-boin",
+    "taikai-shinsain"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」2001年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2001/00403/contents/00005.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00565/contents/002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2003年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00725/contents/0002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2004年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2004/00691/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2005年 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2005/00406/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "taikai-te",
+  "category": "taikai",
+  "title": "舞台での手の位置",
+  "reading": "ぶたいでのてのいち",
+  "aliases": [
+    "手の組み方",
+    "手の置き方"
+  ],
+  "tags": [
+    "本番",
+    "姿勢",
+    "作法"
+  ],
+  "summary": "手が動くと吟の印象が崩れる。位置を決めて、動かさない。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "手は、聴き手から意外によく見える。全国大会の講評でも、何度か取り上げられている。"
+    },
+    {
+      "heading": "よくある失敗",
+      "text": "2004年の講評では、とくに女性に、手を握りしめたように組む人が目立ち、調子をとって動くことがあると指摘された。動くと減点の対象になる。"
+    },
+    {
+      "heading": "位置の目安",
+      "text": "2002年の講評では、女性の手は足の付け根のあたりに当てるのがよいとされ、手の位置が決まると声もきちんと出せる、と説明された。\n日本詩吟学院の資料では、手は下ろし、軽く握る。"
+    },
+    {
+      "heading": "直すのはやさしい",
+      "text": "声や音程と違い、姿は自分で気をつければすぐ直せる。講評でも、努力すれば直る点だと述べられている。"
+    },
+    {
+      "heading": "決まりを確かめる",
+      "text": "手の組み方は、大会や会によって指定が違う。上の例は当時の講評なので、いまの決まりは先生に確かめる。"
+    }
+  ],
+  "fields": {},
+  "related_ids": [
+    "gihou-shosa",
+    "gihou-shisei",
+    "taikai-kouhyou",
+    "gihou-douga"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」2004年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2004/00691/contents/0003.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年11月号 全国吟詠コンクール決勝大会の講評（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00565/contents/002.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "吟道奥義抄（日本詩吟学院）",
+      "url": "https://www.gakufukai.or.jp/wp-content/uploads/2012/04/gindou.pdf",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "taikai-hakushu",
+  "category": "taikai",
+  "title": "競吟の拍手と聴く側の作法",
+  "reading": "きょうぎんのはくしゅ",
+  "aliases": [
+    "拍手を控える",
+    "客席のマナー"
+  ],
+  "tags": [
+    "大会",
+    "作法"
+  ],
+  "summary": "審査のある場では、一人ごとの拍手を控えることがある。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "発表会では拍手が励みになる。けれども、順位を決める「競吟」では、拍手や声援を控えるよう求められることがある。"
+    },
+    {
+      "heading": "控える理由",
+      "text": "関西吟詩文化協会の解説によると、始まる前の拍手や途中の掛け声、長い拍手が、審査の妨げになったため。30年以上前から、多くの大会で控えるようになったという。"
+    },
+    {
+      "heading": "聴く側にできること",
+      "text": "・吟じている間は、出入りやおしゃべりをしない\n・携帯電話の音を切る\n・次の人の準備を静かに待つ\n静かな客席は、吟じる人への一番の応援になる。"
+    },
+    {
+      "heading": "会によって違う",
+      "text": "拍手をしてよい大会もある。司会の案内やプログラムの注意書きに従う。"
+    }
+  ],
+  "fields": {},
+  "related_ids": [
+    "taikai-overview-kaisou-kouzou",
+    "taikai-shinsain",
+    "taikai-butaisode"
+  ],
+  "sources": [
+    {
+      "title": "本部の窓（関西吟詩文化協会）",
+      "url": "http://www.kangin.or.jp/member/hiroba/list2.php?id=6290",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "taikai-shinsain",
+  "category": "taikai",
+  "title": "審査員はどこを聴いているか",
+  "reading": "しんさいんはどこをきいているか",
+  "aliases": [
+    "採点の見方",
+    "採点の練習"
+  ],
+  "tags": [
+    "大会",
+    "上達"
+  ],
+  "summary": "重んじる点は人によって違う。採点する側に回ると、自分の課題も見える。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "同じ吟でも、点数は審査員によって違う。関西吟詩文化協会の解説は、その違いは自然なこととして説明している。"
+    },
+    {
+      "heading": "人によって違う重み",
+      "text": "・声の大きさと迫力を重く見る人\n・節の調子や声の質を重く見る人\n・詩の心や間合いを重く見る人\n一人の好みに合わせるより、どこも大きく欠けない吟をめざすほうがよい。"
+    },
+    {
+      "heading": "偏りを減らす工夫",
+      "text": "一番高い点と一番低い点を除いて合計する方法が使われる。一人の点に左右されにくくなる。"
+    },
+    {
+      "heading": "採点しながら聴く練習",
+      "text": "同会は、客席で実際に点をつけながら聴くことをすすめている。0.1点刻みで差をつけようとすると、「なぜ、こちらがよいのか」を言葉にせざるをえない。"
+    },
+    {
+      "heading": "審査への注文も",
+      "text": "舩川利夫氏は2001年に、礼儀や着付けの話が多く、音楽としての議論が少ないと、審査のあり方に注文をつけた。審査の決まりは、その後も変わってきている。"
+    }
+  ],
+  "fields": {
+    "checklist": [
+      "声の質と大きさ",
+      "音程の安定",
+      "言葉の明瞭さ",
+      "節と間合い",
+      "詩の心が伝わるか"
+    ]
+  },
+  "related_ids": [
+    "taikai-shinsa-kijun-gainen",
+    "taikai-kouhyou",
+    "taikai-hakushu",
+    "taikai-chouwa-shinsa",
+    "gihou-rokuon-jiko-bunseki"
+  ],
+  "sources": [
+    {
+      "title": "本部の窓（関西吟詩文化協会）",
+      "url": "http://www.kangin.or.jp/member/hiroba/list2.php?id=6290",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」「吟詠上達のアドバイス」第49回（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2000/00666/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "taikai-kadaigin",
+  "category": "taikai",
+  "title": "課題吟を仕上げる",
+  "reading": "かだいぎんをしあげる",
+  "aliases": [
+    "指定吟題",
+    "たくさんの題を覚える",
+    "暗譜"
+  ],
+  "tags": [
+    "大会",
+    "練習法"
+  ],
+  "summary": "覚えるだけで終わらせず、どの題が当たっても同じ出来にする。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "抽選で当日の題が決まる大会では、一題だけ得意でも足りない。少壮吟士をめざす審査では、かつて15題を用意する必要があった。"
+    },
+    {
+      "heading": "先に全部覚える",
+      "text": "ある合格者は、1年目はうろ覚えのまま受けて落ち、2年目は全部覚えてから臨んだと話している。覚え切ると、不安の大部分が消える。"
+    },
+    {
+      "heading": "苦手を作らない",
+      "text": "得意な題を磨くより、苦手な題を引き上げる。どの題も同じ出来になるまでくり返す、というのが先輩の助言だったという。"
+    },
+    {
+      "heading": "声を守る",
+      "text": "長い時間続けて吟じると声を痛める。短い詩を先に、少し休んでから長い詩を、と分けた人もいた。"
+    },
+    {
+      "heading": "一題ずつが財産になる",
+      "text": "通らなかった年も、吟じられる題は増える。そう考えると続けやすい。題の数や決め方は大会ごとに違うので、要項で確かめる。"
+    }
+  ],
+  "fields": {
+    "checklist": [
+      "詩文を見ずに言える",
+      "読みとアクセントを確かめた",
+      "伴奏を決めた",
+      "時間内に収まる",
+      "苦手な所に印をつけた"
+    ]
+  },
+  "related_ids": [
+    "yougo-gindai",
+    "taikai-toujitsu",
+    "gihou-shoso-renshu",
+    "gihou-shi-erabi",
+    "gihou-renshu-kumitate",
+    "taikai-shosoginshi"
+  ],
+  "sources": [
+    {
+      "title": "月刊「吟剣詩舞」2003年7月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2003/00721/contents/0004.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    },
+    {
+      "title": "月刊「吟剣詩舞」2002年10月号「新進少壮吟士大いに語る」（日本財団図書館）",
+      "url": "https://nippon.zaidan.info/seikabutsu/2002/00564/contents/007.htm",
+      "accessed": "2026-12-23",
+      "reliability": "official"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
+},
+{
+  "id": "taikai-mochimono",
+  "category": "taikai",
+  "title": "大会の持ち物",
+  "reading": "たいかいのもちもの",
+  "aliases": [
+    "忘れ物",
+    "準備リスト"
+  ],
+  "tags": [
+    "本番",
+    "大会",
+    "初心者"
+  ],
+  "summary": "忘れ物は一番防ぎやすい失敗。前日に、声に出して確かめる。",
+  "body": [
+    {
+      "heading": "概要",
+      "text": "岳精流の吟者のブログに、大会の会場で草履を忘れたと気づき、家まで走って戻った話がある。息を整えるだけで精一杯になり、次は持ち物の一覧を作ろうと思ったという。"
+    },
+    {
+      "heading": "前日にそろえる",
+      "text": "着る物は、足もとまで一式を並べてみる。足袋や草履、帯の小物は、とくに抜けやすい。"
+    },
+    {
+      "heading": "当日の朝は増やさない",
+      "text": "朝は「入れたかどうか」を見るだけにする。探し物で息が上がると、声にも響く。"
+    },
+    {
+      "heading": "一覧は使い回す",
+      "text": "大会が終わったら、足りなかった物を書き足す。次の大会では、それがそのまま準備になる。"
+    }
+  ],
+  "fields": {
+    "checklist": [
+      "プログラム・出場券",
+      "詩文（読みの印つき）",
+      "着物・はかま・帯・足袋・草履、または洋装一式と靴",
+      "伴奏の番号や本数のメモ",
+      "コンダクターや調子笛（電池も）",
+      "飲み水",
+      "手ぬぐい・ハンカチ",
+      "会場までの行き方と集合時刻"
+    ]
+  },
+  "related_ids": [
+    "taikai-toujitsu",
+    "dougu-butai-ishou",
+    "taikai-butaisode",
+    "dougu-hatsu-soroeru"
+  ],
+  "sources": [
+    {
+      "title": "都大会の講評と忘れ物の話（毅山の詩吟ブログ）",
+      "url": "https://watanabekizan.blogspot.com/2014/05/blog-post.html",
+      "accessed": "2026-12-23",
+      "reliability": "community"
+    }
+  ],
+  "poem_ids": [],
+  "video_ids": [],
+  "performer_ids": [],
+  "updated": "2026-12-23"
 }
 );

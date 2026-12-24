@@ -41,6 +41,25 @@ def japan_map(events,asof):
     content.append('</g></svg>')
     return '\n'.join(content)
 
+# 2026-12-23 に 404 を確認した元ページ。催事の記録は残し、リンクだけ外す。
+DEAD_LINKS={
+    'https://www.city.rikuzentakata.iwate.jp/kosodate_kyoiku_bunka/shogaigakushu/4817.html',
+    'https://www.city.rikuzentakata.iwate.jp/material/files/group/103/butaiomote.pdf',
+    'https://www.town.shonai.lg.jp/kanko/events/geijutusai/shakyo120260813100742555.html',
+    'https://www.city.niihama.lg.jp/soshiki/bunka/akigeijyutusai.html',
+    'https://higashiosaka.hall-info.jp/event-guide/schedule/202609.html',
+    'https://www.city.fujinomiya.lg.jp/3010400000/p003609.html',
+    'https://www.city.ojiya.niigata.jp/site/shisetsu/66geinoumaturi.html',
+}
+
+def source_item(s):
+    if s['url'] in DEAD_LINKS: return f'<li>{h(s["title"])}（元ページは掲載終了）</li>'
+    return f'<li><a href="{secure_link(s["url"])}" target="_blank" rel="noopener noreferrer">{h(s["title"])}</a></li>'
+
+def action_link(e):
+    if e['action_url'] in DEAD_LINKS: return ''
+    return f'<a href="{secure_link(e["action_url"])}" target="_blank" rel="noopener noreferrer">{h(e["action_label"])}</a>'
+
 def card(e,asof):
     d=date.fromisoformat(e['date'])
     weekday='月火水木金土日'[d.weekday()]
@@ -52,7 +71,7 @@ def card(e,asof):
     time_label=' ／ '.join(times) or '時刻は主催者に確認'
     fee_label=e['admission'] or '有料・無料とも未確認'
     audience={'open':'一般の方も観覧できます','contact':'事前申込・問い合わせ','restricted':'関係者のみ','unknown':'主催者に確認'}[e['audience']]
-    source_links=''.join(f'<li><a href="{secure_link(s["url"])}" target="_blank" rel="noopener noreferrer">{h(s["title"])}</a></li>' for s in e['sources'])
+    source_links=''.join(source_item(s) for s in e['sources'])
     extra=''
     if e.get('visitor_note'): extra+=f'<p>{h(e["visitor_note"])}</p>'
     if e.get('source_note'): extra+=f'<p>{h(e["source_note"])}</p>'
@@ -70,7 +89,7 @@ def card(e,asof):
       <div><dt>観覧料（出場参加費ではありません）</dt><dd class="{'event-unknown' if e['fee_status']=='unknown' else 'event-known'}">{h(fee_label)}</dd></div>
       <div class="event-place"><dt>一般の方の見学</dt><dd><span class="{'event-unknown' if e['audience']=='unknown' else 'event-known'}">{audience}</span><small>{h(e['audience_note'])}</small></dd></div>
     </dl>
-    <div class="event-actions"><a href="{secure_link(e['action_url'])}" target="_blank" rel="noopener noreferrer">{h(e['action_label'])}</a><a href="{secure_link(e['map_url'])}" target="_blank" rel="noopener noreferrer">Googleマップで場所を見る</a></div>
+    <div class="event-actions">{action_link(e)}<a href="{secure_link(e['map_url'])}" target="_blank" rel="noopener noreferrer">Googleマップで場所を見る</a></div>
     <details class="event-details"><summary>主催者・詳しい案内・出典</summary><p><strong>主催・担当：</strong>{h(e['organizer'] or '開催案内でご確認ください')}</p>{extra}<ul>{source_links}</ul><p>情報確認日：{h(e['checked_at'])} ／ 外部リンクは別のタブで開きます。</p></details>
   </div>
 </article>'''

@@ -1,15 +1,10 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-23T00:25:19Z",
+  "updatedAt": "2026-12-24T00:13:10Z",
   "total": 24,
   "added7": 0,
   "added28": 0,
   "daily": [
-    {
-      "date": "2026-11-26",
-      "added": 0,
-      "cumulative": 24
-    },
     {
       "date": "2026-11-27",
       "added": 0,
@@ -142,6 +137,11 @@
     },
     {
       "date": "2026-12-23",
+      "added": 0,
+      "cumulative": 24
+    },
+    {
+      "date": "2026-12-24",
       "added": 0,
       "cumulative": 24
     }
