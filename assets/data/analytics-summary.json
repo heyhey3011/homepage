@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-25T23:54:10Z",
-  "rangeEnd": "2026-12-25",
+  "updatedAt": "2026-12-26T23:37:03Z",
+  "rangeEnd": "2026-12-26",
   "daily": [
-    {
-      "date": "2026-11-28",
-      "screenPageViews": 53,
-      "activeUsers": 22
-    },
     {
       "date": "2026-11-29",
       "screenPageViews": 34,
@@ -142,67 +137,68 @@
       "date": "2026-12-25",
       "screenPageViews": 83,
       "activeUsers": 43
+    },
+    {
+      "date": "2026-12-26",
+      "screenPageViews": 122,
+      "activeUsers": 61
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Organic Search",
-        "sessions": 81
+        "sessions": 129
       },
       {
         "channel": "Direct",
-        "sessions": 67
+        "sessions": 66
       },
       {
         "channel": "Organic Video",
-        "sessions": 9
+        "sessions": 11
+      },
+      {
+        "channel": "Organic Social",
+        "sessions": 7
       },
       {
         "channel": "Unassigned",
         "sessions": 6
       },
       {
-        "channel": "Organic Social",
-        "sessions": 5
+        "channel": "AI Assistant",
+        "sessions": 2
       },
       {
         "channel": "Audio",
         "sessions": 2
-      },
-      {
-        "channel": "Referral",
-        "sessions": 2
-      },
-      {
-        "channel": "AI Assistant",
-        "sessions": 1
       }
     ],
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 284
+        "sessions": 318
       },
       {
         "channel": "Direct",
-        "sessions": 268
+        "sessions": 272
       },
       {
         "channel": "Organic Video",
-        "sessions": 29
+        "sessions": 31
       },
       {
         "channel": "Organic Social",
         "sessions": 18
       },
       {
-        "channel": "Unassigned",
+        "channel": "AI Assistant",
         "sessions": 14
       },
       {
-        "channel": "AI Assistant",
-        "sessions": 13
+        "channel": "Unassigned",
+        "sessions": 11
       },
       {
         "channel": "Referral",
@@ -218,22 +214,22 @@
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 75
+      "views": 67
     },
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 57
+      "views": 65
+    },
+    {
+      "pagePath": "/apps/keiko/",
+      "pageTitle": "詩吟の学び舎",
+      "views": 24
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 28
-    },
-    {
-      "pagePath": "/apps/ginshi-archives/",
-      "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 26
+      "views": 22
     },
     {
       "pagePath": "/apps/kanshi-jiten/",
@@ -241,8 +237,8 @@
       "views": 21
     },
     {
-      "pagePath": "/apps/keiko/",
-      "pageTitle": "詩吟の学び舎",
+      "pagePath": "/apps/ginshi-archives/",
+      "pageTitle": "吟士アーカイブス | 詩吟の入口",
       "views": 20
     },
     {
@@ -251,64 +247,64 @@
       "views": 17
     },
     {
+      "pagePath": "/kanshi-kyoyo/poet/li_bai",
+      "pageTitle": "李白の漢詩一覧（全26首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 16
+    },
+    {
       "pagePath": "/apps/shigin-jiten/",
       "pageTitle": "詩吟大辞典 | 詩吟の入口",
-      "views": 15
-    },
-    {
-      "pagePath": "/dojo-details",
-      "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 10
-    },
-    {
-      "pagePath": "/map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 10
+      "views": 14
     },
     {
       "pagePath": "/apps/shigin-jiten/sagasu/",
       "pageTitle": "検索 | 詩吟大辞典",
+      "views": 10
+    },
+    {
+      "pagePath": "/dojo-details",
+      "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
+      "views": 9
+    },
+    {
+      "pagePath": "/map/",
+      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
       "views": 9
     },
     {
       "pagePath": "/beginner/",
       "pageTitle": "始め方ガイド | 詩吟の入口",
-      "views": 7
+      "views": 8
     },
     {
-      "pagePath": "/apps/shigin-jiten/c/gihou/",
-      "pageTitle": "技法・発声・上達 | 詩吟大辞典",
-      "views": 5
+      "pagePath": "/homepage/apps/kanshi-jiten/",
+      "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "views": 6
     },
     {
-      "pagePath": "/apps/shigin-jiten/index.html",
-      "pageTitle": "詩吟大辞典 | 詩吟の入口",
-      "views": 5
-    },
-    {
-      "pagePath": "/apps/shigin-jiten/shiori/",
-      "pageTitle": "しおり | 詩吟大辞典",
-      "views": 5
+      "pagePath": "/kanshi-kyoyo/",
+      "pageTitle": "漢詩の教養｜動画と図表で味わう、大人のための漢詩図録",
+      "views": 6
     }
   ],
   "events": {
     "d7": {
-      "mailmag_click": 2,
+      "mailmag_click": 3,
       "kindle_click": 0,
-      "dojo_click": 3,
+      "dojo_click": 2,
       "openchat_click": 0,
-      "tool_open": 40,
+      "tool_open": 36,
       "form_click": 0,
       "youtube_click": 14
     },
     "d28": {
-      "mailmag_click": 5,
+      "mailmag_click": 7,
       "kindle_click": 6,
-      "dojo_click": 39,
+      "dojo_click": 41,
       "openchat_click": 0,
-      "tool_open": 136,
+      "tool_open": 135,
       "form_click": 7,
-      "youtube_click": 39
+      "youtube_click": 34
     }
   }
 }
