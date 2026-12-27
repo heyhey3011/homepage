@@ -7,7 +7,7 @@ async function request(endpoint,params,send=fetch,sleep=delay){
  const url=new URL('https://www.googleapis.com/youtube/v3/'+endpoint)
  url.search=new URLSearchParams(params)
  for(let attempt=0;attempt<4;attempt++){
-  const response=await send(url,{headers:{'X-Goog-Api-Key':process.env.YOUTUBE_API_KEY},signal:AbortSignal.timeout(25000)}).catch(()=>null)
+  const response=await send(url,{headers:{'X-Goog-Api-Key':process.env.YOUTUBE_API_KEY,Referer:'https://heyhey3011.github.io/'},signal:AbortSignal.timeout(25000)}).catch(()=>null)
   if(response?.ok)return response.json()
   if(response&&response.status<500&&response.status!==429)throw Error('YouTube HTTP '+response.status)
   if(attempt<3)await sleep(1000*2**attempt)
