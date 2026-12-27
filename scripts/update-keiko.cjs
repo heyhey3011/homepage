@@ -39,9 +39,11 @@ async function collect(api=request,metrics={}){
   pageToken=page.nextPageToken
  }while(pageToken)
  const ordered=[...ids],titles=new Map()
+ let received=0
  for(let i=0;i<ordered.length;i+=50){
   const group=ordered.slice(i,i+50)
   const result=await api('videos',{part:'snippet,status,statistics,contentDetails',id:group.join(','),maxResults:50})
+  received+=result.items.length
   for(const {id,status,snippet,statistics,contentDetails} of result.items){
    if(status.privacyStatus!=='public'||snippet.channelId!==channel||!group.includes(id))continue
    if(!snippet.title?.trim())throw Error('タイトルなし')
@@ -50,7 +52,8 @@ async function collect(api=request,metrics={}){
    metrics[id]={seconds:seconds(contentDetails?.duration),likes:Number(statistics?.likeCount)||0,views:Number(statistics?.viewCount)||0,date:Date.parse(snippet.publishedAt)||0}
   }
  }
- if(!titles.size||titles.size<count*0.98)throw Error('取得件数不足 '+titles.size+'/'+count)
+ // チャンネルの公称本数は限定配信も含むため比べない。一覧の本数に対する取りこぼしを見る（前回からの大幅減は update で止める）
+ if(!titles.size||received<ordered.length*0.98)throw Error('取得件数不足 '+received+'/'+ordered.length)
  return Object.fromEntries(ordered.filter(id=>titles.has(id)).map(id=>[id,titles.get(id)]))
 }
 function update(before,after,dest,write){
