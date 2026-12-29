@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-27T23:45:08Z",
-  "rangeEnd": "2026-12-27",
+  "updatedAt": "2026-12-29T02:54:45Z",
+  "rangeEnd": "2026-12-28",
   "daily": [
-    {
-      "date": "2026-11-30",
-      "screenPageViews": 29,
-      "activeUsers": 16
-    },
     {
       "date": "2026-12-01",
       "screenPageViews": 45,
@@ -142,29 +137,30 @@
       "date": "2026-12-27",
       "screenPageViews": 131,
       "activeUsers": 82
+    },
+    {
+      "date": "2026-12-28",
+      "screenPageViews": 111,
+      "activeUsers": 72
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Organic Search",
-        "sessions": 191
+        "sessions": 246
       },
       {
         "channel": "Direct",
-        "sessions": 74
+        "sessions": 77
       },
       {
         "channel": "Organic Social",
-        "sessions": 14
+        "sessions": 20
       },
       {
         "channel": "Organic Video",
         "sessions": 7
-      },
-      {
-        "channel": "Unassigned",
-        "sessions": 6
       },
       {
         "channel": "AI Assistant",
@@ -178,11 +174,11 @@
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 374
+        "sessions": 425
       },
       {
         "channel": "Direct",
-        "sessions": 281
+        "sessions": 285
       },
       {
         "channel": "Organic Video",
@@ -190,19 +186,19 @@
       },
       {
         "channel": "Organic Social",
-        "sessions": 25
+        "sessions": 31
       },
       {
         "channel": "AI Assistant",
-        "sessions": 14
-      },
-      {
-        "channel": "Unassigned",
-        "sessions": 10
+        "sessions": 13
       },
       {
         "channel": "Referral",
         "sessions": 7
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 4
       },
       {
         "channel": "Audio",
@@ -212,14 +208,19 @@
   },
   "pages": [
     {
-      "pagePath": "/events/",
-      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 62
-    },
-    {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 52
+      "views": 50
+    },
+    {
+      "pagePath": "/events/",
+      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
+      "views": 41
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/li_bai",
+      "pageTitle": "李白の漢詩一覧（全26首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 36
     },
     {
       "pagePath": "/apps/keiko/",
@@ -227,9 +228,9 @@
       "views": 28
     },
     {
-      "pagePath": "/kanshi-kyoyo/poet/li_bai",
-      "pageTitle": "李白の漢詩一覧（全26首）｜書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 27
+      "pagePath": "/apps/kyoshitsu-map/",
+      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
+      "views": 19
     },
     {
       "pagePath": "/apps/ginshi-archives/",
@@ -239,21 +240,26 @@
     {
       "pagePath": "/apps/kanshi-jiten/",
       "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 18
+      "views": 16
     },
     {
-      "pagePath": "/apps/kyoshitsu-map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 17
+      "pagePath": "/kanshi-kyoyo/library/kawanakajima_001",
+      "pageTitle": "川中島（頼山陽）書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 16
     },
     {
       "pagePath": "/tools/",
       "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 17
+      "views": 16
     },
     {
       "pagePath": "/apps/shigin-jiten/",
       "pageTitle": "詩吟大辞典 | 詩吟の入口",
+      "views": 14
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/",
+      "pageTitle": "漢詩の教養｜動画と図表で味わう、大人のための漢詩図録",
       "views": 14
     },
     {
@@ -267,40 +273,30 @@
       "views": 10
     },
     {
-      "pagePath": "/map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
+      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
+      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 10
     },
     {
       "pagePath": "/beginner/",
       "pageTitle": "始め方ガイド | 詩吟の入口",
       "views": 9
-    },
-    {
-      "pagePath": "/kanshi-kyoyo/",
-      "pageTitle": "漢詩の教養｜動画と図表で味わう、大人のための漢詩図録",
-      "views": 9
-    },
-    {
-      "pagePath": "/kanshi-kyoyo/library/kawanakajima_001",
-      "pageTitle": "川中島（頼山陽）書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 9
     }
   ],
   "events": {
     "d7": {
       "mailmag_click": 3,
-      "kindle_click": 1,
+      "kindle_click": 2,
       "dojo_click": 2,
       "openchat_click": 0,
       "tool_open": 28,
       "form_click": 0,
-      "youtube_click": 17
+      "youtube_click": 18
     },
     "d28": {
       "mailmag_click": 7,
-      "kindle_click": 7,
-      "dojo_click": 40,
+      "kindle_click": 8,
+      "dojo_click": 39,
       "openchat_click": 0,
       "tool_open": 138,
       "form_click": 7,
