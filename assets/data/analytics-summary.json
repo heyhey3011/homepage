@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-30T01:18:15Z",
-  "rangeEnd": "2026-12-29",
+  "updatedAt": "2026-12-31T00:59:44Z",
+  "rangeEnd": "2026-12-30",
   "daily": [
-    {
-      "date": "2026-12-02",
-      "screenPageViews": 48,
-      "activeUsers": 19
-    },
     {
       "date": "2026-12-03",
       "screenPageViews": 54,
@@ -142,29 +137,34 @@
       "date": "2026-12-29",
       "screenPageViews": 111,
       "activeUsers": 54
+    },
+    {
+      "date": "2026-12-30",
+      "screenPageViews": 103,
+      "activeUsers": 69
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Organic Search",
-        "sessions": 290
+        "sessions": 330
       },
       {
         "channel": "Direct",
-        "sessions": 77
+        "sessions": 89
       },
       {
         "channel": "Organic Social",
-        "sessions": 23
-      },
-      {
-        "channel": "Unassigned",
-        "sessions": 9
+        "sessions": 24
       },
       {
         "channel": "Organic Video",
-        "sessions": 6
+        "sessions": 7
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 5
       },
       {
         "channel": "Referral",
@@ -178,31 +178,31 @@
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 470
+        "sessions": 506
       },
       {
         "channel": "Direct",
-        "sessions": 281
+        "sessions": 291
       },
       {
         "channel": "Organic Social",
-        "sessions": 34
+        "sessions": 35
       },
       {
         "channel": "Organic Video",
-        "sessions": 31
+        "sessions": 30
       },
       {
         "channel": "AI Assistant",
         "sessions": 13
       },
       {
-        "channel": "Unassigned",
-        "sessions": 12
-      },
-      {
         "channel": "Referral",
         "sessions": 9
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 8
       },
       {
         "channel": "Audio",
@@ -214,12 +214,12 @@
     {
       "pagePath": "/kanshi-kyoyo/poet/li_bai",
       "pageTitle": "李白の漢詩一覧（全26首）｜書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 46
+      "views": 54
     },
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 43
+      "views": 36
     },
     {
       "pagePath": "/apps/keiko/",
@@ -229,22 +229,17 @@
     {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 29
+      "views": 26
     },
     {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 25
+      "views": 24
     },
     {
       "pagePath": "/kanshi-kyoyo/library/kawanakajima_001",
       "pageTitle": "川中島（頼山陽）書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 18
-    },
-    {
-      "pagePath": "/apps/kanshi-jiten/",
-      "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 17
+      "views": 19
     },
     {
       "pagePath": "/kanshi-kyoyo/",
@@ -254,6 +249,16 @@
     {
       "pagePath": "/apps/ginshi-archives/",
       "pageTitle": "吟士アーカイブス | 詩吟の入口",
+      "views": 14
+    },
+    {
+      "pagePath": "/apps/kanshi-jiten/",
+      "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "views": 14
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/rai_sanyo",
+      "pageTitle": "頼山陽の漢詩一覧（全5首）｜書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 13
     },
     {
@@ -262,49 +267,44 @@
       "views": 13
     },
     {
+      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
+      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 12
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/du_fu",
+      "pageTitle": "杜甫の漢詩一覧（全10首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 12
+    },
+    {
       "pagePath": "/kanshi-kyoyo/poet/saigo_takamori",
       "pageTitle": "西郷南洲（西郷隆盛）の漢詩一覧（全4首）｜書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 12
     },
     {
-      "pagePath": "/apps/shigin-jiten/",
-      "pageTitle": "詩吟大辞典 | 詩吟の入口",
-      "views": 11
-    },
-    {
-      "pagePath": "/kanshi-kyoyo/poet/rai_sanyo",
-      "pageTitle": "頼山陽の漢詩一覧（全5首）｜書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 11
-    },
-    {
       "pagePath": "/apps/shigin-jiten/sagasu/",
       "pageTitle": "検索 | 詩吟大辞典",
-      "views": 10
-    },
-    {
-      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
-      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 10
     }
   ],
   "events": {
     "d7": {
-      "mailmag_click": 3,
+      "mailmag_click": 4,
       "kindle_click": 2,
       "dojo_click": 3,
       "openchat_click": 0,
-      "tool_open": 28,
+      "tool_open": 27,
       "form_click": 0,
       "youtube_click": 18
     },
     "d28": {
-      "mailmag_click": 7,
+      "mailmag_click": 8,
       "kindle_click": 8,
       "dojo_click": 35,
       "openchat_click": 0,
-      "tool_open": 142,
+      "tool_open": 141,
       "form_click": 7,
-      "youtube_click": 37
+      "youtube_click": 40
     }
   }
 }
