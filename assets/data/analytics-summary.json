@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-31T00:59:44Z",
-  "rangeEnd": "2026-12-30",
+  "updatedAt": "2027-01-01T01:20:57Z",
+  "rangeEnd": "2026-12-31",
   "daily": [
-    {
-      "date": "2026-12-03",
-      "screenPageViews": 54,
-      "activeUsers": 17
-    },
     {
       "date": "2026-12-04",
       "screenPageViews": 48,
@@ -142,29 +137,34 @@
       "date": "2026-12-30",
       "screenPageViews": 103,
       "activeUsers": 69
+    },
+    {
+      "date": "2026-12-31",
+      "screenPageViews": 179,
+      "activeUsers": 113
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Organic Search",
-        "sessions": 330
+        "sessions": 379
       },
       {
         "channel": "Direct",
-        "sessions": 89
+        "sessions": 143
       },
       {
         "channel": "Organic Social",
-        "sessions": 24
+        "sessions": 25
       },
       {
         "channel": "Organic Video",
-        "sessions": 7
+        "sessions": 6
       },
       {
         "channel": "Unassigned",
-        "sessions": 5
+        "sessions": 6
       },
       {
         "channel": "Referral",
@@ -178,23 +178,23 @@
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 506
+        "sessions": 556
       },
       {
         "channel": "Direct",
-        "sessions": 291
+        "sessions": 346
       },
       {
         "channel": "Organic Social",
-        "sessions": 35
+        "sessions": 36
       },
       {
         "channel": "Organic Video",
-        "sessions": 30
+        "sessions": 31
       },
       {
         "channel": "AI Assistant",
-        "sessions": 13
+        "sessions": 11
       },
       {
         "channel": "Referral",
@@ -214,12 +214,22 @@
     {
       "pagePath": "/kanshi-kyoyo/poet/li_bai",
       "pageTitle": "李白の漢詩一覧（全26首）｜書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 54
+      "views": 64
+    },
+    {
+      "pagePath": "/events/",
+      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
+      "views": 47
+    },
+    {
+      "pagePath": "/apps/kyoshitsu-map/",
+      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
+      "views": 36
     },
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 36
+      "views": 34
     },
     {
       "pagePath": "/apps/keiko/",
@@ -227,23 +237,18 @@
       "views": 29
     },
     {
-      "pagePath": "/events/",
-      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 26
-    },
-    {
-      "pagePath": "/apps/kyoshitsu-map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 24
-    },
-    {
       "pagePath": "/kanshi-kyoyo/library/kawanakajima_001",
       "pageTitle": "川中島（頼山陽）書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 19
+      "views": 21
     },
     {
       "pagePath": "/kanshi-kyoyo/",
       "pageTitle": "漢詩の教養｜動画と図表で味わう、大人のための漢詩図録",
+      "views": 17
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
+      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 15
     },
     {
@@ -262,16 +267,6 @@
       "views": 13
     },
     {
-      "pagePath": "/tools/",
-      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 13
-    },
-    {
-      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
-      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 12
-    },
-    {
       "pagePath": "/kanshi-kyoyo/poet/du_fu",
       "pageTitle": "杜甫の漢詩一覧（全10首）｜書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 12
@@ -282,9 +277,14 @@
       "views": 12
     },
     {
-      "pagePath": "/apps/shigin-jiten/sagasu/",
-      "pageTitle": "検索 | 詩吟大辞典",
-      "views": 10
+      "pagePath": "/tools/",
+      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
+      "views": 12
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/library/poem_51423",
+      "pageTitle": "山中にて幽人と対酌す（李白）書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 11
     }
   ],
   "events": {
@@ -293,18 +293,18 @@
       "kindle_click": 2,
       "dojo_click": 3,
       "openchat_click": 0,
-      "tool_open": 27,
+      "tool_open": 26,
       "form_click": 0,
-      "youtube_click": 18
+      "youtube_click": 13
     },
     "d28": {
       "mailmag_click": 8,
       "kindle_click": 8,
-      "dojo_click": 35,
+      "dojo_click": 31,
       "openchat_click": 0,
-      "tool_open": 141,
+      "tool_open": 142,
       "form_click": 7,
-      "youtube_click": 40
+      "youtube_click": 43
     }
   }
 }
