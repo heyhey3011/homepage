@@ -45,7 +45,7 @@ REGIONS.forEach(region => region.prefs.forEach(pref => { PREF_TO_REGION[pref] = 
 const PREF_ORDER = REGIONS.flatMap(region => region.prefs);
 
 // 流派（表示順）
-const SCHOOL_STYLE_ORDER = ["岳風流", "関西吟詩", "岳精流", "吟道学院", "紫洲流", "國風流", "吟道館流", "哲山流", "洌風流", "翠芳流", "賀城流"];
+const SCHOOL_STYLE_ORDER = ["岳風流", "関西吟詩", "岳精流", "吟道学院", "紫洲流", "國風流", "吟道館流", "哲山流", "洌風流", "翠芳流", "賀城流", "鴻成流"];
 
 // 出典（source → 団体名）
 const SOURCE_NAMES = {
@@ -61,6 +61,7 @@ const SOURCE_NAMES = {
   suzuhanaryu: "吟道鈴華流",
   suihouryu: "翠芳流鳥栖吟詠会",
   gajoryu: "吟道賀城流 鳳城吟詠会",
+  kouseiryu: "吟道鴻成流 鴻希会",
   web_research: "Web調査（出典付き・要確認）",
 };
 
