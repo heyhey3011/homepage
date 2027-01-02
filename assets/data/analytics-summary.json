@@ -1,13 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2027-01-01T01:20:57Z",
-  "rangeEnd": "2026-12-31",
+  "updatedAt": "2027-01-02T01:10:42Z",
+  "rangeEnd": "2027-01-01",
   "daily": [
-    {
-      "date": "2026-12-04",
-      "screenPageViews": 48,
-      "activeUsers": 18
-    },
     {
       "date": "2026-12-05",
       "screenPageViews": 17,
@@ -142,21 +137,26 @@
       "date": "2026-12-31",
       "screenPageViews": 179,
       "activeUsers": 113
+    },
+    {
+      "date": "2027-01-01",
+      "screenPageViews": 124,
+      "activeUsers": 72
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Organic Search",
-        "sessions": 379
+        "sessions": 394
       },
       {
         "channel": "Direct",
-        "sessions": 143
+        "sessions": 164
       },
       {
         "channel": "Organic Social",
-        "sessions": 25
+        "sessions": 20
       },
       {
         "channel": "Organic Video",
@@ -164,11 +164,11 @@
       },
       {
         "channel": "Unassigned",
-        "sessions": 6
+        "sessions": 5
       },
       {
         "channel": "Referral",
-        "sessions": 2
+        "sessions": 3
       },
       {
         "channel": "AI Assistant",
@@ -178,11 +178,11 @@
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 556
+        "sessions": 601
       },
       {
         "channel": "Direct",
-        "sessions": 346
+        "sessions": 360
       },
       {
         "channel": "Organic Social",
@@ -198,11 +198,11 @@
       },
       {
         "channel": "Referral",
-        "sessions": 9
+        "sessions": 10
       },
       {
         "channel": "Unassigned",
-        "sessions": 8
+        "sessions": 7
       },
       {
         "channel": "Audio",
@@ -212,34 +212,44 @@
   },
   "pages": [
     {
+      "pagePath": "/events/",
+      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
+      "views": 70
+    },
+    {
       "pagePath": "/kanshi-kyoyo/poet/li_bai",
       "pageTitle": "李白の漢詩一覧（全26首）｜書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 64
     },
     {
-      "pagePath": "/events/",
-      "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 47
-    },
-    {
       "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 36
+      "views": 33
     },
     {
       "pagePath": "/",
       "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 34
+      "views": 29
     },
     {
       "pagePath": "/apps/keiko/",
       "pageTitle": "詩吟の学び舎",
-      "views": 29
+      "views": 28
     },
     {
       "pagePath": "/kanshi-kyoyo/library/kawanakajima_001",
       "pageTitle": "川中島（頼山陽）書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 21
+      "views": 20
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/du_fu",
+      "pageTitle": "杜甫の漢詩一覧（全10首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 19
+    },
+    {
+      "pagePath": "/apps/ginshi-archives/",
+      "pageTitle": "吟士アーカイブス | 詩吟の入口",
+      "views": 18
     },
     {
       "pagePath": "/kanshi-kyoyo/",
@@ -247,18 +257,18 @@
       "views": 17
     },
     {
-      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
-      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 15
-    },
-    {
-      "pagePath": "/apps/ginshi-archives/",
-      "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 14
+      "pagePath": "/kanshi-kyoyo/poet/nogi_maresuke",
+      "pageTitle": "乃木希典の漢詩一覧（全4首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 16
     },
     {
       "pagePath": "/apps/kanshi-jiten/",
       "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "views": 14
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
+      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
       "views": 14
     },
     {
@@ -267,19 +277,9 @@
       "views": 13
     },
     {
-      "pagePath": "/kanshi-kyoyo/poet/du_fu",
-      "pageTitle": "杜甫の漢詩一覧（全10首）｜書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 12
-    },
-    {
       "pagePath": "/kanshi-kyoyo/poet/saigo_takamori",
       "pageTitle": "西郷南洲（西郷隆盛）の漢詩一覧（全4首）｜書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 12
-    },
-    {
-      "pagePath": "/tools/",
-      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 12
+      "views": 13
     },
     {
       "pagePath": "/kanshi-kyoyo/library/poem_51423",
@@ -289,22 +289,22 @@
   ],
   "events": {
     "d7": {
-      "mailmag_click": 4,
+      "mailmag_click": 3,
       "kindle_click": 2,
       "dojo_click": 3,
       "openchat_click": 0,
-      "tool_open": 26,
+      "tool_open": 21,
       "form_click": 0,
       "youtube_click": 13
     },
     "d28": {
       "mailmag_click": 8,
-      "kindle_click": 8,
-      "dojo_click": 31,
+      "kindle_click": 6,
+      "dojo_click": 30,
       "openchat_click": 0,
-      "tool_open": 142,
-      "form_click": 7,
-      "youtube_click": 43
+      "tool_open": 141,
+      "form_click": 3,
+      "youtube_click": 45
     }
   }
 }
