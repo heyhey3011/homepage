@@ -1,38 +1,8 @@
 {
   "isSample": false,
-  "updatedAt": "2026-12-26T23:37:03Z",
-  "rangeEnd": "2026-12-26",
+  "updatedAt": "2027-01-02T01:10:42Z",
+  "rangeEnd": "2027-01-01",
   "daily": [
-    {
-      "date": "2026-11-29",
-      "screenPageViews": 34,
-      "activeUsers": 20
-    },
-    {
-      "date": "2026-11-30",
-      "screenPageViews": 29,
-      "activeUsers": 16
-    },
-    {
-      "date": "2026-12-01",
-      "screenPageViews": 45,
-      "activeUsers": 17
-    },
-    {
-      "date": "2026-12-02",
-      "screenPageViews": 48,
-      "activeUsers": 19
-    },
-    {
-      "date": "2026-12-03",
-      "screenPageViews": 54,
-      "activeUsers": 17
-    },
-    {
-      "date": "2026-12-04",
-      "screenPageViews": 48,
-      "activeUsers": 18
-    },
     {
       "date": "2026-12-05",
       "screenPageViews": 17,
@@ -142,67 +112,97 @@
       "date": "2026-12-26",
       "screenPageViews": 122,
       "activeUsers": 61
+    },
+    {
+      "date": "2026-12-27",
+      "screenPageViews": 131,
+      "activeUsers": 82
+    },
+    {
+      "date": "2026-12-28",
+      "screenPageViews": 111,
+      "activeUsers": 72
+    },
+    {
+      "date": "2026-12-29",
+      "screenPageViews": 111,
+      "activeUsers": 54
+    },
+    {
+      "date": "2026-12-30",
+      "screenPageViews": 103,
+      "activeUsers": 69
+    },
+    {
+      "date": "2026-12-31",
+      "screenPageViews": 179,
+      "activeUsers": 113
+    },
+    {
+      "date": "2027-01-01",
+      "screenPageViews": 124,
+      "activeUsers": 72
     }
   ],
   "channels": {
     "d7": [
       {
         "channel": "Organic Search",
-        "sessions": 129
+        "sessions": 394
       },
       {
         "channel": "Direct",
-        "sessions": 66
-      },
-      {
-        "channel": "Organic Video",
-        "sessions": 11
+        "sessions": 164
       },
       {
         "channel": "Organic Social",
-        "sessions": 7
+        "sessions": 20
       },
       {
-        "channel": "Unassigned",
+        "channel": "Organic Video",
         "sessions": 6
       },
       {
-        "channel": "AI Assistant",
-        "sessions": 2
+        "channel": "Unassigned",
+        "sessions": 5
       },
       {
-        "channel": "Audio",
-        "sessions": 2
+        "channel": "Referral",
+        "sessions": 3
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 1
       }
     ],
     "d28": [
       {
         "channel": "Organic Search",
-        "sessions": 318
+        "sessions": 601
       },
       {
         "channel": "Direct",
-        "sessions": 272
+        "sessions": 360
+      },
+      {
+        "channel": "Organic Social",
+        "sessions": 36
       },
       {
         "channel": "Organic Video",
         "sessions": 31
       },
       {
-        "channel": "Organic Social",
-        "sessions": 18
-      },
-      {
         "channel": "AI Assistant",
-        "sessions": 14
-      },
-      {
-        "channel": "Unassigned",
         "sessions": 11
       },
       {
         "channel": "Referral",
-        "sessions": 8
+        "sessions": 10
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 7
       },
       {
         "channel": "Audio",
@@ -212,99 +212,99 @@
   },
   "pages": [
     {
-      "pagePath": "/",
-      "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
-      "views": 67
-    },
-    {
       "pagePath": "/events/",
       "pageTitle": "全国詩吟イベントナビ | 詩吟の入口",
-      "views": 65
-    },
-    {
-      "pagePath": "/apps/keiko/",
-      "pageTitle": "詩吟の学び舎",
-      "views": 24
-    },
-    {
-      "pagePath": "/apps/kyoshitsu-map/",
-      "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 22
-    },
-    {
-      "pagePath": "/apps/kanshi-jiten/",
-      "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 21
-    },
-    {
-      "pagePath": "/apps/ginshi-archives/",
-      "pageTitle": "吟士アーカイブス | 詩吟の入口",
-      "views": 20
-    },
-    {
-      "pagePath": "/tools/",
-      "pageTitle": "詩吟学習ツール一覧 | 詩吟の入口",
-      "views": 17
+      "views": 70
     },
     {
       "pagePath": "/kanshi-kyoyo/poet/li_bai",
       "pageTitle": "李白の漢詩一覧（全26首）｜書き下し文・現代語訳・解説｜漢詩の教養",
-      "views": 16
+      "views": 64
     },
     {
-      "pagePath": "/apps/shigin-jiten/",
-      "pageTitle": "詩吟大辞典 | 詩吟の入口",
-      "views": 14
-    },
-    {
-      "pagePath": "/apps/shigin-jiten/sagasu/",
-      "pageTitle": "検索 | 詩吟大辞典",
-      "views": 10
-    },
-    {
-      "pagePath": "/dojo-details",
-      "pageTitle": "吟猫道場ってなに？ | オンライン詩吟教室の詳細・入会方法 | 詩吟の入口",
-      "views": 9
-    },
-    {
-      "pagePath": "/map/",
+      "pagePath": "/apps/kyoshitsu-map/",
       "pageTitle": "全国詩吟教室マップ | 詩吟の入口",
-      "views": 9
+      "views": 33
     },
     {
-      "pagePath": "/beginner/",
-      "pageTitle": "始め方ガイド | 詩吟の入口",
-      "views": 8
+      "pagePath": "/",
+      "pageTitle": "詩吟の入口 | 詩吟ポータルサイト",
+      "views": 29
     },
     {
-      "pagePath": "/homepage/apps/kanshi-jiten/",
-      "pageTitle": "漢詩の図書館 | 詩吟の入口",
-      "views": 6
+      "pagePath": "/apps/keiko/",
+      "pageTitle": "詩吟の学び舎",
+      "views": 28
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/library/kawanakajima_001",
+      "pageTitle": "川中島（頼山陽）書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 20
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/du_fu",
+      "pageTitle": "杜甫の漢詩一覧（全10首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 19
+    },
+    {
+      "pagePath": "/apps/ginshi-archives/",
+      "pageTitle": "吟士アーカイブス | 詩吟の入口",
+      "views": 18
     },
     {
       "pagePath": "/kanshi-kyoyo/",
       "pageTitle": "漢詩の教養｜動画と図表で味わう、大人のための漢詩図録",
-      "views": 6
+      "views": 17
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/nogi_maresuke",
+      "pageTitle": "乃木希典の漢詩一覧（全4首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 16
+    },
+    {
+      "pagePath": "/apps/kanshi-jiten/",
+      "pageTitle": "漢詩の図書館 | 詩吟の入口",
+      "views": 14
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/library/gekka_dokushaku",
+      "pageTitle": "月下独酌（李白）書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 14
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/rai_sanyo",
+      "pageTitle": "頼山陽の漢詩一覧（全5首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 13
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/poet/saigo_takamori",
+      "pageTitle": "西郷南洲（西郷隆盛）の漢詩一覧（全4首）｜書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 13
+    },
+    {
+      "pagePath": "/kanshi-kyoyo/library/poem_51423",
+      "pageTitle": "山中にて幽人と対酌す（李白）書き下し文・現代語訳・解説｜漢詩の教養",
+      "views": 11
     }
   ],
   "events": {
     "d7": {
       "mailmag_click": 3,
-      "kindle_click": 0,
-      "dojo_click": 2,
+      "kindle_click": 2,
+      "dojo_click": 3,
       "openchat_click": 0,
-      "tool_open": 36,
+      "tool_open": 21,
       "form_click": 0,
-      "youtube_click": 14
+      "youtube_click": 13
     },
     "d28": {
-      "mailmag_click": 7,
+      "mailmag_click": 8,
       "kindle_click": 6,
-      "dojo_click": 41,
+      "dojo_click": 30,
       "openchat_click": 0,
-      "tool_open": 135,
-      "form_click": 7,
-      "youtube_click": 34
+      "tool_open": 141,
+      "form_click": 3,
+      "youtube_click": 45
     }
   }
 }
